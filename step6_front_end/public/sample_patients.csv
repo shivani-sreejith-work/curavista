@@ -1,0 +1,721 @@
+patient,wait_days,visits,missed_visits,lives_alone,condition,age,left_care
+P0001,21,2,1,no,Diabetes,34,yes
+P0002,17,1,0,yes,Asthma,71,no
+P0003,14,1,1,no,Diabetes,49,no
+P0004,21,6,0,no,Kidney disease,87,no
+P0005,14,3,1,yes,Kidney disease,82,no
+P0006,29,4,1,no,Asthma,23,yes
+P0007,22,1,0,yes,Heart disease,39,yes
+P0008,20,4,0,no,Diabetes,71,no
+P0009,6,0,1,yes,Asthma,23,no
+P0010,3,4,1,no,Kidney disease,25,no
+P0011,7,4,2,yes,Asthma,37,no
+P0012,23,0,0,yes,Asthma,75,no
+P0013,20,4,3,yes,Asthma,89,no
+P0014,5,3,1,no,Asthma,81,no
+P0015,23,4,0,yes,Diabetes,35,no
+P0016,11,4,1,yes,Diabetes,29,no
+P0017,11,1,0,no,Asthma,32,no
+P0018,37,1,0,yes,Kidney disease,83,no
+P0019,19,2,0,yes,Kidney disease,69,yes
+P0020,22,1,0,no,Asthma,50,no
+P0021,22,2,1,no,Asthma,58,yes
+P0022,5,3,4,no,Kidney disease,41,yes
+P0023,22,3,0,no,Heart disease,71,no
+P0024,68,7,0,no,Asthma,89,no
+P0025,7,3,0,no,Asthma,66,no
+P0026,30,3,0,yes,Heart disease,47,yes
+P0027,33,7,3,yes,Asthma,39,yes
+P0028,32,1,2,no,Kidney disease,34,yes
+P0029,12,2,0,no,Kidney disease,74,no
+P0030,14,3,0,no,Heart disease,43,no
+P0031,7,5,0,yes,Kidney disease,52,no
+P0032,18,4,1,no,Heart disease,85,no
+P0033,43,2,0,yes,Kidney disease,88,no
+P0034,11,3,0,yes,Diabetes,90,no
+P0035,3,3,1,no,Diabetes,19,no
+P0036,19,3,1,yes,Diabetes,52,no
+P0037,33,6,2,no,Asthma,47,no
+P0038,15,2,1,no,Kidney disease,55,no
+P0039,53,1,0,no,Asthma,56,no
+P0040,16,0,0,yes,Diabetes,62,no
+P0041,19,3,0,yes,Diabetes,62,no
+P0042,8,2,0,yes,Heart disease,80,yes
+P0043,15,2,1,yes,Heart disease,65,no
+P0044,32,2,0,no,Heart disease,19,no
+P0045,32,4,3,no,Asthma,41,no
+P0046,41,2,0,yes,Kidney disease,77,no
+P0047,31,4,1,yes,Kidney disease,74,no
+P0048,26,2,1,no,Asthma,89,yes
+P0049,3,3,0,no,Heart disease,58,no
+P0050,10,2,1,yes,Asthma,48,no
+P0051,76,4,1,no,Heart disease,90,yes
+P0052,13,4,1,yes,Kidney disease,50,no
+P0053,29,4,0,yes,Kidney disease,30,yes
+P0054,18,0,0,yes,Heart disease,88,yes
+P0055,29,3,1,no,Diabetes,48,no
+P0056,19,2,0,no,Heart disease,48,yes
+P0057,8,3,0,no,Heart disease,74,no
+P0058,10,0,0,yes,Heart disease,46,no
+P0059,24,2,0,no,Kidney disease,83,no
+P0060,13,3,2,no,Kidney disease,81,no
+P0061,3,4,0,no,Heart disease,32,no
+P0062,26,2,0,no,Kidney disease,53,no
+P0063,36,4,0,yes,Asthma,24,yes
+P0064,34,2,0,yes,Heart disease,66,no
+P0065,35,2,0,no,Asthma,49,no
+P0066,5,2,0,yes,Asthma,39,no
+P0067,51,2,0,no,Asthma,20,yes
+P0068,17,5,1,no,Kidney disease,68,yes
+P0069,9,2,2,no,Heart disease,23,no
+P0070,13,2,2,no,Asthma,45,yes
+P0071,11,4,1,no,Heart disease,56,no
+P0072,7,2,0,no,Kidney disease,76,no
+P0073,18,1,0,yes,Kidney disease,42,no
+P0074,21,5,0,no,Asthma,54,no
+P0075,16,1,1,yes,Diabetes,75,no
+P0076,21,1,0,no,Kidney disease,86,no
+P0077,16,2,1,yes,Asthma,79,yes
+P0078,11,1,0,yes,Heart disease,58,yes
+P0079,12,6,2,no,Heart disease,31,yes
+P0080,26,6,0,no,Asthma,81,no
+P0081,6,4,1,no,Asthma,75,no
+P0082,12,3,1,no,Kidney disease,51,no
+P0083,34,3,0,no,Kidney disease,70,no
+P0084,22,1,3,yes,Heart disease,67,no
+P0085,28,2,0,yes,Kidney disease,29,no
+P0086,18,4,0,no,Asthma,38,no
+P0087,7,3,0,no,Asthma,81,no
+P0088,14,2,0,yes,Kidney disease,61,no
+P0089,20,4,0,no,Asthma,23,no
+P0090,14,5,0,yes,Heart disease,67,no
+P0091,16,4,0,no,Heart disease,46,no
+P0092,21,5,1,yes,Diabetes,32,no
+P0093,33,1,1,no,Diabetes,30,no
+P0094,13,2,0,no,Kidney disease,58,no
+P0095,38,5,1,no,Kidney disease,41,no
+P0096,18,3,0,no,Asthma,86,no
+P0097,35,6,1,no,Heart disease,40,no
+P0098,38,4,0,yes,Asthma,33,no
+P0099,53,2,1,yes,Asthma,24,yes
+P0100,36,4,0,no,Kidney disease,54,no
+P0101,37,3,1,yes,Heart disease,35,yes
+P0102,52,6,1,yes,Asthma,80,no
+P0103,4,2,0,yes,Diabetes,68,yes
+P0104,9,2,1,no,Kidney disease,50,no
+P0105,36,4,2,no,Kidney disease,89,no
+P0106,2,4,1,yes,Asthma,21,no
+P0107,21,4,1,no,Asthma,32,yes
+P0108,21,5,0,no,Kidney disease,57,no
+P0109,5,2,0,no,Kidney disease,30,no
+P0110,9,6,0,no,Diabetes,52,no
+P0111,29,4,0,no,Kidney disease,22,no
+P0112,27,4,2,no,Heart disease,86,no
+P0113,12,1,1,no,Kidney disease,76,no
+P0114,10,3,2,no,Heart disease,67,no
+P0115,11,3,0,no,Heart disease,91,no
+P0116,26,6,0,no,Diabetes,75,no
+P0117,6,4,0,no,Kidney disease,41,no
+P0118,19,2,0,no,Heart disease,45,no
+P0119,6,2,0,no,Asthma,63,no
+P0120,34,3,1,no,Heart disease,84,yes
+P0121,22,6,1,yes,Diabetes,43,yes
+P0122,43,2,1,yes,Asthma,79,yes
+P0123,2,1,0,no,Asthma,88,no
+P0124,3,7,1,no,Kidney disease,25,no
+P0125,12,5,0,no,Asthma,41,no
+P0126,48,3,1,no,Kidney disease,67,no
+P0127,7,1,1,no,Kidney disease,46,no
+P0128,43,2,0,no,Asthma,85,yes
+P0129,21,4,3,no,Heart disease,55,no
+P0130,21,2,1,no,Asthma,66,no
+P0131,30,1,1,no,Heart disease,38,no
+P0132,9,6,2,no,Diabetes,89,no
+P0133,12,1,0,no,Kidney disease,56,no
+P0134,7,4,0,yes,Kidney disease,38,no
+P0135,20,7,1,no,Heart disease,83,no
+P0136,59,2,2,no,Heart disease,61,yes
+P0137,14,1,1,no,Asthma,50,no
+P0138,27,3,0,no,Diabetes,57,no
+P0139,25,0,0,no,Heart disease,39,yes
+P0140,22,3,1,no,Kidney disease,40,no
+P0141,17,3,1,no,Diabetes,35,no
+P0142,44,4,1,yes,Asthma,76,yes
+P0143,20,3,1,no,Diabetes,45,no
+P0144,13,2,0,no,Heart disease,50,no
+P0145,39,2,0,no,Diabetes,72,yes
+P0146,32,3,2,no,Kidney disease,66,yes
+P0147,24,2,0,yes,Asthma,34,no
+P0148,18,3,1,no,Asthma,76,no
+P0149,53,4,2,no,Heart disease,90,yes
+P0150,20,2,1,no,Heart disease,72,no
+P0151,12,3,2,no,Heart disease,73,no
+P0152,29,2,1,no,Heart disease,26,no
+P0153,16,2,0,no,Heart disease,48,no
+P0154,20,6,1,no,Kidney disease,23,no
+P0155,15,3,1,yes,Diabetes,27,no
+P0156,17,0,2,yes,Diabetes,78,no
+P0157,5,2,3,no,Diabetes,31,no
+P0158,10,3,0,yes,Diabetes,66,no
+P0159,11,5,1,no,Diabetes,40,no
+P0160,16,1,1,yes,Kidney disease,29,yes
+P0161,24,7,1,no,Asthma,74,no
+P0162,9,3,2,no,Asthma,28,no
+P0163,68,0,0,no,Kidney disease,85,no
+P0164,18,1,0,yes,Kidney disease,55,no
+P0165,26,4,1,no,Asthma,90,no
+P0166,8,4,0,no,Diabetes,31,no
+P0167,10,2,2,no,Heart disease,80,no
+P0168,53,3,2,yes,Diabetes,86,yes
+P0169,30,3,3,yes,Asthma,81,yes
+P0170,18,6,2,no,Kidney disease,35,yes
+P0171,6,6,1,no,Asthma,53,no
+P0172,52,3,1,no,Diabetes,87,yes
+P0173,9,4,2,no,Heart disease,23,yes
+P0174,14,4,0,no,Asthma,71,no
+P0175,18,2,1,no,Heart disease,56,no
+P0176,25,6,0,no,Asthma,59,no
+P0177,20,6,0,yes,Kidney disease,57,no
+P0178,19,4,1,yes,Heart disease,67,yes
+P0179,63,1,2,yes,Kidney disease,75,yes
+P0180,21,2,2,yes,Heart disease,69,no
+P0181,27,1,0,yes,Diabetes,21,no
+P0182,6,1,1,no,Asthma,39,no
+P0183,33,2,2,no,Heart disease,61,yes
+P0184,4,4,0,no,Diabetes,54,no
+P0185,12,3,2,no,Kidney disease,59,yes
+P0186,77,3,0,yes,Diabetes,23,yes
+P0187,11,5,0,no,Diabetes,59,no
+P0188,20,2,0,no,Kidney disease,22,yes
+P0189,8,1,0,no,Kidney disease,26,yes
+P0190,8,2,0,yes,Diabetes,87,yes
+P0191,41,4,0,no,Heart disease,77,no
+P0192,14,8,0,no,Heart disease,81,no
+P0193,19,5,0,no,Kidney disease,34,no
+P0194,16,2,0,yes,Kidney disease,74,no
+P0195,6,2,0,no,Diabetes,19,no
+P0196,18,2,0,no,Asthma,26,no
+P0197,40,5,2,yes,Asthma,63,yes
+P0198,11,4,0,yes,Kidney disease,64,no
+P0199,27,2,0,no,Kidney disease,22,yes
+P0200,40,1,1,yes,Diabetes,71,no
+P0201,7,1,1,no,Kidney disease,83,no
+P0202,35,3,2,yes,Heart disease,50,yes
+P0203,3,1,0,no,Heart disease,60,no
+P0204,31,5,0,yes,Diabetes,46,no
+P0205,15,5,1,yes,Asthma,85,no
+P0206,8,4,0,no,Heart disease,72,no
+P0207,18,1,0,yes,Asthma,67,no
+P0208,12,3,0,no,Heart disease,19,no
+P0209,4,5,0,no,Diabetes,67,no
+P0210,39,1,0,yes,Heart disease,53,no
+P0211,41,2,0,yes,Asthma,70,yes
+P0212,9,3,1,no,Kidney disease,37,no
+P0213,14,7,1,yes,Heart disease,28,no
+P0214,13,2,0,no,Diabetes,51,yes
+P0215,16,1,0,yes,Heart disease,53,no
+P0216,7,0,0,no,Asthma,59,no
+P0217,37,7,1,yes,Kidney disease,21,yes
+P0218,21,2,0,yes,Kidney disease,49,yes
+P0219,9,2,2,yes,Kidney disease,67,no
+P0220,14,2,0,no,Heart disease,83,no
+P0221,11,2,1,no,Kidney disease,27,no
+P0222,17,4,0,no,Heart disease,83,no
+P0223,31,3,0,yes,Kidney disease,42,no
+P0224,31,4,1,yes,Heart disease,74,no
+P0225,8,0,1,no,Diabetes,25,no
+P0226,21,5,0,no,Asthma,76,no
+P0227,10,7,0,no,Asthma,90,no
+P0228,4,4,2,no,Diabetes,55,no
+P0229,8,0,1,yes,Heart disease,62,no
+P0230,20,4,1,no,Asthma,38,no
+P0231,5,4,1,yes,Asthma,30,no
+P0232,11,7,1,yes,Heart disease,78,no
+P0233,27,2,1,no,Heart disease,85,no
+P0234,11,5,1,yes,Kidney disease,27,no
+P0235,11,2,1,no,Heart disease,75,no
+P0236,9,2,0,no,Heart disease,62,no
+P0237,3,2,1,no,Diabetes,75,no
+P0238,16,2,0,no,Kidney disease,65,no
+P0239,20,5,0,no,Heart disease,87,no
+P0240,21,3,2,yes,Diabetes,26,yes
+P0241,9,4,0,yes,Asthma,20,no
+P0242,9,8,0,no,Asthma,33,no
+P0243,34,4,0,yes,Kidney disease,26,no
+P0244,9,2,0,yes,Diabetes,68,no
+P0245,16,3,0,no,Kidney disease,58,no
+P0246,8,3,0,no,Asthma,81,no
+P0247,8,5,1,no,Asthma,85,no
+P0248,5,3,1,yes,Diabetes,47,no
+P0249,49,5,0,no,Asthma,78,no
+P0250,15,2,1,no,Asthma,57,no
+P0251,3,0,0,no,Asthma,80,yes
+P0252,20,4,1,no,Asthma,70,no
+P0253,19,3,0,yes,Asthma,53,no
+P0254,20,3,1,no,Heart disease,61,no
+P0255,47,7,1,no,Kidney disease,35,no
+P0256,19,3,1,yes,Heart disease,52,no
+P0257,20,6,0,no,Heart disease,21,no
+P0258,11,3,2,no,Kidney disease,65,no
+P0259,9,2,1,no,Kidney disease,25,no
+P0260,19,4,0,no,Kidney disease,70,no
+P0261,18,4,0,no,Kidney disease,85,no
+P0262,9,2,1,no,Asthma,77,yes
+P0263,13,1,2,no,Diabetes,47,yes
+P0264,20,7,0,yes,Kidney disease,59,no
+P0265,22,3,0,yes,Kidney disease,65,yes
+P0266,13,3,0,no,Kidney disease,67,no
+P0267,2,4,1,no,Kidney disease,50,no
+P0268,23,5,2,no,Heart disease,33,no
+P0269,15,3,1,yes,Kidney disease,31,no
+P0270,9,8,0,no,Kidney disease,30,no
+P0271,13,2,1,no,Heart disease,20,no
+P0272,7,3,1,no,Heart disease,78,no
+P0273,23,1,1,no,Asthma,49,no
+P0274,15,0,2,no,Asthma,35,yes
+P0275,4,5,2,yes,Asthma,80,no
+P0276,24,2,0,yes,Asthma,50,no
+P0277,27,4,0,yes,Diabetes,74,yes
+P0278,17,2,0,no,Diabetes,83,no
+P0279,28,4,0,no,Diabetes,43,no
+P0280,5,2,1,no,Heart disease,29,no
+P0281,44,2,1,no,Asthma,28,no
+P0282,24,0,0,no,Heart disease,68,no
+P0283,38,3,2,yes,Kidney disease,63,yes
+P0284,5,2,0,yes,Heart disease,37,no
+P0285,12,4,0,no,Asthma,66,no
+P0286,15,1,1,yes,Asthma,64,yes
+P0287,60,2,2,yes,Heart disease,83,no
+P0288,19,3,1,no,Asthma,78,yes
+P0289,7,2,1,no,Asthma,42,no
+P0290,28,4,1,yes,Heart disease,78,no
+P0291,22,3,1,yes,Asthma,64,no
+P0292,11,0,0,no,Heart disease,75,no
+P0293,34,2,1,no,Heart disease,86,no
+P0294,41,3,3,yes,Diabetes,56,yes
+P0295,16,2,2,no,Diabetes,27,no
+P0296,9,5,3,no,Asthma,58,no
+P0297,31,1,1,no,Asthma,83,yes
+P0298,26,6,0,yes,Diabetes,31,no
+P0299,16,2,0,no,Asthma,36,no
+P0300,10,1,1,no,Kidney disease,27,no
+P0301,16,3,1,yes,Kidney disease,78,yes
+P0302,27,2,0,no,Heart disease,73,no
+P0303,20,5,1,yes,Diabetes,48,no
+P0304,1,2,0,yes,Asthma,22,no
+P0305,30,3,1,yes,Kidney disease,87,yes
+P0306,58,4,1,no,Kidney disease,87,no
+P0307,26,9,1,no,Kidney disease,40,no
+P0308,35,2,1,yes,Asthma,32,no
+P0309,20,6,1,yes,Heart disease,83,no
+P0310,66,3,0,no,Asthma,71,yes
+P0311,20,2,1,no,Asthma,46,no
+P0312,48,3,1,yes,Diabetes,51,yes
+P0313,51,0,0,no,Kidney disease,67,no
+P0314,18,2,0,no,Kidney disease,63,no
+P0315,35,2,1,no,Diabetes,30,no
+P0316,5,1,1,no,Heart disease,74,no
+P0317,26,3,1,yes,Kidney disease,36,no
+P0318,5,3,1,no,Heart disease,40,no
+P0319,29,6,2,no,Diabetes,80,yes
+P0320,14,3,1,no,Kidney disease,79,yes
+P0321,17,6,0,no,Diabetes,70,no
+P0322,10,5,0,yes,Diabetes,74,yes
+P0323,24,1,1,no,Heart disease,34,yes
+P0324,32,2,1,yes,Asthma,61,no
+P0325,10,0,0,yes,Asthma,25,no
+P0326,16,7,0,yes,Diabetes,60,no
+P0327,24,3,0,yes,Asthma,73,yes
+P0328,12,3,0,yes,Heart disease,47,yes
+P0329,45,2,0,no,Kidney disease,64,no
+P0330,68,5,0,no,Asthma,89,yes
+P0331,24,5,0,no,Asthma,39,no
+P0332,19,2,1,no,Asthma,47,yes
+P0333,22,1,1,no,Asthma,52,no
+P0334,10,4,0,no,Heart disease,36,no
+P0335,6,4,0,no,Heart disease,56,no
+P0336,11,8,0,yes,Kidney disease,59,no
+P0337,24,4,1,no,Asthma,49,yes
+P0338,16,2,0,no,Kidney disease,86,yes
+P0339,10,3,0,no,Kidney disease,83,no
+P0340,9,3,2,no,Diabetes,86,no
+P0341,20,2,1,yes,Heart disease,59,no
+P0342,16,3,1,no,Diabetes,61,no
+P0343,33,2,1,yes,Asthma,25,no
+P0344,9,3,1,no,Kidney disease,47,no
+P0345,87,2,0,no,Asthma,44,no
+P0346,19,1,2,no,Kidney disease,73,yes
+P0347,70,4,0,yes,Kidney disease,77,no
+P0348,16,2,0,no,Diabetes,59,no
+P0349,29,4,2,yes,Kidney disease,20,no
+P0350,14,4,0,no,Kidney disease,79,no
+P0351,58,2,0,no,Asthma,56,yes
+P0352,33,5,1,no,Heart disease,79,no
+P0353,12,1,0,no,Asthma,42,no
+P0354,18,1,3,no,Asthma,70,no
+P0355,33,6,0,yes,Asthma,74,no
+P0356,4,4,1,no,Diabetes,90,no
+P0357,11,1,1,no,Heart disease,85,no
+P0358,13,3,0,yes,Asthma,66,no
+P0359,2,1,1,no,Heart disease,24,no
+P0360,25,5,4,no,Diabetes,90,no
+P0361,67,0,0,yes,Kidney disease,38,yes
+P0362,4,3,0,yes,Heart disease,66,no
+P0363,7,0,0,yes,Heart disease,48,no
+P0364,22,3,1,no,Kidney disease,34,no
+P0365,26,4,2,yes,Asthma,84,no
+P0366,25,3,0,no,Diabetes,64,no
+P0367,16,3,0,no,Heart disease,44,no
+P0368,13,3,2,yes,Heart disease,75,yes
+P0369,4,2,0,no,Asthma,90,no
+P0370,63,2,0,no,Heart disease,49,no
+P0371,47,2,3,no,Diabetes,43,yes
+P0372,12,3,0,no,Heart disease,31,yes
+P0373,20,1,2,no,Kidney disease,44,no
+P0374,16,2,0,no,Heart disease,44,no
+P0375,15,1,0,no,Heart disease,86,no
+P0376,8,4,0,no,Diabetes,76,no
+P0377,77,0,0,yes,Heart disease,49,yes
+P0378,17,4,2,no,Heart disease,34,no
+P0379,33,6,0,no,Asthma,69,yes
+P0380,18,4,0,no,Diabetes,19,no
+P0381,25,3,1,yes,Diabetes,64,no
+P0382,54,4,0,no,Kidney disease,83,yes
+P0383,22,3,2,no,Diabetes,51,no
+P0384,52,3,1,no,Asthma,89,no
+P0385,12,3,0,yes,Kidney disease,71,no
+P0386,32,1,2,yes,Kidney disease,82,no
+P0387,49,3,1,no,Kidney disease,46,yes
+P0388,34,5,0,no,Heart disease,77,no
+P0389,12,6,2,no,Diabetes,48,no
+P0390,15,2,0,no,Asthma,72,yes
+P0391,12,4,1,no,Diabetes,46,no
+P0392,26,4,1,yes,Heart disease,59,no
+P0393,18,4,0,yes,Diabetes,21,no
+P0394,11,5,0,yes,Diabetes,66,no
+P0395,7,2,0,yes,Kidney disease,85,no
+P0396,12,4,1,no,Heart disease,73,no
+P0397,20,4,2,no,Diabetes,39,no
+P0398,33,4,0,yes,Heart disease,42,no
+P0399,26,2,0,yes,Kidney disease,89,no
+P0400,32,2,2,no,Heart disease,33,yes
+P0401,45,1,0,no,Heart disease,67,no
+P0402,27,6,1,no,Diabetes,69,yes
+P0403,6,2,1,yes,Kidney disease,65,yes
+P0404,17,2,1,no,Heart disease,63,no
+P0405,6,2,1,no,Kidney disease,90,no
+P0406,22,2,1,no,Asthma,91,yes
+P0407,4,4,0,no,Heart disease,47,no
+P0408,19,2,1,no,Asthma,49,no
+P0409,22,3,1,no,Heart disease,36,no
+P0410,30,3,0,no,Heart disease,49,yes
+P0411,20,0,3,yes,Asthma,86,no
+P0412,89,1,2,no,Kidney disease,27,yes
+P0413,14,2,2,no,Heart disease,27,no
+P0414,35,2,0,yes,Asthma,20,no
+P0415,14,5,0,yes,Kidney disease,42,no
+P0416,9,2,1,yes,Kidney disease,29,no
+P0417,14,3,1,yes,Asthma,68,no
+P0418,6,2,1,yes,Diabetes,62,no
+P0419,23,4,0,no,Heart disease,83,no
+P0420,4,4,2,no,Heart disease,89,no
+P0421,35,3,1,no,Heart disease,39,no
+P0422,19,1,2,no,Diabetes,27,no
+P0423,32,3,1,no,Kidney disease,87,no
+P0424,7,1,2,no,Heart disease,30,no
+P0425,51,2,2,yes,Asthma,24,yes
+P0426,43,2,1,no,Diabetes,68,yes
+P0427,38,5,0,no,Asthma,74,no
+P0428,18,6,0,no,Kidney disease,41,no
+P0429,34,3,0,no,Asthma,57,yes
+P0430,19,5,1,no,Diabetes,22,no
+P0431,45,1,0,no,Asthma,41,yes
+P0432,4,5,0,yes,Diabetes,83,no
+P0433,21,5,2,no,Diabetes,76,no
+P0434,47,2,1,no,Heart disease,29,no
+P0435,35,1,1,no,Asthma,86,yes
+P0436,37,1,2,no,Asthma,50,yes
+P0437,34,7,1,no,Asthma,41,yes
+P0438,23,2,0,no,Kidney disease,74,no
+P0439,10,5,0,no,Asthma,42,no
+P0440,28,2,1,yes,Heart disease,75,no
+P0441,15,0,1,yes,Kidney disease,19,yes
+P0442,17,3,1,yes,Kidney disease,88,no
+P0443,19,2,1,no,Diabetes,75,no
+P0444,20,5,2,no,Asthma,62,no
+P0445,9,4,1,no,Heart disease,90,no
+P0446,32,1,0,yes,Heart disease,29,no
+P0447,23,0,0,yes,Heart disease,24,no
+P0448,43,3,0,yes,Asthma,24,no
+P0449,68,4,1,no,Kidney disease,56,yes
+P0450,34,3,0,no,Asthma,65,no
+P0451,22,0,2,yes,Diabetes,47,yes
+P0452,6,4,2,yes,Diabetes,58,no
+P0453,20,3,1,no,Heart disease,81,no
+P0454,23,3,0,no,Diabetes,37,no
+P0455,25,5,1,no,Diabetes,30,no
+P0456,21,2,0,yes,Heart disease,31,no
+P0457,14,3,1,yes,Diabetes,78,no
+P0458,37,1,0,no,Diabetes,44,no
+P0459,23,1,0,no,Heart disease,86,no
+P0460,40,2,0,yes,Asthma,40,yes
+P0461,12,3,1,no,Kidney disease,63,no
+P0462,26,4,0,no,Heart disease,44,no
+P0463,44,5,1,no,Heart disease,49,no
+P0464,44,3,0,no,Diabetes,44,no
+P0465,8,6,1,no,Kidney disease,35,no
+P0466,19,2,0,no,Diabetes,73,yes
+P0467,16,3,0,yes,Kidney disease,49,no
+P0468,44,6,0,no,Kidney disease,52,no
+P0469,27,2,0,no,Kidney disease,57,no
+P0470,12,7,0,yes,Heart disease,80,no
+P0471,20,9,0,no,Kidney disease,51,no
+P0472,14,3,0,no,Heart disease,55,no
+P0473,21,0,1,yes,Diabetes,58,no
+P0474,15,5,0,no,Kidney disease,40,no
+P0475,24,1,0,no,Heart disease,20,no
+P0476,44,3,0,yes,Kidney disease,86,no
+P0477,77,4,0,no,Asthma,26,yes
+P0478,35,3,2,yes,Asthma,66,yes
+P0479,63,4,0,no,Diabetes,79,yes
+P0480,32,2,2,no,Kidney disease,80,no
+P0481,34,2,1,no,Diabetes,45,no
+P0482,28,2,1,no,Heart disease,36,no
+P0483,19,7,2,no,Asthma,21,no
+P0484,2,6,1,no,Heart disease,90,no
+P0485,9,5,0,yes,Kidney disease,86,no
+P0486,17,0,1,yes,Diabetes,65,yes
+P0487,27,4,0,no,Kidney disease,33,yes
+P0488,10,5,1,no,Diabetes,46,no
+P0489,20,2,0,no,Heart disease,88,no
+P0490,18,4,0,no,Heart disease,37,no
+P0491,18,2,1,no,Kidney disease,84,no
+P0492,21,5,1,no,Asthma,26,no
+P0493,30,2,0,no,Asthma,51,no
+P0494,16,3,0,no,Heart disease,21,no
+P0495,18,3,0,no,Diabetes,46,no
+P0496,10,2,3,no,Diabetes,33,no
+P0497,15,2,1,no,Kidney disease,90,no
+P0498,10,2,0,no,Heart disease,41,yes
+P0499,27,2,1,no,Asthma,39,yes
+P0500,68,6,0,no,Heart disease,57,yes
+P0501,60,4,1,yes,Heart disease,43,yes
+P0502,12,2,1,no,Heart disease,48,no
+P0503,28,2,0,no,Asthma,46,no
+P0504,21,2,0,no,Asthma,22,no
+P0505,4,2,0,no,Diabetes,46,no
+P0506,2,4,0,no,Heart disease,29,no
+P0507,11,2,0,no,Heart disease,22,no
+P0508,17,0,0,no,Diabetes,20,no
+P0509,6,3,0,no,Asthma,60,no
+P0510,8,2,0,yes,Heart disease,21,no
+P0511,9,0,3,yes,Kidney disease,43,no
+P0512,8,3,2,no,Heart disease,40,yes
+P0513,6,3,0,no,Asthma,48,no
+P0514,16,3,0,no,Heart disease,65,yes
+P0515,30,2,0,no,Kidney disease,53,no
+P0516,24,4,0,no,Heart disease,30,no
+P0517,9,3,1,no,Diabetes,90,no
+P0518,17,2,2,no,Asthma,83,no
+P0519,20,1,0,no,Diabetes,52,no
+P0520,3,9,0,yes,Kidney disease,91,no
+P0521,37,2,1,no,Diabetes,38,no
+P0522,11,3,0,no,Kidney disease,63,no
+P0523,6,1,2,no,Heart disease,90,yes
+P0524,83,2,2,yes,Kidney disease,22,yes
+P0525,8,2,0,yes,Asthma,30,yes
+P0526,15,1,1,no,Kidney disease,32,no
+P0527,10,3,1,yes,Asthma,81,no
+P0528,37,6,0,no,Diabetes,56,no
+P0529,15,4,1,yes,Asthma,51,no
+P0530,5,3,1,no,Kidney disease,87,no
+P0531,2,4,1,no,Heart disease,62,no
+P0532,12,3,2,no,Heart disease,90,no
+P0533,63,7,0,yes,Asthma,91,no
+P0534,8,4,0,yes,Asthma,72,no
+P0535,43,3,0,no,Diabetes,21,no
+P0536,9,2,1,no,Heart disease,83,no
+P0537,17,4,2,yes,Asthma,37,yes
+P0538,23,3,0,no,Kidney disease,26,no
+P0539,17,1,0,no,Heart disease,32,no
+P0540,2,2,2,yes,Heart disease,56,yes
+P0541,12,3,2,no,Asthma,63,no
+P0542,24,3,0,no,Kidney disease,53,no
+P0543,12,4,3,yes,Asthma,58,yes
+P0544,26,2,0,yes,Asthma,34,no
+P0545,5,3,0,no,Heart disease,26,no
+P0546,86,5,0,yes,Kidney disease,60,no
+P0547,7,7,1,no,Kidney disease,74,no
+P0548,18,2,1,no,Kidney disease,60,no
+P0549,18,3,1,no,Diabetes,64,no
+P0550,34,2,2,no,Heart disease,89,no
+P0551,15,4,0,yes,Diabetes,46,yes
+P0552,20,2,0,no,Kidney disease,23,no
+P0553,18,4,0,no,Kidney disease,38,no
+P0554,27,1,3,yes,Asthma,40,yes
+P0555,26,1,0,no,Heart disease,67,no
+P0556,19,2,2,yes,Diabetes,31,no
+P0557,34,3,1,no,Kidney disease,66,no
+P0558,48,0,1,yes,Asthma,35,no
+P0559,11,3,1,no,Diabetes,54,no
+P0560,12,1,2,yes,Heart disease,42,yes
+P0561,12,4,0,no,Kidney disease,75,no
+P0562,11,3,1,no,Kidney disease,45,no
+P0563,11,2,0,no,Kidney disease,45,no
+P0564,20,4,2,yes,Kidney disease,88,no
+P0565,32,2,2,yes,Asthma,24,yes
+P0566,11,5,0,no,Asthma,42,no
+P0567,26,1,2,no,Diabetes,42,no
+P0568,14,2,1,yes,Kidney disease,54,no
+P0569,84,5,0,no,Asthma,34,yes
+P0570,23,3,0,no,Heart disease,31,no
+P0571,31,8,0,no,Kidney disease,20,no
+P0572,8,7,2,yes,Asthma,35,no
+P0573,9,0,2,yes,Diabetes,69,yes
+P0574,22,2,0,no,Kidney disease,34,no
+P0575,10,1,0,no,Heart disease,37,no
+P0576,18,6,0,yes,Heart disease,60,no
+P0577,41,2,0,yes,Asthma,55,yes
+P0578,10,2,0,yes,Asthma,40,no
+P0579,10,2,2,no,Diabetes,39,no
+P0580,21,2,4,no,Diabetes,39,yes
+P0581,15,1,2,no,Asthma,20,yes
+P0582,29,2,1,no,Heart disease,57,no
+P0583,17,4,0,no,Kidney disease,54,no
+P0584,8,3,0,no,Kidney disease,20,no
+P0585,2,2,2,no,Diabetes,45,yes
+P0586,24,4,0,no,Asthma,82,no
+P0587,11,5,0,no,Diabetes,58,no
+P0588,20,2,3,no,Heart disease,22,no
+P0589,3,3,1,no,Kidney disease,61,no
+P0590,10,1,2,yes,Asthma,49,yes
+P0591,24,1,1,no,Heart disease,81,no
+P0592,37,1,1,no,Kidney disease,91,no
+P0593,38,2,1,no,Heart disease,30,yes
+P0594,43,3,0,yes,Asthma,31,yes
+P0595,18,2,0,no,Asthma,75,no
+P0596,36,2,0,no,Kidney disease,22,no
+P0597,24,6,0,yes,Heart disease,65,no
+P0598,15,1,0,no,Heart disease,54,yes
+P0599,13,1,2,no,Heart disease,23,yes
+P0600,10,3,1,yes,Kidney disease,65,no
+P0601,37,4,1,no,Diabetes,75,no
+P0602,19,2,1,yes,Heart disease,46,no
+P0603,10,1,0,yes,Diabetes,30,no
+P0604,17,1,0,yes,Heart disease,35,no
+P0605,60,6,0,yes,Diabetes,25,no
+P0606,5,4,0,no,Diabetes,69,no
+P0607,5,1,0,no,Asthma,56,yes
+P0608,47,2,0,no,Asthma,62,no
+P0609,5,1,1,no,Asthma,59,no
+P0610,46,0,3,no,Diabetes,44,yes
+P0611,12,2,1,yes,Asthma,79,no
+P0612,25,1,0,yes,Asthma,63,yes
+P0613,44,3,0,no,Kidney disease,38,yes
+P0614,44,2,0,no,Diabetes,80,no
+P0615,32,2,1,no,Heart disease,34,yes
+P0616,19,2,1,yes,Heart disease,56,yes
+P0617,15,4,0,yes,Asthma,28,no
+P0618,16,0,0,no,Heart disease,47,no
+P0619,51,2,2,no,Heart disease,70,no
+P0620,24,5,1,yes,Heart disease,63,yes
+P0621,41,3,0,no,Heart disease,83,no
+P0622,1,2,0,yes,Heart disease,55,yes
+P0623,14,5,0,no,Kidney disease,29,no
+P0624,24,4,1,no,Kidney disease,26,no
+P0625,14,3,0,no,Heart disease,89,no
+P0626,69,3,0,yes,Kidney disease,84,no
+P0627,7,3,0,no,Diabetes,82,no
+P0628,28,3,1,no,Diabetes,28,yes
+P0629,35,2,1,no,Kidney disease,28,no
+P0630,10,2,2,no,Heart disease,73,no
+P0631,34,5,0,yes,Kidney disease,85,yes
+P0632,26,2,0,no,Kidney disease,50,no
+P0633,99,3,1,no,Diabetes,69,yes
+P0634,49,4,0,no,Diabetes,76,no
+P0635,19,3,2,no,Asthma,85,no
+P0636,37,2,1,yes,Heart disease,57,yes
+P0637,26,2,0,no,Asthma,78,no
+P0638,13,2,2,no,Heart disease,78,no
+P0639,31,2,1,yes,Diabetes,64,no
+P0640,27,7,1,no,Heart disease,53,no
+P0641,53,1,0,yes,Diabetes,20,no
+P0642,5,1,0,no,Heart disease,37,no
+P0643,6,2,1,no,Kidney disease,26,yes
+P0644,10,3,1,no,Heart disease,75,no
+P0645,31,5,3,no,Asthma,80,no
+P0646,40,2,0,no,Diabetes,79,no
+P0647,18,0,0,yes,Heart disease,39,no
+P0648,23,1,0,yes,Kidney disease,55,no
+P0649,20,4,1,no,Heart disease,46,no
+P0650,4,1,0,yes,Heart disease,86,yes
+P0651,10,3,0,no,Diabetes,35,no
+P0652,36,2,1,no,Diabetes,70,yes
+P0653,34,6,1,no,Diabetes,43,no
+P0654,42,4,0,yes,Heart disease,87,no
+P0655,31,3,1,yes,Kidney disease,48,no
+P0656,1,1,1,no,Heart disease,33,no
+P0657,24,2,0,no,Asthma,44,no
+P0658,25,0,0,no,Kidney disease,87,no
+P0659,6,2,3,no,Heart disease,52,yes
+P0660,61,1,1,no,Heart disease,75,no
+P0661,17,0,1,yes,Kidney disease,26,
+P0662,37,3,2,no,Heart disease,87,
+P0663,33,4,2,yes,Kidney disease,51,
+P0664,30,1,1,no,Diabetes,44,
+P0665,48,1,1,no,Kidney disease,37,
+P0666,18,2,1,yes,Diabetes,59,
+P0667,37,2,0,no,Heart disease,70,
+P0668,27,2,1,no,Diabetes,84,
+P0669,7,3,1,yes,Heart disease,57,
+P0670,12,4,0,no,Heart disease,68,
+P0671,7,2,1,yes,Asthma,76,
+P0672,4,4,3,no,Kidney disease,40,
+P0673,27,6,0,yes,Kidney disease,74,
+P0674,5,1,1,no,Heart disease,40,
+P0675,38,3,0,no,Heart disease,52,
+P0676,16,2,0,no,Asthma,88,
+P0677,16,1,0,no,Heart disease,56,
+P0678,6,2,0,yes,Asthma,68,
+P0679,25,3,1,no,Asthma,74,
+P0680,9,2,1,no,Kidney disease,22,
+P0681,30,0,1,yes,Kidney disease,87,
+P0682,31,7,0,no,Diabetes,37,
+P0683,4,2,1,no,Kidney disease,52,
+P0684,27,1,2,no,Heart disease,59,
+P0685,2,2,2,yes,Kidney disease,54,
+P0686,34,1,0,no,Kidney disease,32,
+P0687,2,3,0,no,Diabetes,67,
+P0688,8,2,1,no,Kidney disease,53,
+P0689,45,4,1,no,Heart disease,47,
+P0690,23,0,0,yes,Heart disease,67,
+P0691,31,5,1,yes,Diabetes,52,
+P0692,1,3,0,yes,Kidney disease,25,
+P0693,33,3,0,no,Kidney disease,91,
+P0694,10,4,0,no,Diabetes,37,
+P0695,55,2,0,yes,Asthma,69,
+P0696,20,1,0,no,Kidney disease,83,
+P0697,18,1,0,yes,Asthma,22,
+P0698,4,1,0,no,Heart disease,21,
+P0699,9,5,0,no,Diabetes,56,
+P0700,19,4,0,no,Asthma,27,
+P0701,47,4,0,yes,Kidney disease,56,
+P0702,45,3,0,no,Kidney disease,78,
+P0703,16,2,1,yes,Diabetes,79,
+P0704,7,2,1,no,Asthma,68,
+P0705,6,4,0,yes,Heart disease,86,
+P0706,56,3,0,yes,Kidney disease,53,
+P0707,24,2,0,yes,Diabetes,61,
+P0708,8,5,2,yes,Asthma,81,
+P0709,51,3,1,no,Asthma,46,
+P0710,29,2,1,yes,Kidney disease,34,
+P0711,33,3,2,no,Kidney disease,88,
+P0712,35,4,0,yes,Asthma,19,
+P0713,25,3,0,no,Asthma,27,
+P0714,13,3,2,yes,Heart disease,78,
+P0715,4,3,0,no,Heart disease,66,
+P0716,6,3,0,no,Diabetes,65,
+P0717,9,2,0,yes,Asthma,70,
+P0718,28,5,0,no,Kidney disease,43,
+P0719,11,5,0,yes,Kidney disease,78,
+P0720,34,4,1,yes,Diabetes,61,

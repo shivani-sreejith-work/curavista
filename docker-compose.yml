@@ -1,0 +1,78 @@
+# Only the database:       docker compose up -d
+# The whole app:           docker compose --profile app up --build
+# Airflow (optional):      docker compose --profile airflow up --build
+# Every address below works only on this computer. Change all passwords before you put this online.
+name: careplan
+
+x-project: &project
+  DATABASE_URL: postgresql+psycopg2://careplan:careplan@db:5432/careplan
+  PGHOST: db
+  PGPORT: "5432"
+  HOME: /home/curavista
+
+services:
+  db:
+    image: pgvector/pgvector:pg18
+    environment:
+      POSTGRES_USER: careplan
+      POSTGRES_PASSWORD: careplan
+      POSTGRES_DB: careplan
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - db_data:/var/lib/postgresql  # keeps the data when Docker restarts
+    healthcheck:
+      test: pg_isready -h 127.0.0.1 -U careplan
+      interval: 2s
+      retries: 30
+
+  prepare:  # fills the database the first time, then stops
+    profiles: [app, airflow]
+    image: curavista-back
+    build: {context: ., dockerfile: docker/back.Dockerfile}
+    command: python docker/prepare.py
+    environment: *project
+    volumes: [models:/home/curavista/careplan_mlflow, downloads:/home/curavista/.cache]
+    depends_on: {db: {condition: service_healthy}}
+
+  api:  # the back end. It uses the database user that must follow the rules
+    profiles: [app]
+    image: curavista-back
+    environment:
+      <<: *project
+      DATABASE_URL: postgresql+psycopg2://curavista_app:app@db:5432/careplan
+    volumes: [models:/home/curavista/careplan_mlflow, downloads:/home/curavista/.cache]
+    depends_on: {prepare: {condition: service_completed_successfully}}
+    healthcheck:
+      test: python -c "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/me')"
+      interval: 5s
+      start_period: 90s
+      retries: 20
+
+  web:
+    profiles: [app]
+    build: {context: ., dockerfile: docker/web.Dockerfile}
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on: {api: {condition: service_healthy}}
+
+  airflow:  # brings in new data every week. It uses the database user that can't open any hospital's tables
+    profiles: [airflow]
+    build: {context: ., dockerfile: docker/airflow.Dockerfile}
+    command: standalone
+    environment:
+      <<: *project
+      DATABASE_URL: postgresql+psycopg2://curavista_models:models@db:5432/careplan
+      PGUSER: curavista_models
+      PGPASSWORD: models
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_ALL_ADMINS: "true"  # no password, because only this computer can open it
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes: [models:/home/curavista/careplan_mlflow, downloads:/home/curavista/.cache]
+    depends_on: {prepare: {condition: service_completed_successfully}}
+
+volumes:
+  db_data:
+  models:
+  downloads:

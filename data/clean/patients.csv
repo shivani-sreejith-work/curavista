@@ -1,0 +1,3001 @@
+patient_id,age,condition,language,state,past_visits,wait_days,got_reminder,dropped_out
+1,49,Cancer,Hindi,TX,2,14,1,0
+2,43,Diabetes,Spanish,TX,1,11,0,1
+3,48,Diabetes,English,FL,3,21,0,0
+4,56,Heart disease,Hindi,FL,3,7,0,0
+5,75,Diabetes,Spanish,IL,1,3,1,1
+6,42,Diabetes,English,TX,0,3,0,0
+7,62,Diabetes,Spanish,TX,2,4,0,0
+8,54,Diabetes,English,TX,2,20,1,0
+9,57,Kidney disease,English,IL,1,13,0,1
+10,77,Asthma,English,IL,3,4,1,0
+11,70,Diabetes,English,FL,2,18,1,0
+12,82,Asthma,English,NY,2,2,1,0
+13,59,Diabetes,Hindi,IL,4,26,0,1
+14,51,Cancer,English,IL,2,1,0,0
+15,58,Diabetes,English,NY,3,22,1,1
+16,65,Diabetes,English,FL,0,3,0,1
+17,64,Diabetes,English,IL,0,14,1,0
+18,45,Cancer,Spanish,TX,2,1,1,0
+19,63,Cancer,Spanish,TX,3,4,0,0
+20,65,Heart disease,English,NY,2,2,0,0
+21,95,Asthma,English,CA,1,23,0,0
+22,90,Asthma,English,FL,0,2,0,0
+23,49,Asthma,English,IL,2,5,0,0
+24,57,Cancer,Spanish,CA,3,1,0,0
+25,40,Cancer,Spanish,IL,0,8,1,0
+26,53,Cancer,English,FL,3,49,0,1
+27,66,Heart disease,English,IL,4,4,1,0
+28,80,Cancer,English,NY,0,46,0,1
+29,51,Diabetes,English,CA,1,9,1,0
+30,52,Kidney disease,English,NY,3,4,0,1
+31,29,Heart disease,English,CA,5,13,0,0
+32,59,Asthma,English,TX,3,0,1,0
+33,46,Kidney disease,Spanish,IL,2,15,1,1
+34,54,Cancer,English,IL,1,8,0,0
+35,48,Kidney disease,English,CA,3,6,1,0
+36,60,Cancer,English,TX,3,12,1,1
+37,35,Diabetes,English,CA,0,4,1,0
+38,39,Diabetes,English,TX,3,12,1,0
+39,93,Diabetes,English,IL,5,20,1,0
+40,42,Kidney disease,Spanish,CA,3,2,1,0
+41,45,Cancer,English,NY,3,5,0,0
+42,89,Heart disease,English,IL,3,15,1,0
+43,95,Cancer,Spanish,IL,3,1,1,0
+44,44,Heart disease,English,TX,4,3,0,1
+45,56,Kidney disease,English,NY,0,5,0,0
+46,67,Kidney disease,English,FL,1,3,0,0
+47,87,Diabetes,English,CA,2,6,1,0
+48,47,Asthma,Spanish,TX,3,14,1,1
+49,58,Heart disease,Spanish,NY,1,16,1,0
+50,73,Diabetes,English,NY,3,32,1,0
+51,68,Kidney disease,English,FL,2,4,1,0
+52,56,Diabetes,English,NY,3,3,0,0
+53,59,Heart disease,Spanish,NY,2,2,1,0
+54,41,Diabetes,English,TX,1,5,0,0
+55,58,Cancer,Spanish,TX,2,6,1,1
+56,58,Cancer,English,IL,3,20,1,0
+57,65,Heart disease,English,IL,1,5,0,1
+58,53,Diabetes,English,CA,3,1,1,1
+59,69,Diabetes,English,NY,1,3,1,1
+60,77,Kidney disease,Spanish,CA,2,0,1,0
+61,64,Kidney disease,English,IL,2,14,0,0
+62,67,Kidney disease,English,FL,1,3,1,0
+63,62,Cancer,English,NY,0,0,0,0
+64,62,Cancer,English,NY,0,2,1,0
+65,51,Asthma,English,NY,4,8,1,0
+66,66,Asthma,English,TX,5,4,1,0
+67,60,Cancer,English,IL,2,9,0,0
+68,93,Heart disease,English,FL,6,6,1,0
+69,85,Cancer,Spanish,FL,1,4,0,0
+70,67,Diabetes,English,TX,0,8,1,0
+71,50,Diabetes,Spanish,CA,3,15,0,0
+72,45,Asthma,Spanish,FL,1,1,0,0
+73,79,Kidney disease,English,TX,3,4,0,0
+74,65,Diabetes,English,NY,1,2,1,0
+75,69,Diabetes,Spanish,TX,2,19,0,1
+76,35,Diabetes,English,IL,2,4,1,0
+77,75,Asthma,English,NY,2,9,1,0
+78,68,Heart disease,English,FL,1,3,1,0
+79,45,Heart disease,English,NY,1,2,0,1
+80,54,Diabetes,English,NY,1,2,0,0
+81,65,Kidney disease,Spanish,NY,2,7,0,1
+82,62,Cancer,English,FL,2,3,1,0
+83,57,Asthma,Spanish,IL,4,7,1,0
+84,60,Asthma,English,TX,3,11,0,0
+85,58,Diabetes,English,FL,4,5,1,0
+86,64,Kidney disease,English,TX,2,3,1,1
+87,84,Cancer,English,FL,1,8,1,0
+88,23,Asthma,English,IL,1,3,0,1
+89,58,Heart disease,English,NY,1,15,0,0
+90,64,Kidney disease,English,TX,1,2,1,0
+91,66,Kidney disease,English,IL,2,9,0,1
+92,56,Cancer,English,NY,2,13,1,0
+93,35,Diabetes,English,FL,0,60,1,1
+94,66,Kidney disease,English,CA,3,6,0,0
+95,87,Kidney disease,English,FL,1,19,0,0
+96,38,Cancer,English,IL,1,4,1,1
+97,74,Cancer,English,FL,3,0,0,1
+98,57,Heart disease,English,CA,1,0,1,0
+99,61,Diabetes,English,CA,1,6,0,0
+100,46,Kidney disease,English,IL,0,7,0,0
+101,56,Cancer,English,FL,1,5,1,0
+102,81,Heart disease,English,NY,3,3,0,0
+103,70,Asthma,English,TX,2,9,1,0
+104,87,Diabetes,Spanish,CA,1,1,0,1
+105,79,Diabetes,Spanish,FL,0,22,0,1
+106,68,Heart disease,English,NY,4,2,1,0
+107,88,Cancer,English,TX,3,23,0,1
+108,68,Heart disease,English,NY,1,12,0,0
+109,74,Diabetes,Hindi,FL,1,7,0,0
+110,57,Heart disease,English,TX,4,0,0,0
+111,62,Heart disease,English,TX,3,11,0,1
+112,51,Cancer,English,TX,0,10,0,0
+113,76,Cancer,English,TX,1,1,0,0
+114,44,Kidney disease,English,NY,0,28,0,1
+115,73,Kidney disease,English,TX,2,5,0,0
+116,59,Heart disease,English,NY,5,0,0,0
+117,79,Kidney disease,English,TX,5,8,0,0
+118,73,Cancer,Spanish,TX,2,11,1,0
+119,89,Diabetes,Spanish,IL,3,19,1,1
+120,72,Heart disease,English,IL,1,15,0,1
+121,38,Asthma,English,FL,1,10,0,1
+122,60,Kidney disease,English,TX,3,4,1,1
+123,44,Heart disease,Spanish,NY,1,0,1,0
+124,54,Diabetes,Spanish,CA,2,3,1,0
+125,84,Diabetes,English,FL,4,4,0,0
+126,71,Diabetes,Spanish,FL,2,4,1,0
+127,51,Asthma,English,NY,3,11,1,0
+128,46,Cancer,English,CA,8,39,0,1
+129,62,Cancer,English,CA,1,3,0,1
+130,43,Asthma,English,TX,3,70,1,1
+131,51,Kidney disease,English,CA,1,22,1,0
+132,66,Asthma,English,FL,2,1,1,0
+133,79,Diabetes,Spanish,IL,0,20,1,0
+134,71,Cancer,English,TX,2,4,1,0
+135,27,Kidney disease,Spanish,FL,1,12,1,0
+136,66,Asthma,Spanish,TX,2,10,0,0
+137,63,Heart disease,English,CA,2,23,0,1
+138,68,Heart disease,Spanish,NY,1,16,0,0
+139,86,Kidney disease,English,TX,1,7,1,0
+140,31,Diabetes,English,FL,0,6,1,0
+141,53,Cancer,English,NY,2,3,1,0
+142,70,Diabetes,English,IL,0,6,0,0
+143,38,Kidney disease,Spanish,CA,5,10,1,0
+144,84,Diabetes,English,FL,2,2,1,0
+145,67,Diabetes,English,IL,1,1,1,0
+146,74,Heart disease,English,FL,0,7,1,0
+147,53,Heart disease,English,CA,1,25,1,1
+148,74,Cancer,Spanish,TX,3,5,1,0
+149,78,Heart disease,English,NY,2,6,0,0
+150,65,Heart disease,Spanish,NY,3,1,1,0
+151,65,Cancer,English,TX,2,3,0,1
+152,66,Cancer,Spanish,CA,0,14,1,0
+153,49,Kidney disease,English,TX,1,24,1,1
+154,59,Cancer,English,TX,1,6,0,0
+155,59,Cancer,English,NY,2,1,1,0
+156,67,Asthma,English,IL,6,2,0,1
+157,76,Diabetes,Spanish,CA,0,1,1,0
+158,46,Asthma,English,NY,3,8,1,0
+159,60,Kidney disease,English,NY,3,33,0,1
+160,84,Heart disease,Spanish,NY,0,5,0,0
+161,50,Diabetes,English,IL,2,9,1,0
+162,49,Heart disease,English,CA,2,0,1,0
+163,65,Heart disease,Hindi,NY,1,5,0,0
+164,74,Cancer,English,CA,2,6,0,0
+165,62,Kidney disease,Spanish,IL,3,5,0,0
+166,81,Cancer,English,FL,1,0,0,0
+167,74,Diabetes,Spanish,CA,0,12,1,0
+168,74,Heart disease,English,NY,3,32,1,0
+169,70,Asthma,English,NY,2,9,0,0
+170,95,Heart disease,English,FL,2,7,1,0
+171,58,Cancer,Spanish,TX,1,3,1,0
+172,31,Asthma,English,CA,2,15,1,0
+173,86,Heart disease,Hindi,IL,0,9,0,0
+174,55,Asthma,English,CA,0,17,0,0
+175,63,Heart disease,English,IL,1,15,1,0
+176,81,Diabetes,Spanish,FL,0,14,0,1
+177,37,Heart disease,English,NY,1,2,0,0
+178,43,Cancer,English,NY,1,22,1,0
+179,37,Diabetes,Spanish,IL,3,4,0,0
+180,50,Kidney disease,English,CA,2,3,1,0
+181,68,Cancer,English,IL,2,22,1,0
+182,69,Diabetes,English,CA,2,4,0,0
+183,66,Kidney disease,English,IL,2,4,1,0
+184,40,Kidney disease,English,TX,0,15,1,0
+185,27,Diabetes,English,IL,5,1,0,0
+186,62,Diabetes,English,CA,1,19,0,1
+187,54,Heart disease,English,FL,3,2,1,0
+188,68,Cancer,English,FL,2,13,1,0
+189,72,Asthma,English,IL,2,8,1,0
+190,64,Cancer,English,CA,1,2,0,0
+191,73,Asthma,English,CA,3,8,0,0
+192,65,Diabetes,English,NY,1,8,1,0
+193,69,Asthma,Spanish,CA,1,13,1,0
+194,51,Kidney disease,English,NY,2,31,0,0
+195,59,Cancer,English,CA,0,12,1,0
+196,64,Cancer,English,IL,2,1,1,0
+197,74,Heart disease,English,FL,1,7,0,1
+198,56,Kidney disease,Spanish,IL,0,3,1,0
+199,69,Diabetes,Spanish,CA,3,21,1,0
+200,58,Heart disease,Spanish,TX,1,3,0,0
+201,60,Diabetes,English,FL,0,18,1,1
+202,74,Kidney disease,English,CA,1,4,0,1
+203,32,Cancer,English,CA,1,3,0,0
+204,42,Kidney disease,English,TX,1,13,1,0
+205,39,Asthma,English,NY,1,16,0,0
+206,26,Cancer,English,NY,2,4,1,0
+207,51,Cancer,English,CA,1,8,1,0
+208,73,Heart disease,Spanish,CA,2,3,1,0
+209,57,Cancer,English,NY,1,17,0,0
+210,64,Asthma,English,TX,0,10,1,1
+211,78,Kidney disease,Spanish,NY,2,4,0,0
+212,81,Cancer,Spanish,TX,3,16,0,1
+213,60,Kidney disease,English,TX,3,17,0,0
+214,82,Kidney disease,English,TX,6,1,1,0
+215,63,Cancer,English,TX,1,9,1,0
+216,49,Cancer,English,NY,4,8,0,0
+217,53,Diabetes,English,FL,3,3,1,0
+218,39,Heart disease,English,NY,3,10,1,0
+219,48,Kidney disease,English,CA,2,4,0,0
+220,56,Diabetes,English,FL,0,18,1,0
+221,74,Heart disease,English,FL,2,12,1,0
+222,87,Asthma,Spanish,IL,1,20,1,1
+223,41,Heart disease,English,FL,0,9,0,0
+224,67,Kidney disease,English,CA,2,17,0,1
+225,46,Asthma,English,NY,2,1,1,1
+226,69,Diabetes,Spanish,CA,2,3,0,1
+227,60,Heart disease,English,IL,2,6,1,1
+228,34,Asthma,Spanish,TX,3,0,1,0
+229,75,Kidney disease,English,NY,2,35,1,1
+230,52,Kidney disease,English,NY,1,9,0,0
+231,53,Kidney disease,English,FL,2,20,1,0
+232,45,Diabetes,English,FL,1,1,1,0
+233,52,Asthma,Spanish,CA,4,5,1,0
+234,68,Diabetes,English,CA,1,21,1,0
+235,59,Diabetes,English,NY,2,4,0,1
+236,66,Asthma,English,IL,1,1,0,0
+237,67,Cancer,English,IL,1,9,1,0
+238,81,Asthma,English,TX,0,7,0,0
+239,56,Kidney disease,English,TX,2,2,0,0
+240,39,Diabetes,Spanish,TX,2,17,1,1
+241,78,Cancer,Spanish,NY,3,11,0,0
+242,57,Kidney disease,Spanish,NY,2,41,1,0
+243,78,Cancer,English,NY,0,3,1,0
+244,67,Cancer,English,IL,1,15,0,0
+245,60,Cancer,English,TX,6,19,0,0
+246,67,Kidney disease,English,NY,1,17,0,1
+247,91,Diabetes,English,FL,1,9,1,0
+248,93,Kidney disease,English,IL,1,18,0,0
+249,63,Kidney disease,English,TX,2,6,1,0
+250,64,Kidney disease,English,CA,2,5,1,0
+251,78,Cancer,Spanish,TX,2,3,0,0
+252,49,Cancer,English,NY,1,12,1,0
+253,66,Heart disease,English,IL,2,57,1,1
+254,61,Heart disease,English,IL,2,9,1,0
+255,66,Kidney disease,English,CA,0,5,1,1
+256,49,Cancer,Spanish,FL,2,0,1,0
+257,38,Asthma,English,CA,2,4,0,1
+258,30,Diabetes,Spanish,TX,1,3,1,0
+259,45,Asthma,Spanish,IL,1,18,0,0
+260,55,Asthma,English,IL,2,9,1,0
+261,57,Kidney disease,English,CA,2,2,1,0
+262,91,Diabetes,English,CA,4,10,0,0
+263,78,Cancer,English,NY,6,8,1,0
+264,47,Cancer,English,FL,3,0,1,0
+265,67,Cancer,Hindi,FL,2,1,1,0
+266,55,Diabetes,English,IL,2,18,1,0
+267,57,Cancer,Spanish,IL,0,1,1,0
+268,64,Heart disease,English,IL,3,1,1,0
+269,71,Asthma,Hindi,NY,0,9,0,0
+270,56,Heart disease,English,IL,4,23,1,0
+271,77,Cancer,English,NY,1,3,0,0
+272,44,Asthma,English,IL,4,7,0,0
+273,62,Diabetes,English,FL,0,11,0,0
+274,95,Asthma,Spanish,CA,3,4,1,1
+275,65,Asthma,English,IL,1,15,0,0
+276,83,Diabetes,English,IL,1,17,1,0
+277,63,Diabetes,English,TX,3,8,1,0
+278,70,Kidney disease,English,FL,0,32,1,1
+279,61,Heart disease,English,FL,5,2,1,0
+280,59,Kidney disease,English,NY,2,15,0,0
+281,50,Cancer,English,NY,1,3,1,0
+282,68,Heart disease,English,TX,2,20,1,0
+283,49,Heart disease,English,IL,2,8,1,0
+284,71,Asthma,Spanish,IL,5,10,1,0
+285,78,Diabetes,English,IL,3,1,1,0
+286,67,Cancer,English,FL,1,11,1,1
+287,57,Heart disease,English,CA,2,2,1,0
+288,68,Diabetes,English,IL,3,17,0,0
+289,57,Heart disease,English,CA,1,10,1,0
+290,76,Cancer,English,CA,1,3,1,0
+291,34,Asthma,English,TX,0,8,0,0
+292,56,Diabetes,English,CA,1,16,1,0
+293,32,Kidney disease,English,NY,0,7,0,0
+294,39,Kidney disease,Hindi,FL,1,23,1,1
+295,82,Asthma,English,TX,2,6,0,0
+296,75,Kidney disease,English,CA,3,0,1,0
+297,51,Cancer,English,TX,3,11,1,0
+298,39,Kidney disease,English,NY,0,3,0,0
+299,18,Asthma,Spanish,NY,2,15,0,1
+300,53,Cancer,English,TX,2,5,1,0
+301,95,Diabetes,English,CA,0,25,1,0
+302,68,Cancer,English,FL,2,3,0,0
+303,53,Kidney disease,English,NY,1,14,1,0
+304,68,Kidney disease,Spanish,CA,1,13,0,1
+305,38,Cancer,English,NY,2,3,0,0
+306,57,Heart disease,Spanish,CA,2,13,0,0
+307,63,Asthma,English,TX,2,1,0,0
+308,60,Diabetes,Spanish,NY,0,4,0,0
+309,73,Diabetes,English,CA,4,19,0,0
+310,67,Cancer,English,TX,3,1,0,0
+311,72,Kidney disease,Spanish,CA,2,11,0,0
+312,51,Heart disease,English,TX,2,1,0,0
+313,75,Cancer,English,NY,2,4,0,1
+314,86,Heart disease,Hindi,TX,0,12,0,1
+315,47,Cancer,English,CA,0,2,0,0
+316,48,Diabetes,English,TX,0,10,1,0
+317,82,Cancer,English,CA,2,0,0,0
+318,59,Cancer,Spanish,NY,2,0,0,0
+319,83,Heart disease,Spanish,IL,2,4,1,0
+320,55,Heart disease,English,CA,1,0,0,1
+321,83,Asthma,English,NY,5,7,1,0
+322,63,Diabetes,English,TX,3,5,0,0
+323,65,Diabetes,English,CA,1,3,0,0
+324,85,Diabetes,Spanish,NY,1,4,0,0
+325,56,Kidney disease,English,TX,1,4,1,0
+326,47,Heart disease,English,FL,4,1,0,0
+327,55,Diabetes,English,FL,0,2,0,0
+328,68,Kidney disease,English,FL,6,3,1,0
+329,38,Diabetes,Spanish,CA,1,5,1,0
+330,71,Heart disease,English,TX,0,14,1,0
+331,53,Diabetes,English,NY,3,18,0,0
+332,79,Asthma,Spanish,IL,2,6,0,0
+333,26,Asthma,Spanish,CA,2,4,1,0
+334,50,Asthma,English,FL,1,4,1,0
+335,36,Heart disease,Spanish,IL,0,10,1,0
+336,49,Heart disease,English,TX,1,2,0,0
+337,65,Kidney disease,Spanish,FL,2,22,1,0
+338,59,Kidney disease,English,IL,1,20,1,1
+339,58,Diabetes,English,IL,6,39,0,0
+340,59,Asthma,English,NY,3,3,1,0
+341,65,Kidney disease,English,NY,2,17,0,0
+342,46,Cancer,English,NY,1,49,0,1
+343,72,Asthma,English,TX,2,7,1,0
+344,71,Diabetes,English,IL,2,8,0,0
+345,67,Diabetes,English,CA,3,0,0,0
+346,70,Diabetes,English,CA,0,33,1,0
+347,66,Diabetes,English,NY,2,6,0,1
+348,92,Kidney disease,Spanish,IL,5,71,0,1
+349,60,Asthma,Hindi,IL,3,1,0,0
+350,57,Asthma,English,NY,0,13,0,0
+351,50,Heart disease,English,TX,3,1,1,0
+352,46,Kidney disease,English,TX,0,5,1,0
+353,43,Diabetes,English,FL,3,9,1,1
+354,48,Kidney disease,Spanish,TX,3,11,1,0
+355,60,Diabetes,English,FL,4,3,1,0
+356,67,Diabetes,English,CA,1,5,0,0
+357,62,Diabetes,English,TX,0,8,1,0
+358,50,Asthma,English,IL,5,8,1,0
+359,75,Heart disease,Spanish,NY,4,5,1,0
+360,73,Cancer,English,CA,1,1,0,0
+361,59,Cancer,English,TX,1,18,1,0
+362,52,Asthma,English,TX,1,1,0,0
+363,70,Heart disease,Spanish,TX,2,22,0,0
+364,64,Diabetes,English,NY,2,42,1,0
+365,40,Heart disease,Spanish,IL,2,2,1,0
+366,60,Heart disease,Spanish,NY,5,6,1,0
+367,65,Asthma,English,FL,4,1,0,0
+368,48,Asthma,Spanish,CA,2,12,1,0
+369,64,Diabetes,English,CA,3,6,1,0
+370,40,Asthma,English,IL,4,16,1,1
+371,82,Diabetes,English,NY,2,2,0,0
+372,80,Asthma,English,FL,1,3,1,1
+373,58,Heart disease,English,FL,2,14,0,0
+374,67,Heart disease,English,IL,2,1,1,0
+375,25,Cancer,English,IL,0,4,1,0
+376,44,Heart disease,English,CA,0,7,1,0
+377,57,Asthma,English,TX,3,4,0,0
+378,45,Kidney disease,English,CA,1,12,0,0
+379,72,Kidney disease,English,TX,0,5,0,0
+380,91,Cancer,Hindi,NY,2,5,1,0
+381,44,Cancer,Spanish,TX,3,15,1,0
+382,49,Cancer,English,CA,1,31,0,1
+383,65,Asthma,English,FL,1,0,1,1
+384,86,Cancer,English,FL,4,17,1,0
+385,43,Cancer,Spanish,NY,0,13,1,0
+386,65,Cancer,English,CA,4,22,0,0
+387,89,Heart disease,Spanish,TX,2,2,0,0
+388,37,Cancer,English,NY,2,13,0,1
+389,42,Asthma,English,NY,2,5,0,0
+390,55,Cancer,Spanish,IL,0,8,1,0
+391,54,Kidney disease,English,IL,0,2,0,0
+392,74,Kidney disease,Spanish,IL,3,5,1,0
+393,65,Cancer,English,FL,0,19,0,1
+394,35,Kidney disease,English,IL,0,17,0,0
+395,69,Diabetes,English,FL,1,5,1,0
+396,53,Kidney disease,English,IL,1,18,0,0
+397,81,Heart disease,English,TX,2,15,0,1
+398,52,Cancer,English,FL,0,8,1,0
+399,52,Heart disease,English,NY,3,15,0,0
+400,70,Cancer,English,TX,2,19,1,0
+401,73,Heart disease,English,CA,2,0,0,0
+402,68,Asthma,English,IL,3,6,0,0
+403,36,Diabetes,English,FL,3,2,0,0
+404,70,Kidney disease,English,IL,0,5,0,1
+405,46,Kidney disease,Spanish,TX,1,8,0,1
+406,65,Cancer,English,IL,0,4,0,0
+407,40,Cancer,English,NY,1,17,0,1
+408,68,Asthma,Spanish,NY,3,0,0,0
+409,49,Diabetes,English,NY,2,17,1,0
+410,42,Asthma,English,TX,4,17,0,0
+411,72,Heart disease,English,IL,3,6,0,0
+412,65,Asthma,English,IL,1,4,1,1
+413,52,Heart disease,English,NY,1,35,1,0
+414,83,Asthma,Spanish,IL,4,2,1,0
+415,55,Asthma,Hindi,IL,2,1,0,0
+416,62,Heart disease,English,NY,2,4,0,0
+417,66,Asthma,English,FL,2,5,1,0
+418,52,Cancer,Spanish,IL,1,15,0,0
+419,69,Heart disease,English,CA,0,4,1,0
+420,53,Cancer,English,FL,3,14,0,0
+421,55,Kidney disease,English,IL,4,2,1,0
+422,82,Diabetes,English,IL,3,3,1,0
+423,46,Kidney disease,English,TX,0,4,0,0
+424,25,Kidney disease,English,CA,1,9,0,0
+425,86,Cancer,English,TX,3,10,0,0
+426,95,Asthma,English,IL,0,8,0,0
+427,55,Heart disease,Spanish,FL,3,7,0,0
+428,32,Diabetes,English,CA,2,27,1,1
+429,57,Cancer,English,CA,0,5,1,0
+430,57,Kidney disease,English,TX,5,0,0,0
+431,59,Heart disease,English,TX,4,3,1,0
+432,45,Asthma,Hindi,CA,0,4,1,0
+433,70,Asthma,Spanish,FL,2,1,0,0
+434,69,Asthma,English,FL,2,10,1,0
+435,39,Heart disease,English,CA,3,11,1,0
+436,72,Heart disease,English,TX,3,10,0,1
+437,92,Cancer,English,NY,3,8,1,0
+438,64,Kidney disease,English,IL,2,1,0,0
+439,56,Kidney disease,English,IL,3,9,0,0
+440,59,Cancer,English,FL,3,3,1,1
+441,71,Kidney disease,English,CA,3,27,0,0
+442,36,Cancer,English,IL,2,3,0,0
+443,64,Heart disease,English,IL,1,1,1,0
+444,56,Diabetes,English,TX,4,6,0,0
+445,89,Asthma,English,FL,3,2,0,1
+446,59,Asthma,English,CA,2,30,1,1
+447,87,Kidney disease,English,IL,0,14,0,0
+448,45,Asthma,English,NY,3,23,1,1
+449,70,Diabetes,English,CA,4,19,1,0
+450,66,Cancer,Spanish,NY,1,1,1,0
+451,48,Asthma,Spanish,FL,4,6,0,0
+452,64,Cancer,English,FL,1,0,0,0
+453,80,Cancer,English,TX,0,6,1,0
+454,57,Kidney disease,Spanish,IL,6,16,0,0
+455,36,Asthma,English,FL,4,19,0,1
+456,61,Asthma,English,IL,2,2,0,0
+457,48,Cancer,English,CA,2,9,0,0
+458,56,Heart disease,English,FL,4,0,0,0
+459,60,Cancer,English,TX,4,4,0,1
+460,36,Kidney disease,English,IL,0,6,1,0
+461,37,Asthma,English,FL,2,14,1,0
+462,69,Asthma,English,NY,3,1,0,1
+463,54,Diabetes,English,CA,0,7,0,0
+464,23,Kidney disease,English,NY,4,0,0,0
+465,73,Heart disease,English,CA,4,14,0,0
+466,66,Kidney disease,English,TX,2,14,0,1
+467,51,Cancer,English,TX,2,3,1,0
+468,42,Kidney disease,English,CA,1,8,0,0
+469,74,Kidney disease,Spanish,FL,1,17,0,1
+470,67,Asthma,English,TX,3,4,0,0
+471,95,Kidney disease,English,FL,0,3,0,1
+472,68,Asthma,English,NY,3,5,1,0
+473,67,Kidney disease,Spanish,CA,2,17,1,1
+474,59,Diabetes,Spanish,NY,1,27,0,0
+475,74,Diabetes,Spanish,TX,2,44,0,1
+476,71,Cancer,English,TX,5,0,1,0
+477,80,Kidney disease,English,FL,4,2,0,0
+478,54,Asthma,English,NY,4,5,0,0
+479,55,Cancer,English,NY,3,8,0,0
+480,54,Cancer,English,CA,2,3,0,0
+481,73,Asthma,English,FL,5,11,1,0
+482,84,Kidney disease,English,TX,1,4,1,0
+483,55,Kidney disease,Spanish,TX,1,8,1,0
+484,55,Diabetes,English,IL,5,0,1,0
+485,66,Cancer,English,CA,1,10,1,0
+486,58,Heart disease,English,FL,2,9,0,0
+487,76,Asthma,Spanish,FL,1,9,1,1
+488,28,Cancer,Spanish,TX,1,14,0,1
+489,49,Kidney disease,English,NY,1,4,1,0
+490,50,Cancer,Hindi,FL,3,7,1,0
+491,27,Asthma,Spanish,NY,4,9,1,0
+492,47,Diabetes,Spanish,TX,3,29,1,0
+493,48,Kidney disease,Spanish,IL,2,11,1,0
+494,58,Diabetes,English,NY,3,14,0,0
+495,78,Heart disease,Spanish,TX,5,4,1,0
+496,58,Kidney disease,English,IL,1,9,0,0
+497,46,Kidney disease,Spanish,IL,2,8,1,0
+498,61,Cancer,English,FL,3,19,0,0
+499,77,Cancer,Spanish,CA,3,3,0,0
+500,47,Diabetes,Hindi,FL,2,4,1,0
+501,48,Kidney disease,English,NY,1,1,0,1
+502,70,Diabetes,Hindi,TX,3,6,1,0
+503,58,Diabetes,English,CA,1,40,0,1
+504,71,Cancer,English,FL,1,14,0,0
+505,61,Diabetes,English,IL,3,5,0,0
+506,72,Diabetes,Spanish,TX,3,1,0,0
+507,46,Asthma,English,FL,4,3,0,0
+508,61,Asthma,English,CA,0,3,0,0
+509,58,Heart disease,English,NY,2,24,1,1
+510,43,Asthma,English,IL,2,0,1,0
+511,38,Asthma,English,NY,1,7,0,1
+512,72,Heart disease,Spanish,FL,3,2,1,0
+513,56,Asthma,English,CA,2,2,0,0
+514,46,Cancer,Spanish,FL,2,57,1,1
+515,60,Kidney disease,English,IL,1,3,1,0
+516,78,Diabetes,Hindi,CA,3,18,1,0
+517,27,Heart disease,English,TX,1,24,0,1
+518,39,Heart disease,English,IL,0,8,0,0
+519,48,Heart disease,English,FL,3,61,0,0
+520,83,Kidney disease,English,CA,1,6,1,1
+521,66,Asthma,English,CA,1,4,1,0
+522,73,Cancer,Spanish,FL,2,3,0,0
+523,44,Cancer,English,FL,3,5,0,0
+524,45,Kidney disease,English,IL,0,10,0,0
+525,68,Cancer,English,IL,2,11,1,0
+526,62,Heart disease,Hindi,FL,0,5,0,0
+527,70,Diabetes,English,FL,2,22,1,0
+528,59,Heart disease,English,IL,3,0,1,0
+529,66,Asthma,English,NY,3,12,1,0
+530,64,Cancer,English,TX,0,13,0,0
+531,73,Cancer,English,NY,3,19,1,0
+532,74,Cancer,English,NY,3,12,0,0
+533,37,Kidney disease,English,TX,4,18,0,1
+534,28,Kidney disease,English,IL,2,3,1,1
+535,77,Diabetes,English,TX,2,5,1,0
+536,79,Diabetes,English,FL,0,9,1,0
+537,46,Heart disease,Spanish,FL,3,7,1,0
+538,34,Kidney disease,English,NY,3,2,0,1
+539,63,Cancer,English,IL,1,9,1,1
+540,75,Kidney disease,English,TX,2,40,0,0
+541,88,Asthma,English,TX,4,8,1,0
+542,69,Cancer,Spanish,NY,3,2,1,0
+543,56,Heart disease,English,IL,1,5,0,0
+544,48,Heart disease,English,IL,4,7,0,1
+545,62,Diabetes,English,NY,1,1,0,1
+546,57,Cancer,English,NY,0,2,0,0
+547,46,Heart disease,Spanish,NY,1,18,1,1
+548,92,Heart disease,English,IL,2,3,0,0
+549,88,Diabetes,English,CA,0,42,0,1
+550,79,Asthma,Spanish,FL,1,9,0,0
+551,48,Kidney disease,Spanish,CA,6,19,0,0
+552,74,Cancer,English,FL,4,7,1,0
+553,71,Cancer,English,TX,3,47,1,1
+554,68,Kidney disease,English,TX,1,3,1,1
+555,80,Cancer,Spanish,IL,4,3,0,0
+556,71,Asthma,English,NY,3,6,0,0
+557,73,Cancer,English,FL,0,2,0,0
+558,71,Cancer,Spanish,IL,4,4,1,0
+559,67,Cancer,English,CA,7,3,0,0
+560,35,Asthma,English,NY,1,7,1,0
+561,63,Asthma,English,CA,6,2,1,0
+562,53,Cancer,Spanish,TX,2,8,1,1
+563,42,Diabetes,English,CA,2,4,1,0
+564,87,Kidney disease,English,FL,1,1,0,0
+565,87,Kidney disease,English,NY,3,7,1,0
+566,82,Diabetes,Spanish,NY,4,13,0,0
+567,65,Heart disease,Spanish,FL,1,15,1,0
+568,82,Kidney disease,English,IL,1,4,1,0
+569,62,Heart disease,English,TX,2,11,0,1
+570,65,Kidney disease,Spanish,CA,1,2,1,1
+571,45,Asthma,Spanish,CA,2,4,1,0
+572,67,Kidney disease,English,CA,4,6,0,0
+573,62,Diabetes,English,FL,1,10,0,0
+574,42,Cancer,Spanish,FL,4,22,0,0
+575,61,Cancer,Spanish,IL,2,16,0,0
+576,60,Kidney disease,English,CA,3,13,0,1
+577,88,Heart disease,English,TX,4,14,0,0
+578,75,Heart disease,English,IL,4,15,0,0
+579,62,Diabetes,Spanish,CA,2,2,0,0
+580,65,Asthma,English,FL,5,16,0,0
+581,62,Kidney disease,English,CA,1,4,1,0
+582,58,Diabetes,English,FL,4,1,0,0
+583,45,Heart disease,Spanish,IL,5,11,0,0
+584,59,Heart disease,Spanish,TX,4,10,0,0
+585,50,Kidney disease,Hindi,TX,3,22,0,0
+586,43,Cancer,English,FL,2,6,1,0
+587,69,Heart disease,Spanish,NY,0,4,1,0
+588,67,Heart disease,Spanish,IL,2,20,1,0
+589,35,Cancer,English,CA,2,1,1,0
+590,60,Heart disease,English,FL,2,2,0,0
+591,76,Diabetes,Hindi,NY,2,8,1,0
+592,77,Kidney disease,English,CA,1,0,0,1
+593,77,Cancer,English,IL,2,6,0,0
+594,62,Heart disease,English,TX,3,11,0,1
+595,49,Asthma,English,FL,3,4,1,0
+596,45,Asthma,English,IL,0,17,0,1
+597,67,Diabetes,Spanish,NY,1,1,0,0
+598,67,Diabetes,English,IL,3,4,1,1
+599,81,Diabetes,Spanish,NY,4,6,0,0
+600,78,Asthma,English,TX,3,12,0,0
+601,60,Asthma,English,NY,2,1,0,0
+602,43,Asthma,Spanish,NY,1,21,1,0
+603,57,Asthma,English,TX,1,5,1,0
+604,65,Cancer,English,CA,2,28,0,1
+605,58,Cancer,Spanish,NY,3,6,0,0
+606,53,Asthma,English,FL,3,10,1,0
+607,65,Heart disease,English,NY,2,15,1,1
+608,54,Kidney disease,English,CA,3,3,1,0
+609,52,Kidney disease,Spanish,FL,2,11,0,0
+610,66,Kidney disease,English,IL,3,8,1,0
+611,55,Kidney disease,English,IL,2,1,1,0
+612,65,Heart disease,Hindi,IL,1,17,1,1
+613,66,Diabetes,English,TX,2,1,0,1
+614,44,Cancer,English,CA,3,17,0,1
+615,54,Asthma,English,FL,3,3,1,0
+616,83,Asthma,English,FL,1,14,0,0
+617,44,Heart disease,English,TX,1,11,1,0
+618,30,Heart disease,English,CA,1,27,0,1
+619,34,Cancer,English,CA,0,8,0,0
+620,62,Kidney disease,English,TX,0,16,1,1
+621,62,Diabetes,English,NY,0,13,0,0
+622,60,Heart disease,English,CA,1,2,1,0
+623,80,Heart disease,English,CA,1,10,0,0
+624,21,Kidney disease,English,TX,2,5,0,0
+625,67,Cancer,Spanish,IL,3,7,0,0
+626,85,Diabetes,English,IL,2,3,1,0
+627,45,Heart disease,English,FL,3,1,0,0
+628,56,Diabetes,English,CA,3,4,0,0
+629,50,Cancer,Spanish,CA,5,12,0,0
+630,48,Kidney disease,English,IL,3,2,0,0
+631,57,Cancer,Spanish,FL,0,2,0,1
+632,83,Kidney disease,English,CA,2,26,1,1
+633,89,Asthma,English,IL,3,49,1,1
+634,56,Kidney disease,Spanish,FL,2,4,0,0
+635,90,Heart disease,English,TX,4,2,0,1
+636,62,Kidney disease,English,FL,1,3,0,0
+637,88,Heart disease,Hindi,TX,0,14,0,0
+638,60,Cancer,English,IL,1,0,1,0
+639,63,Asthma,English,NY,1,12,1,0
+640,67,Heart disease,English,CA,0,9,1,0
+641,95,Heart disease,English,NY,1,1,0,0
+642,74,Diabetes,Spanish,CA,2,26,1,0
+643,51,Diabetes,English,FL,3,6,1,0
+644,76,Cancer,Spanish,NY,1,4,0,0
+645,56,Kidney disease,English,CA,3,4,0,0
+646,54,Heart disease,Hindi,NY,2,10,0,0
+647,75,Cancer,Spanish,TX,1,32,0,1
+648,62,Kidney disease,Spanish,NY,1,12,1,0
+649,66,Asthma,English,FL,3,5,1,0
+650,62,Diabetes,English,CA,1,9,1,0
+651,67,Cancer,English,NY,4,2,0,0
+652,68,Diabetes,English,TX,1,24,0,0
+653,32,Heart disease,English,IL,1,46,1,0
+654,71,Heart disease,Spanish,IL,3,8,1,1
+655,47,Asthma,English,CA,1,3,1,1
+656,40,Diabetes,Spanish,NY,1,2,1,0
+657,61,Heart disease,English,TX,2,51,1,0
+658,63,Heart disease,Spanish,NY,1,23,1,0
+659,51,Heart disease,English,FL,0,26,0,1
+660,74,Asthma,English,TX,1,0,1,0
+661,41,Heart disease,Spanish,NY,1,8,1,0
+662,55,Heart disease,Spanish,TX,3,11,0,0
+663,53,Cancer,Spanish,IL,0,24,1,0
+664,61,Asthma,Hindi,IL,1,18,1,1
+665,66,Diabetes,English,CA,1,2,1,0
+666,46,Kidney disease,Spanish,NY,1,15,0,0
+667,72,Kidney disease,English,IL,2,7,1,0
+668,62,Asthma,English,CA,0,25,0,1
+669,33,Cancer,English,NY,1,3,0,0
+670,32,Asthma,English,IL,0,18,0,1
+671,61,Cancer,English,TX,1,0,0,0
+672,58,Heart disease,Spanish,FL,0,11,0,0
+673,60,Heart disease,English,NY,2,48,0,0
+674,61,Diabetes,Spanish,TX,4,25,1,0
+675,65,Kidney disease,English,TX,2,0,0,0
+676,76,Heart disease,English,TX,1,33,1,1
+677,45,Heart disease,English,TX,5,10,0,0
+678,44,Kidney disease,English,NY,6,2,0,0
+679,45,Cancer,English,TX,1,3,1,0
+680,66,Asthma,English,TX,1,8,0,0
+681,80,Heart disease,English,IL,2,3,1,1
+682,55,Heart disease,English,FL,0,24,1,0
+683,24,Asthma,Spanish,IL,1,13,0,1
+684,36,Cancer,English,NY,0,28,0,1
+685,49,Diabetes,Spanish,IL,2,10,0,0
+686,53,Kidney disease,Spanish,CA,3,14,0,1
+687,55,Cancer,English,IL,2,3,0,0
+688,62,Asthma,English,IL,5,4,1,0
+689,57,Heart disease,English,CA,0,4,0,0
+690,77,Cancer,English,TX,0,2,1,0
+691,51,Asthma,English,FL,1,2,1,0
+692,49,Kidney disease,Spanish,FL,1,13,1,1
+693,69,Heart disease,English,NY,1,2,1,0
+694,38,Asthma,English,NY,1,3,0,0
+695,67,Kidney disease,English,TX,3,11,1,1
+696,63,Asthma,English,NY,2,1,1,0
+697,59,Diabetes,English,IL,1,5,0,0
+698,85,Diabetes,English,FL,1,1,1,1
+699,52,Heart disease,Hindi,IL,1,9,1,0
+700,92,Diabetes,English,NY,2,0,1,0
+701,58,Asthma,English,IL,3,0,0,0
+702,42,Kidney disease,English,IL,2,9,0,1
+703,63,Cancer,English,CA,3,17,1,0
+704,45,Cancer,Spanish,IL,1,1,1,0
+705,50,Asthma,Spanish,CA,1,14,1,0
+706,67,Cancer,Spanish,IL,0,12,1,0
+707,70,Cancer,English,IL,3,3,1,0
+708,52,Cancer,English,TX,1,4,0,0
+709,76,Heart disease,Spanish,CA,2,18,1,0
+710,79,Diabetes,English,FL,1,42,0,1
+711,83,Cancer,English,TX,1,14,1,0
+712,69,Kidney disease,English,FL,1,10,0,0
+713,82,Diabetes,English,CA,3,20,1,1
+714,33,Heart disease,Spanish,CA,3,9,1,0
+715,57,Heart disease,English,FL,3,4,0,0
+716,48,Kidney disease,Hindi,NY,1,12,0,0
+717,63,Cancer,English,TX,2,17,0,0
+718,53,Cancer,English,TX,1,0,1,0
+719,59,Asthma,English,CA,1,15,1,0
+720,90,Heart disease,English,TX,5,19,0,0
+721,59,Asthma,English,TX,3,11,1,0
+722,68,Diabetes,English,TX,1,22,1,0
+723,58,Diabetes,English,TX,0,19,0,1
+724,63,Kidney disease,Spanish,TX,2,13,0,0
+725,62,Asthma,English,NY,0,5,0,0
+726,68,Diabetes,English,TX,1,0,1,0
+727,79,Cancer,English,NY,0,16,1,0
+728,86,Diabetes,Spanish,NY,4,3,1,0
+729,66,Asthma,English,NY,3,12,1,0
+730,70,Asthma,English,FL,1,20,1,0
+731,44,Heart disease,English,IL,0,5,0,0
+732,60,Heart disease,English,TX,1,1,1,0
+733,76,Heart disease,English,IL,3,4,0,0
+734,74,Heart disease,English,TX,3,13,1,0
+735,65,Heart disease,Hindi,CA,1,3,1,0
+736,75,Heart disease,English,IL,1,1,1,0
+737,69,Cancer,English,IL,1,3,1,0
+738,80,Kidney disease,English,CA,3,16,0,1
+739,66,Asthma,English,FL,3,4,1,0
+740,56,Heart disease,English,FL,3,6,1,0
+741,67,Kidney disease,English,TX,0,4,1,0
+742,18,Heart disease,English,FL,0,12,0,0
+743,67,Kidney disease,English,NY,0,12,0,0
+744,18,Heart disease,English,FL,0,2,1,1
+745,36,Cancer,Spanish,FL,1,3,1,1
+746,68,Heart disease,English,IL,4,0,1,0
+747,69,Asthma,English,TX,2,10,0,1
+748,44,Heart disease,Hindi,NY,4,20,1,0
+749,51,Kidney disease,Spanish,TX,0,17,1,0
+750,82,Diabetes,English,IL,0,10,0,0
+751,54,Cancer,Spanish,TX,1,9,0,1
+752,95,Diabetes,English,IL,1,41,0,1
+753,61,Kidney disease,English,NY,3,1,1,0
+754,68,Cancer,Spanish,TX,3,3,1,0
+755,86,Asthma,Spanish,NY,2,16,0,0
+756,63,Kidney disease,English,TX,2,14,0,0
+757,46,Cancer,English,TX,2,8,0,0
+758,60,Diabetes,English,TX,1,4,1,1
+759,61,Heart disease,English,NY,2,11,0,0
+760,41,Heart disease,Hindi,TX,2,12,0,0
+761,58,Kidney disease,English,FL,1,4,0,1
+762,50,Kidney disease,English,FL,2,12,0,0
+763,75,Cancer,English,CA,4,8,0,0
+764,62,Kidney disease,English,TX,0,9,1,0
+765,57,Heart disease,English,TX,1,5,0,0
+766,60,Asthma,Hindi,TX,1,14,0,1
+767,65,Heart disease,English,IL,1,9,1,0
+768,71,Heart disease,English,TX,2,2,0,1
+769,47,Heart disease,English,FL,2,6,1,0
+770,46,Cancer,English,NY,3,4,0,0
+771,78,Heart disease,English,NY,1,0,0,0
+772,55,Heart disease,English,NY,2,15,1,0
+773,40,Heart disease,English,FL,2,3,1,1
+774,68,Diabetes,English,IL,5,4,1,0
+775,68,Kidney disease,Spanish,IL,1,1,0,0
+776,39,Heart disease,English,TX,3,4,1,0
+777,65,Diabetes,English,CA,5,7,0,0
+778,73,Cancer,English,TX,0,9,0,0
+779,67,Kidney disease,English,IL,1,9,1,0
+780,71,Heart disease,Spanish,IL,4,11,0,0
+781,40,Kidney disease,English,NY,4,2,1,0
+782,66,Asthma,English,NY,0,11,0,1
+783,57,Asthma,English,TX,1,14,0,0
+784,54,Heart disease,Spanish,FL,3,4,0,0
+785,75,Diabetes,English,CA,1,5,1,0
+786,84,Heart disease,English,FL,2,19,0,0
+787,88,Kidney disease,English,CA,1,13,1,0
+788,81,Asthma,English,CA,2,41,0,1
+789,60,Asthma,Spanish,IL,0,15,1,1
+790,67,Kidney disease,English,IL,2,0,0,0
+791,73,Heart disease,English,NY,0,2,0,0
+792,63,Heart disease,English,NY,0,14,1,0
+793,63,Kidney disease,Spanish,TX,1,1,0,0
+794,74,Cancer,English,FL,2,1,0,0
+795,61,Heart disease,English,NY,1,4,1,0
+796,51,Heart disease,Hindi,FL,1,11,1,0
+797,55,Kidney disease,English,TX,2,13,0,1
+798,71,Diabetes,Spanish,TX,3,4,0,0
+799,62,Diabetes,Spanish,IL,4,4,1,1
+800,67,Asthma,English,TX,1,0,1,0
+801,72,Diabetes,English,IL,4,15,1,0
+802,56,Diabetes,English,NY,2,1,1,0
+803,73,Kidney disease,Spanish,IL,3,9,0,0
+804,67,Cancer,Spanish,FL,2,4,1,0
+805,43,Asthma,Hindi,TX,3,19,1,0
+806,83,Cancer,English,CA,1,2,1,0
+807,54,Diabetes,English,FL,2,17,1,0
+808,37,Diabetes,English,TX,2,3,0,0
+809,46,Asthma,English,CA,1,18,1,0
+810,46,Diabetes,English,IL,3,6,0,0
+811,62,Cancer,Spanish,IL,3,4,1,0
+812,57,Heart disease,English,TX,3,0,1,0
+813,56,Heart disease,English,NY,1,3,0,0
+814,71,Kidney disease,English,FL,3,1,1,0
+815,67,Asthma,English,FL,5,11,1,0
+816,66,Asthma,Spanish,NY,2,10,1,0
+817,68,Heart disease,English,FL,2,6,0,0
+818,71,Heart disease,English,IL,1,3,0,0
+819,30,Asthma,English,CA,5,2,1,0
+820,56,Diabetes,English,NY,2,43,1,0
+821,29,Heart disease,English,IL,0,17,1,0
+822,62,Asthma,Spanish,IL,2,13,1,1
+823,61,Asthma,Spanish,CA,3,4,0,0
+824,77,Diabetes,English,CA,0,3,0,1
+825,79,Asthma,English,NY,3,4,1,0
+826,65,Cancer,English,IL,3,28,0,0
+827,54,Heart disease,English,IL,2,8,0,0
+828,69,Asthma,English,IL,0,4,1,0
+829,54,Kidney disease,Spanish,CA,0,1,1,0
+830,61,Cancer,English,FL,3,16,1,0
+831,76,Heart disease,Spanish,NY,3,12,0,0
+832,53,Heart disease,English,NY,5,10,0,0
+833,74,Cancer,English,NY,3,5,0,1
+834,72,Diabetes,English,TX,2,5,0,1
+835,47,Cancer,English,FL,1,6,0,0
+836,76,Diabetes,English,FL,2,18,1,0
+837,72,Diabetes,Spanish,IL,5,0,1,0
+838,63,Cancer,English,TX,2,2,1,0
+839,50,Asthma,English,TX,1,20,0,0
+840,49,Kidney disease,English,CA,2,4,1,0
+841,53,Diabetes,English,CA,2,3,0,0
+842,70,Heart disease,English,IL,1,7,0,0
+843,47,Cancer,English,IL,2,1,0,0
+844,68,Cancer,English,TX,1,6,0,0
+845,43,Kidney disease,English,NY,0,8,1,1
+846,58,Asthma,Spanish,FL,1,7,1,0
+847,63,Cancer,Spanish,IL,1,3,1,1
+848,95,Diabetes,English,TX,4,8,0,0
+849,41,Diabetes,English,IL,3,17,0,1
+850,84,Diabetes,English,TX,3,26,0,0
+851,64,Asthma,English,NY,3,0,1,0
+852,68,Heart disease,English,TX,1,10,1,0
+853,63,Heart disease,English,NY,4,16,1,0
+854,68,Asthma,English,TX,3,1,0,0
+855,59,Kidney disease,English,IL,6,12,0,0
+856,83,Cancer,English,NY,2,21,1,1
+857,55,Kidney disease,Spanish,TX,2,3,1,0
+858,78,Asthma,English,IL,3,13,0,0
+859,52,Asthma,English,NY,1,34,1,0
+860,61,Kidney disease,English,FL,1,4,1,0
+861,45,Diabetes,Spanish,CA,0,1,0,1
+862,68,Asthma,Spanish,IL,1,7,1,0
+863,83,Kidney disease,English,NY,1,16,0,0
+864,60,Kidney disease,English,NY,4,1,1,0
+865,59,Cancer,English,IL,4,15,1,1
+866,45,Asthma,English,NY,3,32,1,1
+867,58,Kidney disease,English,TX,0,43,0,1
+868,38,Kidney disease,English,TX,0,22,0,0
+869,48,Kidney disease,English,CA,1,18,0,1
+870,65,Kidney disease,Spanish,CA,2,2,1,0
+871,81,Heart disease,English,NY,1,11,1,0
+872,95,Asthma,English,IL,6,2,0,0
+873,53,Cancer,English,CA,3,10,0,0
+874,83,Kidney disease,English,FL,1,3,1,0
+875,65,Kidney disease,English,CA,2,2,0,1
+876,59,Kidney disease,Spanish,FL,3,36,0,1
+877,68,Cancer,Spanish,NY,0,9,0,0
+878,62,Cancer,English,IL,5,8,1,0
+879,63,Diabetes,Spanish,IL,2,11,0,0
+880,55,Asthma,English,TX,1,14,0,0
+881,41,Cancer,English,IL,1,3,0,0
+882,38,Cancer,English,NY,2,12,0,1
+883,71,Asthma,English,TX,1,20,1,0
+884,57,Kidney disease,English,TX,1,3,0,0
+885,53,Diabetes,English,CA,1,13,1,0
+886,62,Cancer,English,IL,2,6,0,0
+887,73,Asthma,Spanish,TX,2,7,1,0
+888,64,Kidney disease,English,TX,6,4,0,0
+889,52,Asthma,Spanish,FL,7,4,0,0
+890,80,Asthma,English,CA,2,3,0,0
+891,85,Kidney disease,Spanish,IL,2,2,1,1
+892,69,Kidney disease,English,NY,4,12,1,1
+893,76,Asthma,English,CA,5,7,0,1
+894,80,Heart disease,English,CA,3,1,0,0
+895,78,Cancer,Spanish,CA,1,4,0,0
+896,71,Asthma,English,IL,1,9,0,1
+897,70,Diabetes,English,FL,2,4,0,0
+898,69,Asthma,Spanish,NY,2,29,1,0
+899,45,Cancer,English,CA,4,16,1,1
+900,72,Kidney disease,Spanish,TX,2,22,1,1
+901,41,Heart disease,English,FL,1,14,0,0
+902,50,Kidney disease,English,TX,1,7,0,0
+903,81,Cancer,English,NY,0,10,1,0
+904,74,Cancer,English,IL,2,11,0,0
+905,84,Asthma,English,TX,2,5,0,0
+906,57,Cancer,English,NY,2,4,0,1
+907,44,Kidney disease,English,IL,1,3,1,1
+908,58,Diabetes,Spanish,IL,1,18,1,0
+909,63,Asthma,Spanish,CA,2,5,1,1
+910,63,Kidney disease,English,CA,1,4,1,0
+911,79,Heart disease,English,IL,1,10,0,1
+912,56,Heart disease,English,IL,0,1,1,0
+913,67,Cancer,Spanish,TX,2,4,1,0
+914,47,Asthma,Spanish,FL,3,10,1,0
+915,68,Kidney disease,English,FL,1,20,1,0
+916,62,Asthma,English,NY,0,0,1,0
+917,50,Asthma,Spanish,NY,3,14,0,0
+918,58,Cancer,Spanish,TX,1,3,1,0
+919,59,Asthma,English,IL,2,20,0,1
+920,57,Heart disease,Spanish,CA,3,2,1,0
+921,88,Cancer,English,CA,1,11,0,0
+922,60,Diabetes,English,IL,1,12,1,0
+923,58,Diabetes,Spanish,CA,1,11,1,0
+924,30,Kidney disease,English,IL,3,11,1,0
+925,48,Kidney disease,English,TX,1,14,0,0
+926,58,Cancer,Spanish,TX,1,16,1,1
+927,51,Diabetes,Spanish,CA,4,12,1,0
+928,82,Diabetes,English,IL,1,8,0,1
+929,59,Diabetes,English,TX,2,5,1,0
+930,81,Asthma,Spanish,CA,3,6,0,1
+931,62,Heart disease,English,FL,2,1,1,0
+932,62,Heart disease,Hindi,CA,2,4,0,0
+933,60,Kidney disease,English,NY,0,9,0,1
+934,62,Kidney disease,English,CA,3,10,0,0
+935,87,Asthma,English,FL,2,18,1,0
+936,27,Heart disease,Spanish,TX,0,1,1,0
+937,31,Cancer,Hindi,CA,3,21,1,0
+938,53,Heart disease,English,CA,3,5,1,0
+939,62,Kidney disease,English,FL,3,4,0,0
+940,72,Diabetes,Spanish,TX,1,9,0,0
+941,69,Asthma,English,CA,1,30,1,1
+942,56,Cancer,English,CA,2,5,0,0
+943,77,Asthma,Spanish,IL,1,10,0,0
+944,77,Cancer,Spanish,NY,4,24,0,0
+945,64,Diabetes,Spanish,NY,3,0,0,0
+946,76,Asthma,English,IL,4,6,1,0
+947,66,Asthma,English,CA,0,5,0,1
+948,53,Cancer,Spanish,NY,2,12,1,1
+949,72,Heart disease,English,NY,1,20,1,0
+950,63,Heart disease,English,TX,2,9,0,0
+951,62,Cancer,Spanish,FL,0,36,0,1
+952,84,Heart disease,English,NY,2,27,0,0
+953,25,Heart disease,Spanish,NY,2,10,0,0
+954,40,Heart disease,English,TX,3,7,1,0
+955,44,Diabetes,Hindi,NY,1,3,1,0
+956,56,Kidney disease,English,NY,3,0,1,0
+957,58,Heart disease,English,CA,2,8,0,1
+958,39,Diabetes,Spanish,FL,1,19,1,0
+959,47,Diabetes,English,FL,1,2,1,0
+960,49,Kidney disease,Spanish,TX,2,6,0,0
+961,95,Cancer,English,CA,4,1,1,0
+962,89,Heart disease,Spanish,CA,2,18,0,1
+963,55,Cancer,Spanish,NY,3,14,1,0
+964,56,Diabetes,English,IL,4,1,1,0
+965,44,Heart disease,English,FL,2,0,1,1
+966,33,Heart disease,English,IL,1,2,0,0
+967,60,Kidney disease,Hindi,IL,2,22,0,1
+968,47,Diabetes,Hindi,NY,1,29,1,1
+969,60,Cancer,Hindi,FL,4,4,0,0
+970,37,Asthma,English,IL,2,12,1,0
+971,50,Kidney disease,English,NY,1,14,1,0
+972,64,Cancer,Spanish,IL,1,7,0,1
+973,67,Heart disease,Spanish,IL,1,3,0,0
+974,68,Heart disease,English,CA,0,2,0,0
+975,42,Heart disease,English,NY,2,8,0,0
+976,74,Asthma,English,NY,3,6,1,0
+977,49,Heart disease,English,IL,3,2,0,0
+978,71,Asthma,English,TX,2,21,1,1
+979,61,Asthma,English,IL,4,0,1,0
+980,41,Kidney disease,English,FL,1,0,0,0
+981,57,Heart disease,Spanish,TX,1,1,0,0
+982,67,Kidney disease,Spanish,CA,0,15,1,0
+983,71,Cancer,Spanish,TX,1,1,0,0
+984,59,Asthma,English,IL,0,1,0,0
+985,84,Asthma,English,NY,1,0,0,1
+986,77,Kidney disease,English,NY,1,0,1,0
+987,58,Cancer,English,IL,2,6,1,0
+988,73,Asthma,English,TX,5,3,1,0
+989,91,Heart disease,Spanish,NY,1,21,1,0
+990,91,Cancer,Spanish,TX,1,3,0,0
+991,43,Cancer,Spanish,IL,1,6,1,0
+992,48,Asthma,English,FL,3,22,1,0
+993,84,Asthma,English,IL,3,7,1,0
+994,46,Diabetes,English,NY,4,11,1,0
+995,42,Kidney disease,English,NY,1,29,0,0
+996,54,Asthma,Spanish,IL,4,9,1,0
+997,68,Diabetes,English,NY,1,3,1,0
+998,60,Kidney disease,Spanish,TX,4,1,0,0
+999,52,Asthma,English,FL,2,1,0,1
+1000,51,Diabetes,Hindi,FL,4,1,1,0
+1001,51,Cancer,Hindi,CA,3,11,1,0
+1002,48,Kidney disease,English,FL,0,6,1,0
+1003,95,Heart disease,Spanish,FL,1,1,1,0
+1004,66,Kidney disease,English,TX,0,3,0,0
+1005,75,Cancer,Spanish,CA,2,6,1,0
+1006,54,Heart disease,Spanish,FL,2,5,0,0
+1007,59,Heart disease,Spanish,FL,2,7,1,0
+1008,51,Cancer,Spanish,CA,1,1,1,0
+1009,22,Asthma,English,NY,1,32,1,1
+1010,41,Kidney disease,Spanish,CA,0,17,1,0
+1011,34,Diabetes,English,CA,1,10,1,0
+1012,28,Kidney disease,English,FL,1,15,0,0
+1013,44,Cancer,English,TX,1,40,1,1
+1014,81,Diabetes,Spanish,IL,4,5,1,0
+1015,61,Kidney disease,English,CA,0,1,0,0
+1016,81,Heart disease,English,TX,4,6,0,0
+1017,68,Asthma,Spanish,NY,3,7,1,0
+1018,73,Asthma,English,TX,2,14,1,1
+1019,48,Diabetes,English,IL,4,0,0,0
+1020,69,Heart disease,English,NY,1,25,0,1
+1021,72,Asthma,English,IL,1,12,1,0
+1022,53,Heart disease,Spanish,IL,3,15,0,0
+1023,70,Diabetes,English,CA,3,8,1,0
+1024,70,Diabetes,English,FL,2,2,1,0
+1025,53,Kidney disease,Spanish,NY,2,4,0,0
+1026,45,Diabetes,Spanish,CA,4,1,1,0
+1027,44,Diabetes,Spanish,FL,1,12,0,0
+1028,63,Cancer,English,NY,2,8,0,0
+1029,66,Diabetes,Spanish,NY,1,9,1,0
+1030,50,Asthma,English,FL,1,7,1,0
+1031,62,Cancer,English,IL,2,25,1,0
+1032,70,Asthma,English,NY,1,11,1,0
+1033,71,Cancer,Spanish,CA,1,31,1,0
+1034,85,Asthma,English,TX,3,0,1,0
+1035,81,Asthma,Spanish,IL,1,10,0,0
+1036,46,Cancer,English,CA,3,0,0,0
+1037,87,Diabetes,English,CA,2,3,1,0
+1038,54,Heart disease,English,TX,3,13,0,1
+1039,77,Diabetes,English,IL,1,28,1,0
+1040,63,Diabetes,English,NY,4,15,1,0
+1041,55,Heart disease,Spanish,CA,1,51,0,1
+1042,34,Heart disease,Spanish,TX,4,13,1,0
+1043,59,Diabetes,English,IL,1,22,0,0
+1044,38,Heart disease,English,TX,2,12,0,0
+1045,76,Cancer,English,FL,0,40,0,0
+1046,84,Diabetes,English,FL,1,25,0,0
+1047,50,Heart disease,English,NY,0,12,0,0
+1048,66,Diabetes,English,NY,3,11,0,0
+1049,51,Diabetes,Spanish,IL,2,4,0,0
+1050,52,Diabetes,English,CA,2,7,0,0
+1051,73,Cancer,English,FL,3,4,0,0
+1052,61,Asthma,English,NY,2,3,1,0
+1053,88,Asthma,English,FL,0,10,1,0
+1054,54,Asthma,English,NY,1,2,0,0
+1055,76,Asthma,English,NY,1,15,0,1
+1056,63,Kidney disease,Spanish,TX,4,16,1,0
+1057,73,Heart disease,English,CA,3,8,0,0
+1058,55,Asthma,English,IL,6,1,1,0
+1059,61,Kidney disease,English,IL,2,22,0,0
+1060,60,Cancer,English,IL,1,0,0,1
+1061,49,Kidney disease,English,TX,1,8,1,0
+1062,71,Diabetes,English,TX,1,2,1,0
+1063,71,Kidney disease,English,TX,1,1,0,1
+1064,70,Cancer,English,CA,4,7,0,0
+1065,85,Heart disease,Spanish,CA,1,1,1,0
+1066,83,Diabetes,Spanish,TX,3,25,0,1
+1067,56,Asthma,English,IL,0,30,0,0
+1068,67,Cancer,English,TX,3,20,0,1
+1069,52,Heart disease,Spanish,FL,1,12,0,1
+1070,62,Heart disease,Hindi,FL,1,1,1,0
+1071,53,Kidney disease,Spanish,TX,4,31,0,0
+1072,86,Cancer,English,IL,5,3,0,0
+1073,67,Diabetes,English,CA,2,3,0,0
+1074,58,Heart disease,English,IL,2,9,1,0
+1075,79,Diabetes,Spanish,NY,0,6,1,0
+1076,29,Asthma,English,TX,3,16,0,0
+1077,31,Kidney disease,English,NY,1,13,0,1
+1078,73,Kidney disease,English,FL,2,12,0,1
+1079,62,Asthma,English,IL,0,31,1,0
+1080,65,Asthma,English,CA,5,18,1,0
+1081,42,Cancer,English,CA,2,3,1,0
+1082,61,Asthma,English,FL,3,22,1,0
+1083,92,Diabetes,Spanish,IL,2,16,0,0
+1084,74,Cancer,English,CA,0,1,1,0
+1085,64,Cancer,English,NY,1,26,1,0
+1086,55,Diabetes,Spanish,IL,4,8,0,0
+1087,56,Cancer,Spanish,FL,1,11,0,1
+1088,30,Asthma,English,IL,1,1,0,0
+1089,65,Heart disease,English,NY,2,36,0,1
+1090,74,Cancer,English,TX,0,4,0,0
+1091,38,Heart disease,English,IL,4,8,1,0
+1092,52,Heart disease,English,NY,1,9,1,0
+1093,44,Diabetes,English,CA,4,9,0,1
+1094,47,Heart disease,English,FL,0,3,1,0
+1095,62,Kidney disease,English,NY,1,1,1,0
+1096,30,Kidney disease,English,IL,2,12,0,1
+1097,71,Asthma,English,NY,1,1,0,0
+1098,73,Asthma,Spanish,FL,1,5,1,0
+1099,58,Asthma,English,TX,1,17,1,0
+1100,24,Cancer,English,CA,1,7,1,0
+1101,47,Cancer,English,CA,2,2,0,0
+1102,80,Asthma,Spanish,NY,3,3,0,0
+1103,20,Asthma,Hindi,IL,2,8,0,0
+1104,56,Cancer,English,CA,0,12,0,0
+1105,44,Cancer,English,NY,4,5,0,0
+1106,74,Cancer,English,FL,0,43,1,1
+1107,51,Heart disease,English,CA,2,10,1,0
+1108,68,Heart disease,Spanish,TX,3,13,0,0
+1109,70,Diabetes,English,TX,0,16,1,0
+1110,89,Cancer,Hindi,NY,2,14,0,0
+1111,58,Asthma,English,TX,1,2,1,0
+1112,67,Asthma,English,IL,3,12,0,0
+1113,39,Kidney disease,Spanish,TX,3,25,1,1
+1114,79,Diabetes,English,CA,3,20,1,0
+1115,50,Asthma,Spanish,CA,2,1,1,0
+1116,53,Asthma,English,FL,2,2,1,0
+1117,61,Cancer,Spanish,FL,1,0,0,0
+1118,38,Heart disease,English,NY,3,19,1,0
+1119,65,Heart disease,English,FL,0,3,1,0
+1120,76,Asthma,Spanish,CA,3,6,0,0
+1121,66,Kidney disease,English,TX,4,22,1,1
+1122,38,Asthma,English,FL,3,5,1,0
+1123,60,Cancer,Spanish,TX,3,7,1,0
+1124,73,Asthma,English,NY,2,3,0,1
+1125,33,Diabetes,Spanish,IL,4,17,1,0
+1126,45,Asthma,English,TX,0,16,1,0
+1127,75,Diabetes,English,FL,1,9,1,0
+1128,66,Kidney disease,English,IL,3,1,1,0
+1129,68,Kidney disease,English,TX,7,3,0,0
+1130,89,Cancer,Hindi,FL,1,1,1,0
+1131,69,Heart disease,English,TX,4,20,0,1
+1132,71,Asthma,English,NY,0,11,0,0
+1133,95,Asthma,English,NY,1,12,0,0
+1134,58,Asthma,English,CA,3,42,1,0
+1135,50,Cancer,English,CA,2,11,1,0
+1136,68,Heart disease,Spanish,CA,2,0,0,0
+1137,68,Diabetes,Spanish,CA,1,8,1,0
+1138,54,Heart disease,Spanish,CA,1,10,0,0
+1139,46,Cancer,English,NY,1,17,1,0
+1140,95,Cancer,English,IL,2,13,1,0
+1141,66,Cancer,English,FL,3,3,1,0
+1142,51,Heart disease,Spanish,IL,3,5,0,0
+1143,75,Kidney disease,English,NY,1,1,0,0
+1144,60,Heart disease,English,IL,0,1,0,0
+1145,58,Kidney disease,English,NY,3,8,1,0
+1146,70,Heart disease,Spanish,CA,1,5,1,0
+1147,42,Cancer,Spanish,FL,2,2,0,0
+1148,67,Asthma,Spanish,FL,0,4,1,0
+1149,90,Heart disease,English,NY,2,8,1,0
+1150,68,Heart disease,Hindi,NY,2,3,1,0
+1151,56,Heart disease,English,CA,1,11,1,0
+1152,54,Kidney disease,English,NY,2,23,0,0
+1153,55,Diabetes,English,IL,1,37,0,1
+1154,58,Cancer,English,CA,3,1,1,1
+1155,56,Asthma,English,FL,5,27,1,0
+1156,75,Asthma,English,IL,4,3,0,0
+1157,36,Cancer,English,CA,2,22,1,1
+1158,74,Diabetes,English,CA,1,19,1,0
+1159,56,Diabetes,Spanish,IL,2,22,1,0
+1160,67,Cancer,English,CA,1,34,0,0
+1161,45,Kidney disease,English,NY,1,10,1,0
+1162,81,Diabetes,English,IL,2,1,0,0
+1163,80,Kidney disease,Spanish,FL,1,0,0,1
+1164,76,Asthma,English,FL,0,14,1,0
+1165,39,Diabetes,English,FL,1,7,0,1
+1166,74,Heart disease,English,TX,0,1,0,0
+1167,68,Heart disease,English,TX,5,3,1,0
+1168,37,Kidney disease,English,FL,4,26,1,1
+1169,61,Cancer,English,IL,4,0,0,0
+1170,67,Heart disease,English,IL,1,20,0,0
+1171,70,Heart disease,English,IL,1,6,0,1
+1172,64,Cancer,English,CA,2,8,0,0
+1173,66,Diabetes,English,TX,2,6,1,0
+1174,84,Heart disease,English,NY,1,14,0,1
+1175,80,Diabetes,English,FL,3,19,1,1
+1176,18,Asthma,English,TX,2,1,0,0
+1177,57,Asthma,English,TX,3,6,0,0
+1178,59,Cancer,English,CA,0,17,0,1
+1179,35,Diabetes,English,TX,0,9,1,0
+1180,63,Heart disease,English,FL,2,11,0,0
+1181,80,Kidney disease,English,FL,2,9,0,1
+1182,45,Heart disease,English,FL,0,5,0,0
+1183,67,Diabetes,English,TX,1,9,1,0
+1184,48,Diabetes,English,TX,1,4,1,0
+1185,51,Kidney disease,English,IL,2,15,0,1
+1186,84,Diabetes,Spanish,FL,3,16,1,1
+1187,53,Cancer,English,TX,4,2,0,0
+1188,68,Kidney disease,English,NY,1,10,0,0
+1189,33,Asthma,Spanish,FL,1,2,1,0
+1190,89,Cancer,English,FL,1,12,0,1
+1191,71,Heart disease,English,TX,1,5,1,0
+1192,59,Diabetes,English,NY,4,43,0,1
+1193,70,Diabetes,Hindi,CA,1,8,0,0
+1194,40,Kidney disease,Hindi,IL,4,0,0,0
+1195,79,Diabetes,English,FL,2,7,0,0
+1196,57,Diabetes,Spanish,FL,1,15,0,0
+1197,58,Kidney disease,English,TX,3,2,1,0
+1198,54,Cancer,English,FL,1,6,0,0
+1199,53,Heart disease,English,NY,1,1,1,0
+1200,72,Asthma,English,FL,4,10,1,0
+1201,65,Cancer,English,CA,1,3,0,1
+1202,71,Kidney disease,Spanish,FL,2,1,1,0
+1203,61,Cancer,English,TX,1,17,0,0
+1204,69,Asthma,English,CA,0,34,0,1
+1205,55,Kidney disease,English,IL,2,65,0,1
+1206,95,Cancer,English,TX,4,2,0,0
+1207,38,Heart disease,English,FL,1,17,1,1
+1208,80,Kidney disease,Hindi,CA,2,8,0,0
+1209,82,Heart disease,English,TX,3,2,1,0
+1210,49,Diabetes,English,TX,3,12,0,0
+1211,95,Cancer,English,CA,0,16,0,0
+1212,76,Kidney disease,Hindi,IL,4,14,1,0
+1213,76,Diabetes,Spanish,TX,1,2,0,0
+1214,62,Kidney disease,English,FL,3,21,0,0
+1215,58,Kidney disease,English,FL,2,6,1,0
+1216,58,Kidney disease,English,FL,0,1,0,0
+1217,67,Cancer,Spanish,FL,2,0,1,0
+1218,83,Heart disease,Spanish,FL,2,2,0,0
+1219,64,Cancer,Spanish,CA,1,6,0,0
+1220,48,Diabetes,English,NY,5,14,1,0
+1221,74,Kidney disease,English,CA,2,2,0,0
+1222,75,Asthma,English,FL,3,27,0,0
+1223,71,Cancer,English,TX,2,0,1,0
+1224,73,Cancer,English,FL,3,13,1,0
+1225,57,Asthma,English,CA,3,28,1,0
+1226,48,Cancer,English,NY,4,47,0,1
+1227,48,Kidney disease,Spanish,FL,2,8,1,1
+1228,37,Kidney disease,Spanish,CA,2,6,0,0
+1229,65,Kidney disease,Spanish,CA,2,16,1,1
+1230,60,Asthma,Spanish,FL,3,14,0,0
+1231,55,Asthma,Spanish,NY,2,4,1,0
+1232,18,Heart disease,English,FL,1,7,1,1
+1233,43,Diabetes,English,NY,0,5,0,0
+1234,78,Cancer,English,NY,3,14,0,1
+1235,52,Kidney disease,English,IL,3,4,0,0
+1236,67,Diabetes,English,IL,2,38,0,1
+1237,41,Cancer,Spanish,IL,4,37,0,0
+1238,83,Diabetes,Spanish,NY,1,1,0,0
+1239,59,Cancer,Spanish,FL,2,1,0,1
+1240,66,Diabetes,Hindi,FL,1,13,0,1
+1241,95,Asthma,Spanish,NY,1,1,0,0
+1242,84,Kidney disease,English,CA,2,22,0,0
+1243,57,Asthma,Spanish,NY,3,8,0,0
+1244,53,Asthma,Spanish,FL,4,4,1,0
+1245,57,Heart disease,Spanish,FL,1,2,1,0
+1246,69,Cancer,English,IL,0,6,1,0
+1247,60,Diabetes,English,NY,1,8,1,0
+1248,56,Heart disease,Spanish,IL,3,8,1,0
+1249,84,Cancer,English,IL,0,15,1,1
+1250,60,Asthma,English,IL,2,2,1,0
+1251,95,Diabetes,English,TX,2,8,0,1
+1252,63,Kidney disease,English,CA,3,1,0,0
+1253,88,Cancer,English,TX,1,4,1,0
+1254,67,Kidney disease,Hindi,NY,2,4,1,1
+1255,76,Cancer,Spanish,IL,2,2,1,0
+1256,51,Cancer,Spanish,IL,3,2,0,0
+1257,49,Asthma,English,NY,3,0,0,0
+1258,68,Kidney disease,English,NY,3,19,0,0
+1259,76,Diabetes,English,IL,3,7,1,0
+1260,62,Cancer,English,NY,3,1,1,0
+1261,42,Diabetes,English,CA,1,3,1,0
+1262,41,Cancer,Spanish,FL,2,7,0,0
+1263,40,Kidney disease,Hindi,TX,2,0,1,0
+1264,35,Kidney disease,English,NY,1,12,0,0
+1265,63,Heart disease,English,NY,0,1,0,0
+1266,78,Heart disease,English,TX,0,17,1,1
+1267,61,Cancer,English,TX,2,21,0,0
+1268,28,Heart disease,English,CA,1,30,0,1
+1269,59,Diabetes,English,TX,1,18,1,1
+1270,59,Heart disease,English,IL,0,2,0,0
+1271,93,Cancer,English,NY,0,19,1,0
+1272,40,Cancer,Spanish,IL,3,8,1,0
+1273,56,Kidney disease,English,IL,3,13,0,1
+1274,87,Cancer,English,IL,6,1,0,0
+1275,68,Heart disease,English,CA,1,2,1,0
+1276,70,Asthma,English,TX,1,6,0,0
+1277,63,Asthma,English,CA,1,10,0,0
+1278,66,Cancer,Spanish,CA,0,6,0,0
+1279,73,Cancer,Spanish,TX,2,6,0,0
+1280,49,Heart disease,English,TX,4,4,1,1
+1281,75,Kidney disease,English,CA,0,2,0,0
+1282,41,Kidney disease,English,IL,2,30,1,0
+1283,66,Diabetes,English,FL,2,4,1,0
+1284,64,Heart disease,English,NY,1,5,1,0
+1285,52,Heart disease,Spanish,NY,0,1,1,0
+1286,61,Kidney disease,English,IL,5,10,0,0
+1287,52,Diabetes,English,CA,1,0,0,0
+1288,45,Heart disease,English,TX,3,7,0,0
+1289,56,Heart disease,English,TX,0,2,1,0
+1290,45,Cancer,Spanish,FL,4,22,0,0
+1291,66,Heart disease,English,FL,3,9,0,1
+1292,44,Cancer,English,NY,2,7,1,0
+1293,72,Asthma,English,FL,0,16,1,1
+1294,44,Kidney disease,Spanish,TX,1,10,1,1
+1295,53,Diabetes,English,FL,4,9,0,0
+1296,52,Diabetes,English,IL,1,23,1,0
+1297,81,Diabetes,English,FL,1,0,1,0
+1298,66,Kidney disease,English,FL,0,32,0,0
+1299,58,Asthma,Spanish,CA,0,5,0,0
+1300,69,Cancer,English,CA,0,20,1,1
+1301,30,Asthma,English,TX,5,4,0,0
+1302,61,Cancer,English,CA,4,5,0,1
+1303,91,Heart disease,English,FL,3,3,1,0
+1304,63,Cancer,English,IL,3,5,0,0
+1305,63,Asthma,Spanish,FL,0,5,1,0
+1306,70,Diabetes,English,NY,1,1,0,0
+1307,75,Asthma,English,IL,1,2,1,0
+1308,32,Cancer,English,NY,2,0,1,0
+1309,36,Diabetes,Spanish,NY,2,19,0,1
+1310,65,Heart disease,English,NY,0,5,1,0
+1311,51,Cancer,English,TX,2,5,0,0
+1312,81,Heart disease,English,FL,3,22,0,0
+1313,57,Heart disease,English,TX,4,7,1,0
+1314,32,Asthma,Hindi,NY,1,46,1,0
+1315,42,Cancer,English,FL,0,15,1,0
+1316,20,Cancer,English,IL,2,2,0,1
+1317,58,Asthma,English,CA,2,0,0,0
+1318,59,Diabetes,English,CA,2,2,0,0
+1319,55,Heart disease,English,NY,3,18,0,0
+1320,78,Diabetes,English,NY,0,11,0,0
+1321,79,Kidney disease,English,NY,0,1,0,1
+1322,59,Diabetes,Spanish,TX,2,35,0,1
+1323,29,Kidney disease,Spanish,CA,3,5,1,0
+1324,71,Diabetes,English,TX,1,3,1,0
+1325,70,Heart disease,Hindi,FL,1,9,0,0
+1326,66,Asthma,Hindi,FL,0,14,0,1
+1327,76,Kidney disease,English,IL,0,4,0,0
+1328,44,Diabetes,English,IL,3,9,0,0
+1329,92,Heart disease,English,NY,1,10,1,0
+1330,47,Kidney disease,English,CA,3,10,0,0
+1331,73,Heart disease,English,CA,2,2,0,0
+1332,36,Heart disease,English,FL,2,4,1,0
+1333,48,Asthma,Hindi,NY,3,9,0,1
+1334,84,Diabetes,English,NY,3,3,1,0
+1335,58,Kidney disease,Spanish,TX,2,1,0,0
+1336,74,Kidney disease,English,CA,4,6,1,1
+1337,65,Kidney disease,English,TX,2,21,0,0
+1338,60,Heart disease,Spanish,NY,2,4,0,1
+1339,82,Diabetes,English,IL,1,4,0,0
+1340,58,Cancer,English,IL,3,0,0,0
+1341,35,Heart disease,English,FL,2,1,0,0
+1342,49,Kidney disease,English,CA,0,4,0,0
+1343,70,Asthma,English,IL,2,3,1,0
+1344,67,Kidney disease,English,CA,0,9,1,0
+1345,38,Asthma,English,TX,2,20,0,0
+1346,51,Asthma,English,IL,3,17,0,1
+1347,53,Diabetes,English,FL,1,6,0,0
+1348,56,Diabetes,English,CA,1,2,1,1
+1349,41,Diabetes,English,FL,1,10,1,0
+1350,52,Cancer,English,CA,1,2,1,0
+1351,51,Heart disease,English,TX,2,1,1,0
+1352,73,Kidney disease,Spanish,IL,2,9,1,0
+1353,74,Diabetes,English,TX,1,3,1,0
+1354,59,Kidney disease,English,IL,1,0,1,0
+1355,56,Asthma,English,FL,2,6,1,0
+1356,64,Diabetes,Hindi,NY,3,18,0,0
+1357,49,Diabetes,English,NY,2,4,1,0
+1358,44,Heart disease,English,FL,3,5,0,0
+1359,47,Heart disease,English,CA,1,1,1,1
+1360,52,Heart disease,English,IL,5,1,0,0
+1361,44,Cancer,English,FL,5,3,0,1
+1362,64,Diabetes,English,NY,0,2,0,0
+1363,72,Diabetes,English,FL,1,1,1,0
+1364,38,Asthma,English,NY,1,18,1,0
+1365,62,Kidney disease,English,TX,6,1,0,0
+1366,58,Heart disease,Spanish,IL,2,11,0,0
+1367,67,Kidney disease,English,TX,2,3,0,0
+1368,61,Heart disease,Spanish,NY,0,18,1,0
+1369,40,Heart disease,Spanish,FL,2,5,1,0
+1370,43,Diabetes,Spanish,FL,1,5,1,0
+1371,62,Cancer,Spanish,CA,1,25,0,1
+1372,77,Cancer,English,TX,1,14,0,0
+1373,28,Asthma,English,CA,5,2,1,0
+1374,67,Diabetes,English,FL,0,10,0,0
+1375,79,Diabetes,English,NY,1,1,1,0
+1376,59,Cancer,English,FL,2,9,0,1
+1377,70,Diabetes,English,NY,2,4,0,1
+1378,51,Diabetes,English,TX,2,2,0,0
+1379,60,Asthma,Spanish,TX,0,3,1,0
+1380,37,Kidney disease,English,FL,0,5,1,0
+1381,26,Cancer,English,TX,0,13,0,0
+1382,76,Diabetes,English,IL,0,9,1,0
+1383,47,Kidney disease,English,IL,1,7,1,0
+1384,55,Cancer,Spanish,FL,7,23,1,0
+1385,41,Asthma,English,NY,2,8,1,0
+1386,40,Diabetes,English,CA,0,46,0,1
+1387,59,Cancer,English,CA,1,0,0,0
+1388,51,Diabetes,English,TX,1,1,1,0
+1389,67,Asthma,English,TX,2,12,1,0
+1390,68,Heart disease,Hindi,TX,1,3,1,0
+1391,66,Kidney disease,English,FL,2,6,1,0
+1392,65,Diabetes,English,NY,0,1,1,0
+1393,85,Asthma,English,FL,1,2,1,0
+1394,45,Diabetes,English,FL,3,13,1,0
+1395,61,Asthma,Hindi,CA,3,2,0,0
+1396,78,Cancer,Spanish,TX,1,9,1,0
+1397,80,Kidney disease,English,IL,0,18,0,1
+1398,40,Asthma,English,IL,2,11,0,1
+1399,57,Heart disease,English,CA,6,6,0,0
+1400,82,Diabetes,English,CA,0,0,1,0
+1401,69,Cancer,English,IL,1,16,1,1
+1402,64,Cancer,Spanish,CA,2,1,0,0
+1403,58,Diabetes,English,FL,1,4,0,0
+1404,56,Cancer,English,IL,2,5,0,0
+1405,66,Heart disease,Spanish,NY,1,8,0,0
+1406,58,Heart disease,Spanish,FL,1,2,0,0
+1407,61,Diabetes,English,TX,2,34,1,1
+1408,63,Heart disease,English,NY,2,9,0,0
+1409,51,Heart disease,English,NY,2,15,0,1
+1410,69,Diabetes,Spanish,IL,1,32,0,1
+1411,95,Cancer,English,FL,4,3,1,0
+1412,35,Heart disease,English,IL,3,8,0,0
+1413,66,Diabetes,English,NY,4,4,0,0
+1414,50,Cancer,English,CA,3,10,1,0
+1415,70,Diabetes,English,TX,1,0,0,0
+1416,62,Kidney disease,Spanish,NY,1,0,1,0
+1417,73,Cancer,English,CA,2,6,0,0
+1418,79,Kidney disease,English,NY,2,2,1,0
+1419,64,Kidney disease,Hindi,TX,1,3,1,1
+1420,78,Kidney disease,English,TX,2,0,1,0
+1421,26,Cancer,English,FL,1,13,1,1
+1422,85,Cancer,English,IL,1,26,0,1
+1423,67,Asthma,English,IL,3,7,1,0
+1424,78,Diabetes,English,FL,2,10,1,0
+1425,43,Kidney disease,English,CA,1,6,0,0
+1426,49,Heart disease,English,IL,2,6,1,0
+1427,64,Diabetes,English,IL,2,6,1,0
+1428,61,Heart disease,English,NY,0,2,0,0
+1429,66,Heart disease,Spanish,NY,0,5,0,0
+1430,78,Diabetes,English,FL,2,4,1,0
+1431,35,Asthma,Spanish,CA,4,14,0,0
+1432,76,Diabetes,English,CA,1,10,1,0
+1433,62,Kidney disease,English,CA,2,7,1,0
+1434,58,Cancer,English,IL,1,2,0,0
+1435,39,Asthma,English,CA,3,7,0,1
+1436,69,Heart disease,English,FL,2,0,1,0
+1437,25,Diabetes,English,TX,1,7,1,0
+1438,71,Diabetes,English,CA,0,3,0,0
+1439,39,Asthma,English,IL,3,2,0,0
+1440,62,Asthma,English,CA,1,4,1,0
+1441,60,Heart disease,English,IL,1,2,0,1
+1442,79,Heart disease,English,NY,3,3,1,0
+1443,59,Kidney disease,English,NY,3,3,1,0
+1444,51,Kidney disease,English,CA,2,14,0,1
+1445,54,Cancer,English,IL,3,2,0,0
+1446,81,Heart disease,English,FL,1,9,1,0
+1447,70,Heart disease,English,FL,1,17,1,0
+1448,56,Cancer,English,NY,1,11,1,1
+1449,58,Cancer,English,TX,3,27,0,0
+1450,38,Diabetes,Spanish,TX,2,8,0,0
+1451,67,Diabetes,English,TX,3,46,1,1
+1452,35,Cancer,Spanish,FL,1,3,1,0
+1453,73,Asthma,English,NY,2,6,1,0
+1454,63,Diabetes,English,TX,0,26,1,1
+1455,95,Cancer,English,TX,3,0,0,0
+1456,45,Diabetes,English,IL,1,1,0,0
+1457,60,Heart disease,English,FL,1,0,0,0
+1458,88,Asthma,Spanish,IL,2,33,1,0
+1459,79,Heart disease,English,TX,4,9,0,1
+1460,51,Heart disease,English,TX,0,0,0,0
+1461,65,Kidney disease,English,TX,4,1,1,0
+1462,62,Diabetes,English,FL,1,5,0,1
+1463,66,Diabetes,Spanish,NY,2,9,0,0
+1464,51,Kidney disease,English,FL,4,4,1,0
+1465,60,Cancer,English,TX,3,8,0,0
+1466,38,Diabetes,Spanish,IL,2,9,0,1
+1467,64,Cancer,Hindi,FL,4,17,0,0
+1468,68,Cancer,English,TX,1,6,0,0
+1469,58,Heart disease,English,CA,2,1,1,0
+1470,37,Cancer,Spanish,FL,2,1,1,0
+1471,76,Asthma,English,NY,3,4,1,0
+1472,67,Heart disease,English,IL,0,8,1,0
+1473,51,Kidney disease,English,TX,1,10,0,1
+1474,57,Cancer,Spanish,CA,1,21,1,0
+1475,39,Kidney disease,Spanish,IL,0,15,0,0
+1476,46,Diabetes,English,FL,2,3,1,0
+1477,53,Heart disease,English,CA,5,23,1,1
+1478,80,Asthma,English,CA,0,26,1,0
+1479,52,Kidney disease,English,FL,1,1,0,0
+1480,71,Heart disease,Spanish,NY,5,13,1,0
+1481,53,Kidney disease,English,TX,2,2,1,1
+1482,65,Diabetes,English,TX,2,24,0,0
+1483,59,Cancer,Spanish,NY,2,5,1,1
+1484,75,Heart disease,English,IL,2,4,0,1
+1485,53,Cancer,Spanish,FL,2,3,0,0
+1486,38,Kidney disease,English,FL,0,7,0,0
+1487,41,Asthma,Spanish,TX,2,6,0,0
+1488,54,Asthma,English,CA,2,6,0,1
+1489,43,Heart disease,English,CA,1,17,0,1
+1490,68,Kidney disease,English,IL,2,1,0,0
+1491,55,Cancer,English,CA,1,3,0,1
+1492,95,Asthma,English,IL,1,6,1,0
+1493,35,Asthma,English,TX,3,7,1,0
+1494,65,Asthma,English,NY,3,3,1,0
+1495,45,Asthma,Spanish,IL,3,5,0,0
+1496,54,Cancer,English,NY,4,14,1,1
+1497,64,Asthma,English,NY,1,87,1,1
+1498,27,Kidney disease,Spanish,TX,3,0,0,0
+1499,65,Heart disease,English,FL,0,31,0,1
+1500,90,Cancer,Spanish,NY,1,3,0,0
+1501,55,Diabetes,English,FL,0,6,0,0
+1502,65,Heart disease,English,CA,2,11,0,0
+1503,77,Asthma,English,IL,2,15,1,0
+1504,59,Asthma,Spanish,CA,1,61,0,1
+1505,53,Heart disease,English,IL,1,29,1,0
+1506,27,Cancer,English,IL,1,2,0,1
+1507,71,Kidney disease,Hindi,CA,1,2,1,1
+1508,60,Diabetes,English,NY,1,9,1,0
+1509,46,Diabetes,Spanish,NY,0,2,0,1
+1510,63,Heart disease,Spanish,TX,2,14,0,1
+1511,53,Asthma,Spanish,IL,1,32,0,0
+1512,54,Heart disease,Spanish,CA,1,2,1,0
+1513,71,Kidney disease,Hindi,TX,2,1,0,0
+1514,41,Kidney disease,English,IL,1,5,0,0
+1515,77,Cancer,Spanish,NY,3,11,1,1
+1516,41,Heart disease,Spanish,CA,2,33,1,0
+1517,52,Diabetes,English,CA,0,2,1,0
+1518,90,Kidney disease,English,TX,1,7,1,0
+1519,78,Kidney disease,Hindi,CA,5,21,1,1
+1520,63,Cancer,English,CA,0,11,1,1
+1521,47,Cancer,English,FL,3,18,0,0
+1522,54,Asthma,English,CA,4,9,0,0
+1523,63,Asthma,English,TX,4,1,0,1
+1524,62,Diabetes,Spanish,TX,4,11,1,0
+1525,60,Asthma,English,IL,1,2,1,1
+1526,61,Kidney disease,English,IL,3,29,0,0
+1527,58,Asthma,Spanish,IL,3,8,0,0
+1528,40,Cancer,English,TX,1,2,1,0
+1529,54,Cancer,Spanish,FL,2,14,1,0
+1530,75,Heart disease,English,FL,2,14,0,0
+1531,41,Asthma,Spanish,IL,2,15,0,0
+1532,59,Heart disease,Hindi,NY,2,11,1,0
+1533,49,Heart disease,English,IL,3,15,0,0
+1534,63,Heart disease,English,FL,2,17,1,0
+1535,56,Heart disease,English,IL,4,15,1,0
+1536,84,Heart disease,English,NY,3,18,1,0
+1537,69,Diabetes,Spanish,NY,1,1,1,0
+1538,42,Asthma,English,NY,2,1,1,0
+1539,72,Cancer,English,TX,2,23,0,0
+1540,50,Kidney disease,English,NY,0,14,0,0
+1541,53,Diabetes,English,TX,1,14,0,0
+1542,66,Asthma,Spanish,NY,3,6,1,0
+1543,54,Diabetes,English,TX,2,1,1,0
+1544,75,Cancer,English,NY,0,20,0,1
+1545,50,Cancer,English,FL,3,13,1,0
+1546,52,Cancer,Spanish,NY,5,20,0,0
+1547,52,Asthma,English,TX,5,22,0,0
+1548,53,Kidney disease,English,NY,1,5,0,0
+1549,78,Heart disease,English,IL,3,35,1,1
+1550,71,Kidney disease,English,CA,0,3,0,0
+1551,87,Diabetes,Hindi,TX,1,5,1,0
+1552,95,Heart disease,English,NY,5,15,0,1
+1553,46,Heart disease,English,IL,2,11,0,0
+1554,63,Kidney disease,Spanish,NY,4,2,1,0
+1555,44,Diabetes,English,FL,3,2,0,1
+1556,50,Heart disease,English,TX,2,15,0,0
+1557,52,Cancer,English,IL,1,6,0,1
+1558,46,Kidney disease,English,IL,3,7,1,0
+1559,46,Cancer,Spanish,IL,4,1,0,0
+1560,59,Kidney disease,Spanish,TX,1,30,0,1
+1561,43,Asthma,Spanish,FL,2,1,0,0
+1562,74,Asthma,Spanish,TX,3,2,1,0
+1563,48,Asthma,English,IL,2,1,0,0
+1564,95,Diabetes,English,IL,1,2,0,0
+1565,55,Cancer,English,CA,3,1,0,0
+1566,63,Cancer,Hindi,TX,2,2,0,0
+1567,42,Heart disease,Spanish,FL,4,10,0,0
+1568,87,Diabetes,English,FL,4,4,1,0
+1569,78,Diabetes,English,FL,2,5,0,0
+1570,66,Asthma,Spanish,TX,2,0,1,0
+1571,41,Asthma,Spanish,NY,3,10,0,1
+1572,65,Heart disease,Spanish,IL,3,24,1,0
+1573,45,Asthma,English,IL,2,14,1,0
+1574,83,Asthma,English,FL,1,3,0,0
+1575,74,Kidney disease,English,IL,2,9,0,0
+1576,63,Kidney disease,English,NY,3,14,1,0
+1577,25,Kidney disease,Spanish,CA,4,13,1,0
+1578,47,Diabetes,English,NY,1,17,1,0
+1579,72,Asthma,English,TX,4,1,0,1
+1580,80,Heart disease,English,NY,3,16,1,0
+1581,78,Cancer,English,NY,4,6,0,1
+1582,38,Asthma,English,IL,2,2,0,1
+1583,66,Asthma,English,IL,2,15,1,0
+1584,77,Cancer,Spanish,IL,8,10,0,1
+1585,37,Kidney disease,English,FL,2,47,0,0
+1586,61,Diabetes,English,FL,3,6,0,0
+1587,66,Diabetes,English,FL,4,34,0,0
+1588,57,Diabetes,English,IL,3,4,1,0
+1589,34,Kidney disease,Spanish,TX,1,1,0,0
+1590,57,Cancer,Spanish,FL,5,22,0,0
+1591,57,Cancer,English,NY,4,17,1,0
+1592,59,Asthma,Hindi,CA,0,31,0,0
+1593,53,Cancer,Spanish,NY,3,8,0,0
+1594,55,Cancer,English,TX,0,12,1,0
+1595,61,Diabetes,English,TX,2,0,0,0
+1596,68,Diabetes,English,NY,1,38,1,0
+1597,57,Kidney disease,Spanish,CA,1,1,0,0
+1598,55,Cancer,English,CA,3,12,1,0
+1599,63,Diabetes,English,FL,1,1,1,0
+1600,33,Heart disease,Spanish,FL,8,37,1,1
+1601,69,Heart disease,Spanish,CA,2,28,0,1
+1602,61,Heart disease,English,TX,1,1,0,0
+1603,62,Heart disease,Spanish,TX,3,1,0,0
+1604,76,Asthma,English,FL,2,3,1,0
+1605,32,Diabetes,Spanish,TX,4,27,0,0
+1606,32,Heart disease,English,CA,2,3,0,0
+1607,66,Cancer,English,FL,3,9,0,1
+1608,61,Cancer,Hindi,IL,3,10,0,0
+1609,64,Kidney disease,English,FL,5,0,0,0
+1610,55,Kidney disease,English,TX,1,2,0,0
+1611,71,Heart disease,English,FL,4,8,1,0
+1612,75,Cancer,English,CA,0,3,0,0
+1613,69,Diabetes,English,TX,2,2,1,0
+1614,58,Asthma,English,FL,0,0,1,0
+1615,30,Diabetes,Spanish,FL,1,3,0,0
+1616,73,Diabetes,Spanish,FL,2,4,1,0
+1617,80,Asthma,English,IL,6,0,0,0
+1618,71,Diabetes,English,NY,2,8,0,0
+1619,48,Cancer,Spanish,CA,1,6,0,0
+1620,72,Diabetes,English,FL,2,1,0,0
+1621,74,Asthma,English,FL,1,10,1,0
+1622,85,Asthma,English,CA,1,15,0,0
+1623,48,Cancer,English,TX,2,7,0,0
+1624,58,Kidney disease,English,IL,0,2,0,0
+1625,73,Cancer,Spanish,TX,1,10,0,1
+1626,62,Diabetes,Hindi,FL,4,10,1,0
+1627,45,Diabetes,English,TX,2,1,0,0
+1628,68,Heart disease,English,CA,2,2,1,0
+1629,70,Heart disease,English,TX,4,0,0,0
+1630,63,Heart disease,English,NY,2,1,0,0
+1631,65,Heart disease,Spanish,IL,4,2,0,0
+1632,58,Cancer,English,NY,1,5,0,0
+1633,84,Diabetes,Spanish,IL,1,32,0,1
+1634,48,Asthma,English,NY,2,2,1,0
+1635,53,Heart disease,English,NY,1,8,1,0
+1636,62,Asthma,English,FL,3,15,1,0
+1637,75,Cancer,English,CA,3,0,1,0
+1638,39,Kidney disease,Spanish,FL,5,19,1,1
+1639,42,Cancer,English,IL,3,3,0,0
+1640,31,Heart disease,English,FL,1,8,0,0
+1641,62,Cancer,English,NY,4,21,0,0
+1642,45,Asthma,English,CA,3,2,1,0
+1643,56,Cancer,Spanish,TX,1,4,1,0
+1644,71,Cancer,English,TX,6,1,0,0
+1645,52,Cancer,English,TX,3,10,0,0
+1646,65,Heart disease,English,IL,3,7,1,0
+1647,57,Heart disease,English,FL,3,7,1,0
+1648,72,Kidney disease,English,NY,1,6,0,0
+1649,69,Asthma,English,NY,3,1,0,0
+1650,51,Diabetes,English,FL,0,2,1,0
+1651,59,Kidney disease,English,IL,3,16,1,0
+1652,77,Asthma,English,TX,2,8,0,0
+1653,67,Diabetes,Spanish,CA,3,18,0,1
+1654,41,Asthma,English,NY,5,5,1,0
+1655,71,Cancer,English,NY,3,23,1,0
+1656,45,Kidney disease,English,TX,4,7,0,0
+1657,83,Cancer,English,IL,2,5,1,0
+1658,77,Cancer,Spanish,CA,2,4,1,0
+1659,66,Heart disease,English,TX,0,11,0,0
+1660,64,Heart disease,English,CA,1,0,0,0
+1661,58,Asthma,Spanish,CA,4,11,0,0
+1662,72,Kidney disease,Spanish,NY,2,1,1,0
+1663,56,Kidney disease,Spanish,NY,3,13,1,0
+1664,65,Asthma,English,NY,2,31,0,1
+1665,75,Asthma,English,IL,3,4,0,0
+1666,53,Cancer,English,CA,1,7,1,0
+1667,52,Heart disease,English,NY,3,25,1,0
+1668,44,Asthma,English,CA,0,2,1,1
+1669,46,Heart disease,Spanish,IL,0,38,0,1
+1670,34,Heart disease,English,NY,2,21,0,0
+1671,72,Kidney disease,English,NY,3,4,0,1
+1672,89,Cancer,English,FL,2,8,0,0
+1673,83,Heart disease,English,TX,1,7,1,0
+1674,37,Kidney disease,English,NY,2,19,0,1
+1675,72,Kidney disease,Spanish,IL,3,6,1,1
+1676,83,Heart disease,English,CA,1,9,0,0
+1677,55,Cancer,Spanish,IL,0,1,1,0
+1678,63,Cancer,English,NY,5,12,1,0
+1679,31,Asthma,Spanish,CA,6,3,0,0
+1680,66,Kidney disease,English,IL,1,7,0,0
+1681,46,Cancer,Spanish,CA,2,8,0,0
+1682,64,Asthma,Spanish,NY,3,0,0,0
+1683,38,Cancer,English,CA,1,3,0,1
+1684,70,Kidney disease,English,CA,1,22,0,0
+1685,77,Cancer,Spanish,NY,4,5,0,0
+1686,50,Heart disease,English,NY,1,8,0,1
+1687,44,Cancer,Spanish,NY,1,1,0,0
+1688,29,Kidney disease,Hindi,TX,4,43,0,0
+1689,58,Asthma,Spanish,IL,2,29,1,1
+1690,53,Diabetes,English,CA,3,7,1,0
+1691,38,Diabetes,English,IL,2,0,0,0
+1692,68,Cancer,Hindi,TX,1,18,0,1
+1693,55,Kidney disease,English,NY,4,5,0,1
+1694,45,Cancer,English,IL,3,3,1,0
+1695,53,Cancer,English,TX,2,7,1,0
+1696,78,Asthma,Spanish,FL,2,30,1,1
+1697,71,Cancer,English,IL,1,4,0,0
+1698,60,Kidney disease,English,IL,0,2,0,0
+1699,71,Asthma,English,TX,0,21,0,1
+1700,44,Asthma,Spanish,FL,0,7,1,0
+1701,62,Asthma,English,TX,2,5,0,0
+1702,64,Asthma,Spanish,FL,2,7,1,0
+1703,54,Diabetes,Spanish,TX,2,4,0,0
+1704,68,Cancer,Hindi,CA,1,6,1,0
+1705,50,Diabetes,Spanish,IL,3,14,1,1
+1706,69,Cancer,English,NY,2,2,0,1
+1707,70,Diabetes,English,FL,2,4,0,0
+1708,18,Cancer,English,CA,1,14,1,0
+1709,79,Heart disease,Hindi,CA,1,5,1,1
+1710,18,Diabetes,English,FL,2,13,0,0
+1711,52,Diabetes,English,NY,6,1,0,0
+1712,77,Cancer,Spanish,TX,2,7,1,0
+1713,57,Diabetes,English,NY,1,1,1,0
+1714,40,Kidney disease,Spanish,TX,3,7,0,0
+1715,45,Asthma,English,CA,3,1,1,0
+1716,77,Asthma,English,FL,0,5,0,0
+1717,33,Diabetes,English,CA,3,11,0,0
+1718,78,Asthma,English,CA,0,7,1,0
+1719,61,Asthma,English,CA,2,10,1,1
+1720,44,Heart disease,Spanish,TX,3,6,0,0
+1721,53,Diabetes,English,FL,0,1,1,0
+1722,46,Cancer,English,IL,2,27,0,1
+1723,74,Asthma,Spanish,TX,5,0,1,0
+1724,72,Diabetes,Spanish,CA,3,7,1,0
+1725,36,Diabetes,English,CA,0,16,1,1
+1726,55,Heart disease,Spanish,TX,0,2,0,0
+1727,49,Cancer,English,TX,1,20,0,1
+1728,81,Cancer,English,TX,4,3,0,0
+1729,41,Cancer,English,IL,4,1,1,0
+1730,86,Heart disease,Spanish,TX,1,0,0,1
+1731,61,Diabetes,English,NY,0,1,1,0
+1732,44,Diabetes,English,NY,2,15,1,0
+1733,51,Diabetes,Spanish,CA,3,6,0,0
+1734,49,Asthma,English,TX,1,7,1,0
+1735,42,Asthma,English,FL,3,6,0,0
+1736,63,Cancer,Spanish,FL,1,8,1,0
+1737,43,Diabetes,English,CA,1,1,0,0
+1738,29,Cancer,English,NY,3,2,1,0
+1739,56,Kidney disease,English,TX,3,17,0,1
+1740,34,Heart disease,Hindi,TX,2,3,1,0
+1741,50,Cancer,English,NY,1,2,1,0
+1742,48,Cancer,English,IL,3,16,1,1
+1743,48,Heart disease,English,IL,2,12,1,1
+1744,92,Cancer,English,IL,1,15,1,0
+1745,62,Cancer,Hindi,FL,1,1,1,0
+1746,65,Cancer,English,CA,2,1,1,0
+1747,35,Asthma,English,TX,1,9,0,1
+1748,52,Cancer,English,TX,3,6,1,0
+1749,65,Diabetes,English,TX,0,4,0,0
+1750,46,Diabetes,English,TX,4,10,0,0
+1751,75,Cancer,Hindi,CA,2,21,1,0
+1752,43,Kidney disease,Spanish,CA,2,10,0,0
+1753,57,Diabetes,English,NY,4,27,0,1
+1754,53,Diabetes,English,FL,3,3,0,0
+1755,64,Asthma,English,CA,1,2,0,0
+1756,52,Cancer,English,FL,5,2,1,0
+1757,57,Heart disease,English,IL,0,15,1,0
+1758,58,Heart disease,English,FL,6,22,1,0
+1759,50,Asthma,Spanish,TX,2,11,1,0
+1760,69,Cancer,Spanish,TX,0,1,1,0
+1761,65,Asthma,English,TX,2,2,0,0
+1762,60,Heart disease,Spanish,TX,3,0,1,0
+1763,55,Cancer,English,IL,3,35,0,0
+1764,73,Kidney disease,English,IL,1,4,1,0
+1765,58,Heart disease,Spanish,TX,3,1,0,0
+1766,57,Heart disease,English,IL,6,10,1,0
+1767,63,Diabetes,English,IL,1,3,1,0
+1768,87,Asthma,Spanish,CA,2,28,1,0
+1769,41,Diabetes,English,FL,0,10,0,0
+1770,73,Heart disease,Spanish,NY,0,11,0,1
+1771,33,Asthma,English,FL,1,8,1,0
+1772,65,Diabetes,Spanish,FL,4,2,0,0
+1773,85,Kidney disease,English,FL,1,1,1,0
+1774,69,Cancer,English,NY,4,5,0,0
+1775,64,Heart disease,English,TX,3,25,1,0
+1776,53,Cancer,Spanish,FL,3,0,0,0
+1777,62,Asthma,English,TX,1,38,0,1
+1778,58,Cancer,Spanish,IL,1,9,0,0
+1779,50,Kidney disease,English,CA,1,3,1,0
+1780,57,Kidney disease,English,CA,0,11,0,0
+1781,64,Heart disease,English,CA,2,3,0,1
+1782,50,Asthma,English,TX,3,1,0,0
+1783,49,Heart disease,Spanish,NY,2,5,1,1
+1784,41,Kidney disease,English,IL,5,3,0,0
+1785,67,Heart disease,English,FL,1,29,1,0
+1786,70,Heart disease,English,CA,2,3,1,0
+1787,65,Asthma,English,TX,6,3,1,0
+1788,76,Asthma,English,CA,3,4,0,0
+1789,63,Diabetes,Spanish,FL,1,10,1,0
+1790,67,Cancer,English,NY,2,8,1,0
+1791,66,Heart disease,English,CA,2,22,0,0
+1792,60,Asthma,English,NY,1,12,0,1
+1793,54,Cancer,English,TX,4,1,0,0
+1794,95,Kidney disease,English,NY,4,25,1,1
+1795,55,Kidney disease,English,IL,0,1,0,0
+1796,52,Asthma,English,NY,2,2,1,0
+1797,68,Asthma,Spanish,NY,3,1,1,0
+1798,65,Kidney disease,Hindi,NY,5,19,1,0
+1799,40,Diabetes,Hindi,CA,4,17,1,0
+1800,78,Asthma,Spanish,CA,1,14,1,0
+1801,60,Asthma,English,TX,2,37,1,0
+1802,45,Diabetes,Spanish,NY,0,1,1,0
+1803,79,Kidney disease,English,NY,2,0,1,0
+1804,71,Asthma,English,NY,2,1,0,0
+1805,43,Heart disease,English,TX,2,2,1,0
+1806,88,Cancer,English,IL,1,10,0,0
+1807,71,Cancer,Hindi,FL,1,11,0,0
+1808,61,Kidney disease,Spanish,TX,1,0,1,0
+1809,85,Kidney disease,English,NY,1,15,1,0
+1810,64,Kidney disease,English,CA,2,13,0,1
+1811,61,Asthma,English,FL,2,3,0,1
+1812,52,Diabetes,English,NY,5,24,0,0
+1813,70,Kidney disease,Spanish,NY,2,15,1,1
+1814,69,Diabetes,Hindi,TX,3,3,1,0
+1815,62,Diabetes,English,CA,2,1,0,0
+1816,50,Diabetes,English,CA,1,5,0,1
+1817,63,Kidney disease,English,CA,4,8,1,0
+1818,60,Cancer,English,IL,1,1,1,0
+1819,41,Heart disease,English,NY,1,5,1,0
+1820,39,Diabetes,English,FL,1,17,0,1
+1821,70,Cancer,English,FL,2,7,1,0
+1822,22,Asthma,English,TX,2,17,0,0
+1823,65,Kidney disease,English,CA,1,4,0,1
+1824,54,Cancer,Spanish,CA,2,18,0,1
+1825,81,Asthma,English,NY,2,4,0,0
+1826,54,Kidney disease,Spanish,CA,2,17,0,0
+1827,71,Kidney disease,English,CA,2,8,1,1
+1828,56,Heart disease,English,NY,3,1,1,0
+1829,63,Kidney disease,English,FL,1,4,1,0
+1830,73,Cancer,Spanish,FL,3,15,1,0
+1831,55,Kidney disease,English,TX,3,2,1,0
+1832,76,Diabetes,English,CA,4,15,0,0
+1833,47,Diabetes,English,FL,3,1,0,0
+1834,66,Kidney disease,Hindi,TX,1,1,0,0
+1835,75,Asthma,English,FL,5,6,1,0
+1836,71,Diabetes,English,CA,2,10,1,0
+1837,90,Kidney disease,Spanish,TX,1,17,1,0
+1838,50,Diabetes,English,CA,2,13,0,0
+1839,41,Asthma,English,FL,1,11,1,1
+1840,47,Heart disease,Spanish,TX,1,11,0,1
+1841,71,Diabetes,English,TX,2,3,0,0
+1842,69,Kidney disease,English,FL,1,17,0,0
+1843,63,Kidney disease,English,FL,3,4,1,0
+1844,45,Diabetes,English,TX,4,6,1,0
+1845,73,Diabetes,Spanish,NY,4,16,1,0
+1846,43,Asthma,English,TX,5,2,0,0
+1847,79,Diabetes,English,TX,1,4,1,0
+1848,95,Asthma,English,FL,2,3,0,0
+1849,67,Kidney disease,English,CA,2,61,0,1
+1850,70,Asthma,English,FL,3,12,1,1
+1851,54,Heart disease,English,FL,1,3,1,0
+1852,34,Diabetes,Spanish,CA,3,2,1,0
+1853,52,Asthma,English,FL,0,3,0,0
+1854,45,Diabetes,Spanish,CA,4,15,1,0
+1855,40,Cancer,English,NY,0,4,0,1
+1856,87,Cancer,English,CA,3,2,1,0
+1857,66,Asthma,Spanish,CA,2,17,0,1
+1858,67,Heart disease,Spanish,TX,3,7,1,0
+1859,57,Asthma,English,NY,3,14,0,1
+1860,59,Asthma,English,NY,2,16,1,0
+1861,76,Heart disease,Spanish,FL,0,7,1,0
+1862,61,Heart disease,English,CA,0,19,1,1
+1863,69,Diabetes,English,TX,2,3,0,0
+1864,59,Cancer,English,NY,0,0,0,1
+1865,56,Heart disease,English,CA,1,4,0,0
+1866,40,Diabetes,English,NY,1,5,0,0
+1867,32,Cancer,English,TX,1,10,1,1
+1868,58,Cancer,Spanish,CA,3,7,1,0
+1869,62,Diabetes,English,NY,2,21,0,1
+1870,42,Diabetes,English,CA,1,26,1,0
+1871,61,Diabetes,Hindi,TX,2,9,1,0
+1872,62,Asthma,English,CA,1,19,0,1
+1873,29,Heart disease,English,FL,0,28,1,1
+1874,48,Diabetes,English,CA,1,9,1,0
+1875,68,Diabetes,English,CA,2,5,0,0
+1876,67,Kidney disease,English,FL,5,16,1,0
+1877,44,Heart disease,Hindi,IL,1,19,1,0
+1878,64,Asthma,Spanish,CA,1,22,0,1
+1879,77,Cancer,English,FL,1,1,0,0
+1880,73,Diabetes,English,IL,0,7,1,1
+1881,60,Heart disease,Spanish,TX,5,6,1,0
+1882,54,Diabetes,English,FL,2,14,0,0
+1883,52,Asthma,Spanish,IL,3,7,0,1
+1884,69,Heart disease,English,NY,0,29,1,1
+1885,64,Cancer,Spanish,TX,0,22,0,0
+1886,71,Diabetes,Spanish,NY,3,0,1,0
+1887,63,Kidney disease,English,NY,1,11,0,1
+1888,74,Heart disease,English,FL,2,6,1,0
+1889,63,Cancer,Spanish,FL,2,3,0,1
+1890,73,Kidney disease,English,IL,2,14,1,1
+1891,75,Asthma,English,IL,0,5,0,1
+1892,49,Asthma,English,IL,2,5,1,0
+1893,34,Kidney disease,English,NY,4,6,0,0
+1894,85,Diabetes,English,TX,1,14,0,1
+1895,65,Kidney disease,English,CA,3,6,0,0
+1896,36,Cancer,English,CA,1,1,1,0
+1897,51,Cancer,Spanish,IL,2,15,1,0
+1898,73,Heart disease,English,TX,1,10,0,0
+1899,57,Asthma,English,CA,1,1,0,0
+1900,54,Kidney disease,English,TX,2,4,1,0
+1901,83,Asthma,Spanish,CA,2,7,1,0
+1902,46,Diabetes,English,FL,2,15,1,0
+1903,50,Cancer,Spanish,FL,3,3,0,0
+1904,65,Asthma,English,TX,2,29,1,1
+1905,67,Heart disease,English,NY,2,3,0,1
+1906,69,Asthma,Spanish,FL,2,2,0,0
+1907,75,Asthma,Spanish,IL,1,27,0,0
+1908,64,Diabetes,English,NY,0,23,0,0
+1909,69,Cancer,English,CA,4,3,0,0
+1910,58,Diabetes,English,TX,6,9,0,0
+1911,62,Cancer,English,NY,4,15,1,0
+1912,63,Heart disease,Spanish,FL,0,0,0,0
+1913,65,Kidney disease,Spanish,NY,6,6,1,0
+1914,73,Kidney disease,English,TX,3,13,0,1
+1915,70,Cancer,English,CA,1,33,1,0
+1916,62,Cancer,English,NY,3,11,0,1
+1917,49,Asthma,English,NY,2,2,0,1
+1918,63,Asthma,Spanish,NY,0,0,1,0
+1919,61,Asthma,English,FL,2,1,1,0
+1920,64,Asthma,English,CA,1,15,0,0
+1921,95,Kidney disease,English,NY,3,8,1,0
+1922,54,Kidney disease,Hindi,NY,3,7,1,1
+1923,68,Diabetes,English,NY,3,18,0,0
+1924,78,Cancer,English,CA,5,7,0,0
+1925,63,Cancer,English,NY,2,1,0,0
+1926,95,Cancer,English,NY,4,7,1,0
+1927,56,Cancer,English,IL,2,24,1,1
+1928,66,Asthma,English,FL,1,1,1,0
+1929,50,Cancer,English,NY,2,78,0,1
+1930,56,Heart disease,English,FL,1,19,1,0
+1931,65,Cancer,Spanish,NY,3,2,1,0
+1932,74,Kidney disease,English,NY,5,1,1,0
+1933,66,Heart disease,English,NY,6,17,0,1
+1934,80,Diabetes,English,IL,3,40,1,1
+1935,60,Kidney disease,Spanish,CA,4,0,1,0
+1936,57,Diabetes,Spanish,NY,1,9,0,0
+1937,95,Asthma,Spanish,NY,2,6,1,0
+1938,67,Kidney disease,English,FL,4,3,1,0
+1939,51,Heart disease,English,FL,0,3,1,0
+1940,51,Heart disease,English,NY,2,1,0,0
+1941,47,Heart disease,English,FL,3,4,1,0
+1942,76,Diabetes,English,FL,2,19,1,0
+1943,56,Diabetes,English,IL,2,1,1,0
+1944,63,Diabetes,English,NY,6,25,1,1
+1945,61,Cancer,English,TX,3,10,1,0
+1946,72,Cancer,English,IL,2,1,0,0
+1947,49,Diabetes,English,TX,1,13,1,0
+1948,45,Kidney disease,Spanish,CA,2,4,1,0
+1949,65,Asthma,English,IL,2,5,1,0
+1950,71,Diabetes,Spanish,TX,1,9,0,0
+1951,66,Kidney disease,English,TX,3,8,0,0
+1952,49,Diabetes,Spanish,TX,1,35,1,1
+1953,72,Cancer,Spanish,FL,4,14,1,0
+1954,50,Cancer,English,CA,1,7,1,1
+1955,54,Cancer,Hindi,CA,1,5,1,0
+1956,47,Kidney disease,English,TX,3,4,1,0
+1957,81,Kidney disease,English,TX,0,0,0,0
+1958,71,Heart disease,Spanish,CA,2,17,1,0
+1959,71,Cancer,English,IL,2,4,0,0
+1960,80,Kidney disease,English,FL,2,11,0,0
+1961,95,Asthma,English,CA,4,7,1,0
+1962,36,Kidney disease,English,CA,3,14,1,0
+1963,50,Cancer,English,IL,2,5,1,0
+1964,52,Heart disease,English,TX,1,20,1,0
+1965,49,Cancer,English,CA,0,6,0,1
+1966,45,Kidney disease,English,NY,2,1,0,0
+1967,57,Kidney disease,English,IL,1,4,0,1
+1968,43,Asthma,English,TX,1,7,0,0
+1969,67,Asthma,English,NY,0,20,0,0
+1970,62,Cancer,English,FL,3,6,0,1
+1971,69,Heart disease,English,CA,1,0,1,0
+1972,69,Cancer,Spanish,NY,2,6,1,0
+1973,71,Cancer,Spanish,IL,1,8,0,0
+1974,56,Kidney disease,English,IL,5,7,1,0
+1975,93,Cancer,English,CA,0,53,0,1
+1976,65,Asthma,Spanish,FL,2,5,0,0
+1977,34,Diabetes,Spanish,NY,0,14,1,1
+1978,46,Asthma,English,CA,1,12,0,0
+1979,35,Cancer,English,IL,2,4,0,0
+1980,62,Kidney disease,English,CA,1,1,0,0
+1981,60,Cancer,English,TX,1,11,1,0
+1982,54,Cancer,Spanish,IL,0,13,0,0
+1983,92,Diabetes,English,FL,3,10,1,0
+1984,70,Kidney disease,English,NY,3,8,0,0
+1985,72,Asthma,English,FL,2,18,1,1
+1986,48,Kidney disease,Spanish,NY,2,5,1,0
+1987,47,Diabetes,English,CA,3,3,0,0
+1988,62,Heart disease,Spanish,NY,1,6,0,0
+1989,64,Kidney disease,English,CA,3,23,0,0
+1990,34,Diabetes,English,CA,1,9,1,0
+1991,59,Cancer,English,FL,1,2,1,0
+1992,62,Cancer,English,FL,3,2,0,0
+1993,58,Kidney disease,Hindi,CA,1,8,1,0
+1994,49,Kidney disease,English,NY,4,5,1,1
+1995,53,Kidney disease,English,TX,2,1,1,0
+1996,59,Heart disease,English,IL,5,11,0,0
+1997,63,Cancer,English,CA,0,19,0,1
+1998,71,Asthma,English,TX,1,3,0,0
+1999,78,Kidney disease,Spanish,TX,2,8,1,0
+2000,57,Diabetes,English,FL,0,0,0,0
+2001,55,Kidney disease,English,FL,1,3,0,0
+2002,68,Heart disease,English,CA,1,55,1,0
+2003,71,Diabetes,English,FL,3,14,1,0
+2004,55,Asthma,English,IL,1,1,1,0
+2005,73,Asthma,English,CA,1,15,0,0
+2006,76,Diabetes,English,TX,0,11,0,1
+2007,81,Diabetes,Spanish,FL,0,7,0,1
+2008,88,Kidney disease,Spanish,NY,2,6,1,0
+2009,49,Kidney disease,Spanish,CA,3,5,1,0
+2010,62,Diabetes,English,TX,4,1,1,0
+2011,62,Kidney disease,English,TX,3,17,1,0
+2012,60,Kidney disease,Spanish,NY,2,10,0,0
+2013,52,Kidney disease,English,CA,2,3,1,0
+2014,39,Heart disease,English,NY,3,0,1,1
+2015,63,Cancer,English,FL,0,0,1,0
+2016,50,Kidney disease,Spanish,TX,1,1,0,0
+2017,63,Kidney disease,English,IL,1,5,1,0
+2018,50,Asthma,English,IL,2,14,1,0
+2019,45,Diabetes,English,IL,2,3,0,1
+2020,65,Diabetes,English,IL,3,12,1,1
+2021,64,Heart disease,English,TX,3,0,1,0
+2022,70,Diabetes,English,IL,2,4,0,1
+2023,94,Diabetes,English,CA,1,28,0,0
+2024,66,Diabetes,Spanish,TX,3,7,1,0
+2025,69,Asthma,Spanish,FL,2,6,1,0
+2026,45,Cancer,English,NY,0,21,0,1
+2027,42,Cancer,Hindi,FL,2,3,1,1
+2028,85,Kidney disease,English,FL,1,1,1,0
+2029,48,Cancer,Spanish,TX,1,10,1,0
+2030,46,Cancer,English,FL,0,13,1,0
+2031,61,Heart disease,English,FL,1,8,0,0
+2032,60,Cancer,English,FL,2,3,1,0
+2033,48,Diabetes,English,FL,2,9,1,0
+2034,57,Cancer,English,NY,3,9,0,0
+2035,80,Kidney disease,English,TX,1,5,0,1
+2036,49,Cancer,English,CA,1,1,0,0
+2037,41,Heart disease,English,TX,2,21,1,1
+2038,76,Asthma,English,FL,1,26,1,1
+2039,69,Kidney disease,Hindi,CA,2,24,1,1
+2040,52,Cancer,English,CA,6,9,1,0
+2041,38,Heart disease,Spanish,IL,2,2,1,1
+2042,50,Asthma,English,TX,1,8,1,0
+2043,61,Diabetes,English,NY,3,3,0,0
+2044,79,Kidney disease,English,CA,1,11,0,1
+2045,46,Heart disease,English,IL,2,3,0,0
+2046,60,Heart disease,English,TX,3,15,1,1
+2047,72,Asthma,Spanish,TX,1,3,1,1
+2048,26,Diabetes,English,NY,1,2,1,0
+2049,77,Heart disease,Spanish,TX,0,5,0,0
+2050,44,Diabetes,English,FL,1,8,1,1
+2051,66,Heart disease,English,NY,2,23,0,0
+2052,65,Cancer,English,CA,4,3,0,0
+2053,78,Diabetes,Hindi,CA,1,22,0,0
+2054,70,Heart disease,English,NY,1,11,0,0
+2055,26,Asthma,English,TX,2,10,0,0
+2056,50,Kidney disease,English,IL,1,16,0,0
+2057,64,Diabetes,English,IL,2,3,0,0
+2058,59,Asthma,Hindi,IL,3,4,1,0
+2059,69,Diabetes,Spanish,IL,2,0,0,0
+2060,73,Cancer,Spanish,IL,0,13,1,0
+2061,71,Kidney disease,Hindi,TX,1,1,0,1
+2062,58,Asthma,Spanish,IL,1,19,1,0
+2063,34,Heart disease,English,TX,3,9,1,1
+2064,55,Heart disease,English,FL,0,14,0,1
+2065,68,Asthma,English,CA,5,6,1,0
+2066,45,Kidney disease,English,IL,1,10,1,0
+2067,71,Heart disease,English,FL,3,0,1,0
+2068,75,Diabetes,English,IL,4,0,1,0
+2069,63,Cancer,Hindi,TX,3,11,1,0
+2070,18,Asthma,Hindi,TX,3,9,0,0
+2071,42,Cancer,English,FL,3,7,0,0
+2072,90,Kidney disease,Spanish,IL,2,23,0,0
+2073,53,Kidney disease,English,FL,2,2,0,0
+2074,32,Asthma,English,NY,1,11,0,1
+2075,80,Diabetes,English,TX,1,6,1,0
+2076,62,Kidney disease,English,NY,0,13,1,0
+2077,78,Asthma,English,NY,1,7,0,1
+2078,66,Heart disease,English,IL,3,12,0,1
+2079,68,Cancer,English,CA,3,5,0,0
+2080,67,Kidney disease,English,TX,1,7,0,0
+2081,72,Kidney disease,Spanish,CA,1,11,0,0
+2082,95,Cancer,English,FL,0,3,1,0
+2083,76,Diabetes,English,NY,0,7,0,0
+2084,38,Asthma,English,NY,1,18,1,1
+2085,68,Asthma,English,NY,4,8,1,0
+2086,79,Diabetes,English,NY,2,1,1,0
+2087,80,Kidney disease,English,IL,3,3,1,0
+2088,55,Heart disease,English,IL,1,24,1,0
+2089,79,Kidney disease,English,FL,3,3,1,0
+2090,75,Cancer,English,IL,3,8,1,0
+2091,95,Heart disease,English,CA,1,12,0,0
+2092,50,Diabetes,English,NY,3,11,1,0
+2093,54,Diabetes,English,FL,2,13,0,0
+2094,57,Asthma,English,IL,2,10,1,0
+2095,54,Heart disease,English,FL,2,6,0,1
+2096,48,Kidney disease,English,CA,4,0,0,0
+2097,20,Heart disease,English,NY,3,7,0,0
+2098,55,Kidney disease,English,IL,2,6,1,0
+2099,67,Kidney disease,English,CA,1,5,0,0
+2100,54,Diabetes,English,CA,3,10,1,0
+2101,91,Asthma,English,NY,1,3,0,0
+2102,62,Kidney disease,English,FL,2,2,1,0
+2103,81,Heart disease,Spanish,FL,3,6,1,0
+2104,65,Diabetes,Spanish,CA,3,4,0,0
+2105,74,Kidney disease,Hindi,FL,2,8,0,0
+2106,66,Cancer,English,FL,0,7,0,1
+2107,82,Diabetes,English,IL,1,8,1,1
+2108,62,Kidney disease,English,TX,6,6,0,0
+2109,69,Asthma,English,TX,1,2,1,0
+2110,67,Diabetes,English,CA,2,15,0,0
+2111,57,Heart disease,English,FL,2,1,0,1
+2112,68,Diabetes,English,NY,1,19,0,1
+2113,95,Kidney disease,English,TX,2,16,1,1
+2114,57,Diabetes,English,NY,2,15,0,0
+2115,68,Asthma,English,IL,2,13,0,0
+2116,80,Cancer,Spanish,CA,1,21,0,1
+2117,79,Cancer,English,FL,2,23,1,0
+2118,62,Kidney disease,English,NY,3,5,1,0
+2119,26,Kidney disease,Spanish,CA,0,36,0,0
+2120,69,Diabetes,English,CA,3,6,1,0
+2121,28,Diabetes,English,TX,2,2,0,0
+2122,84,Diabetes,English,CA,2,25,1,0
+2123,64,Asthma,English,TX,1,2,1,0
+2124,76,Cancer,English,CA,1,1,0,1
+2125,48,Diabetes,Spanish,IL,2,27,1,0
+2126,38,Heart disease,Spanish,FL,3,1,0,0
+2127,65,Cancer,Spanish,TX,1,15,1,0
+2128,61,Asthma,Hindi,NY,2,47,0,1
+2129,54,Heart disease,English,CA,1,12,1,1
+2130,63,Kidney disease,Spanish,FL,3,13,1,0
+2131,95,Kidney disease,English,NY,2,9,1,0
+2132,74,Asthma,English,IL,0,5,0,1
+2133,77,Cancer,Spanish,TX,4,3,1,0
+2134,74,Kidney disease,Spanish,FL,2,43,1,0
+2135,84,Asthma,Spanish,NY,2,20,1,1
+2136,59,Cancer,English,NY,1,9,0,1
+2137,31,Cancer,English,CA,3,1,0,0
+2138,59,Kidney disease,English,IL,3,0,0,0
+2139,74,Cancer,English,TX,0,3,0,0
+2140,47,Diabetes,Spanish,TX,2,2,0,0
+2141,59,Kidney disease,Spanish,CA,6,39,0,1
+2142,51,Diabetes,English,CA,3,14,0,0
+2143,84,Asthma,English,TX,2,1,1,0
+2144,73,Asthma,English,CA,2,24,0,0
+2145,71,Cancer,English,NY,1,10,0,0
+2146,71,Diabetes,English,FL,0,5,1,0
+2147,61,Cancer,Spanish,TX,4,3,0,0
+2148,64,Kidney disease,English,FL,1,18,0,0
+2149,44,Heart disease,Hindi,NY,2,11,1,1
+2150,29,Asthma,English,CA,2,2,0,0
+2151,64,Kidney disease,Spanish,TX,1,18,0,0
+2152,66,Kidney disease,English,IL,4,39,0,1
+2153,80,Cancer,English,CA,1,2,0,0
+2154,85,Heart disease,English,IL,4,6,1,0
+2155,85,Asthma,Spanish,IL,0,2,1,0
+2156,47,Cancer,Spanish,TX,3,23,1,1
+2157,56,Asthma,English,TX,3,2,1,1
+2158,69,Asthma,English,TX,2,2,1,0
+2159,95,Asthma,English,FL,4,23,1,0
+2160,84,Heart disease,Spanish,TX,4,5,1,0
+2161,78,Asthma,English,NY,5,26,0,0
+2162,56,Cancer,English,TX,5,1,1,0
+2163,48,Kidney disease,English,IL,3,13,1,0
+2164,73,Asthma,English,IL,1,12,0,1
+2165,45,Kidney disease,Spanish,FL,1,3,0,0
+2166,58,Kidney disease,Spanish,FL,2,1,1,0
+2167,60,Kidney disease,Spanish,CA,0,0,0,0
+2168,85,Asthma,Spanish,CA,3,18,1,0
+2169,56,Cancer,Spanish,FL,1,26,1,0
+2170,25,Diabetes,English,FL,0,8,0,0
+2171,69,Heart disease,Hindi,TX,2,4,1,1
+2172,51,Cancer,English,CA,3,1,0,1
+2173,62,Asthma,English,IL,1,7,0,0
+2174,60,Cancer,Spanish,FL,4,30,1,1
+2175,57,Cancer,English,FL,1,20,1,0
+2176,73,Diabetes,English,FL,2,8,0,1
+2177,39,Asthma,English,FL,3,1,0,0
+2178,54,Cancer,English,NY,2,9,0,0
+2179,72,Diabetes,Spanish,NY,1,1,1,0
+2180,52,Heart disease,English,FL,3,21,0,1
+2181,37,Kidney disease,English,CA,3,18,0,1
+2182,72,Diabetes,English,IL,2,17,0,0
+2183,78,Cancer,English,TX,1,0,1,0
+2184,61,Cancer,English,CA,5,2,1,0
+2185,32,Diabetes,English,CA,2,18,1,1
+2186,72,Diabetes,English,NY,0,8,0,0
+2187,37,Kidney disease,English,TX,1,10,1,1
+2188,66,Cancer,English,CA,3,4,1,0
+2189,48,Heart disease,English,IL,3,15,1,0
+2190,44,Diabetes,Spanish,TX,3,8,0,1
+2191,55,Cancer,English,IL,3,11,1,0
+2192,59,Asthma,English,IL,2,5,0,0
+2193,52,Asthma,Hindi,CA,4,3,1,0
+2194,70,Diabetes,English,NY,1,0,0,0
+2195,55,Asthma,English,NY,5,1,1,0
+2196,76,Kidney disease,Spanish,CA,0,2,1,0
+2197,66,Heart disease,English,TX,2,0,0,0
+2198,51,Diabetes,Spanish,FL,3,15,0,0
+2199,49,Kidney disease,Spanish,CA,2,13,1,1
+2200,37,Cancer,Hindi,NY,3,3,1,0
+2201,66,Asthma,Hindi,TX,4,9,0,0
+2202,56,Heart disease,English,IL,2,8,1,0
+2203,26,Heart disease,Spanish,IL,1,22,1,0
+2204,53,Heart disease,English,NY,2,1,1,0
+2205,48,Heart disease,English,CA,1,31,1,0
+2206,85,Cancer,English,CA,7,0,0,0
+2207,36,Diabetes,English,CA,1,13,1,0
+2208,40,Kidney disease,English,FL,4,1,0,0
+2209,78,Cancer,English,NY,1,15,1,1
+2210,82,Kidney disease,English,CA,2,2,1,0
+2211,50,Cancer,English,NY,3,4,1,0
+2212,52,Heart disease,Spanish,CA,1,24,1,0
+2213,71,Cancer,English,TX,1,13,0,0
+2214,27,Diabetes,Spanish,FL,4,10,1,0
+2215,34,Kidney disease,Spanish,IL,1,12,0,0
+2216,57,Asthma,Spanish,NY,3,6,1,0
+2217,85,Diabetes,English,FL,3,3,1,0
+2218,55,Cancer,Spanish,CA,2,27,0,0
+2219,63,Cancer,Spanish,TX,1,23,1,0
+2220,79,Heart disease,Spanish,NY,1,18,1,1
+2221,93,Diabetes,Spanish,CA,5,6,1,0
+2222,53,Asthma,English,NY,1,11,1,0
+2223,61,Heart disease,English,NY,1,1,0,0
+2224,89,Cancer,Spanish,NY,2,4,1,0
+2225,39,Heart disease,English,TX,3,3,1,0
+2226,77,Asthma,Spanish,TX,2,10,1,0
+2227,46,Diabetes,English,CA,2,1,0,0
+2228,63,Heart disease,English,TX,0,5,0,0
+2229,58,Cancer,English,FL,1,4,1,0
+2230,47,Cancer,English,CA,2,2,1,0
+2231,47,Asthma,Hindi,FL,1,11,1,0
+2232,66,Diabetes,English,TX,4,3,1,0
+2233,76,Cancer,Spanish,FL,0,18,1,1
+2234,60,Asthma,English,TX,4,2,0,0
+2235,63,Heart disease,Hindi,IL,2,0,1,0
+2236,70,Diabetes,English,TX,0,3,1,0
+2237,47,Kidney disease,English,IL,2,1,1,0
+2238,73,Asthma,English,CA,3,2,0,0
+2239,74,Asthma,English,CA,2,26,0,0
+2240,95,Asthma,Hindi,CA,1,1,0,0
+2241,56,Asthma,Hindi,FL,2,1,1,0
+2242,55,Asthma,English,IL,1,5,1,0
+2243,73,Cancer,English,CA,2,2,0,1
+2244,74,Diabetes,English,NY,1,25,0,1
+2245,53,Cancer,English,NY,1,24,1,0
+2246,55,Heart disease,English,TX,4,24,1,0
+2247,70,Asthma,English,TX,3,17,0,0
+2248,49,Cancer,English,IL,1,4,0,0
+2249,55,Kidney disease,Spanish,NY,0,4,0,0
+2250,63,Cancer,English,TX,3,10,1,0
+2251,76,Cancer,English,IL,2,2,1,0
+2252,52,Kidney disease,English,FL,2,4,1,0
+2253,34,Cancer,English,CA,1,2,1,0
+2254,33,Heart disease,English,IL,3,9,1,0
+2255,43,Heart disease,English,IL,8,13,1,0
+2256,42,Kidney disease,English,FL,2,3,0,0
+2257,59,Asthma,Spanish,NY,1,0,0,0
+2258,44,Diabetes,Spanish,TX,2,4,1,0
+2259,51,Cancer,Spanish,IL,1,5,0,0
+2260,50,Heart disease,English,TX,2,54,0,1
+2261,55,Asthma,English,TX,3,5,1,0
+2262,81,Diabetes,English,FL,4,2,1,0
+2263,71,Asthma,English,TX,7,3,1,0
+2264,62,Asthma,Hindi,NY,1,12,0,1
+2265,55,Heart disease,Hindi,NY,2,10,1,0
+2266,55,Diabetes,English,FL,2,16,0,0
+2267,66,Asthma,English,NY,1,5,0,0
+2268,70,Heart disease,English,FL,0,17,1,1
+2269,48,Kidney disease,English,IL,2,6,0,1
+2270,62,Asthma,Hindi,TX,2,20,0,0
+2271,31,Kidney disease,English,NY,1,25,0,1
+2272,65,Cancer,English,FL,0,44,0,1
+2273,73,Kidney disease,English,IL,2,3,1,0
+2274,57,Diabetes,English,TX,3,1,0,0
+2275,89,Heart disease,English,CA,0,2,1,1
+2276,48,Diabetes,Spanish,IL,2,52,0,1
+2277,65,Asthma,English,IL,2,4,1,0
+2278,61,Cancer,English,NY,2,1,1,0
+2279,60,Heart disease,English,FL,0,4,0,0
+2280,60,Heart disease,English,FL,3,6,1,0
+2281,63,Asthma,English,NY,1,63,1,1
+2282,74,Diabetes,English,NY,2,6,0,0
+2283,82,Cancer,English,TX,7,6,1,0
+2284,61,Asthma,English,CA,1,9,1,0
+2285,74,Heart disease,Spanish,CA,5,2,1,0
+2286,51,Heart disease,Spanish,TX,1,4,1,0
+2287,73,Heart disease,Spanish,NY,3,28,1,1
+2288,50,Cancer,English,FL,1,12,1,1
+2289,78,Heart disease,Spanish,NY,2,4,1,0
+2290,95,Heart disease,English,FL,3,14,1,0
+2291,60,Cancer,English,TX,2,1,1,0
+2292,29,Diabetes,English,NY,1,17,0,1
+2293,53,Cancer,English,NY,3,9,1,0
+2294,80,Diabetes,Spanish,IL,1,26,0,0
+2295,70,Diabetes,English,IL,0,0,0,1
+2296,65,Heart disease,English,TX,1,6,1,0
+2297,77,Heart disease,Hindi,NY,2,6,0,0
+2298,69,Diabetes,English,TX,5,42,1,0
+2299,80,Kidney disease,Hindi,IL,2,25,0,1
+2300,75,Heart disease,Spanish,NY,0,12,1,1
+2301,84,Kidney disease,Spanish,IL,0,6,1,0
+2302,67,Kidney disease,Spanish,TX,2,6,0,0
+2303,75,Kidney disease,English,CA,2,10,0,0
+2304,57,Kidney disease,English,CA,1,3,1,0
+2305,52,Diabetes,Spanish,FL,4,8,0,0
+2306,87,Heart disease,Spanish,IL,4,13,0,0
+2307,65,Asthma,English,NY,0,8,0,1
+2308,74,Cancer,English,IL,1,8,1,1
+2309,63,Diabetes,English,FL,2,5,0,1
+2310,53,Cancer,English,IL,1,3,0,1
+2311,62,Kidney disease,English,IL,4,3,0,0
+2312,83,Kidney disease,Spanish,TX,1,13,1,0
+2313,70,Heart disease,Spanish,IL,1,10,0,0
+2314,36,Heart disease,English,CA,2,3,1,0
+2315,58,Heart disease,English,FL,3,11,1,0
+2316,88,Heart disease,English,FL,1,9,0,1
+2317,58,Heart disease,English,TX,2,0,0,1
+2318,34,Heart disease,English,IL,0,4,1,1
+2319,90,Cancer,English,NY,4,6,0,0
+2320,72,Diabetes,English,CA,2,4,1,0
+2321,60,Heart disease,English,CA,3,32,0,0
+2322,56,Heart disease,English,CA,4,4,0,0
+2323,78,Diabetes,English,TX,2,9,1,1
+2324,53,Kidney disease,English,CA,1,12,0,0
+2325,79,Asthma,English,TX,2,21,1,0
+2326,70,Kidney disease,English,NY,4,6,1,0
+2327,65,Cancer,English,IL,1,1,1,0
+2328,64,Diabetes,English,NY,1,6,0,1
+2329,59,Kidney disease,English,FL,2,18,0,0
+2330,77,Cancer,Hindi,NY,2,1,0,0
+2331,49,Asthma,English,IL,1,14,1,0
+2332,37,Heart disease,English,CA,1,7,1,1
+2333,71,Cancer,English,IL,2,9,1,1
+2334,71,Cancer,Spanish,NY,2,1,1,0
+2335,69,Heart disease,Spanish,TX,3,3,0,0
+2336,68,Cancer,English,FL,4,2,1,0
+2337,57,Asthma,English,FL,2,2,1,0
+2338,73,Diabetes,English,CA,2,19,1,0
+2339,61,Diabetes,English,TX,0,4,0,0
+2340,54,Kidney disease,English,TX,3,15,1,0
+2341,57,Cancer,English,CA,3,30,1,1
+2342,92,Kidney disease,Hindi,FL,0,4,1,0
+2343,35,Asthma,Spanish,FL,2,7,0,0
+2344,69,Asthma,English,TX,2,26,0,1
+2345,36,Kidney disease,Hindi,CA,1,20,1,0
+2346,60,Asthma,English,IL,2,5,0,0
+2347,55,Heart disease,English,NY,1,8,0,1
+2348,30,Cancer,Spanish,FL,3,21,1,0
+2349,67,Heart disease,English,NY,5,12,0,0
+2350,56,Heart disease,English,TX,2,1,1,0
+2351,30,Asthma,English,TX,4,40,1,0
+2352,74,Diabetes,English,NY,2,5,0,0
+2353,83,Asthma,English,NY,1,3,0,0
+2354,84,Cancer,English,NY,3,18,1,0
+2355,67,Heart disease,English,FL,0,11,1,1
+2356,62,Diabetes,English,CA,3,12,1,0
+2357,81,Asthma,English,NY,2,11,0,0
+2358,87,Kidney disease,Spanish,NY,2,1,0,0
+2359,79,Asthma,English,FL,2,2,0,0
+2360,47,Cancer,English,TX,0,23,0,1
+2361,65,Asthma,Spanish,IL,1,35,1,1
+2362,68,Cancer,Spanish,TX,3,1,0,0
+2363,34,Heart disease,English,TX,0,12,1,0
+2364,69,Heart disease,Spanish,NY,2,9,1,0
+2365,95,Heart disease,Spanish,FL,3,1,1,0
+2366,71,Kidney disease,English,FL,2,12,0,1
+2367,84,Asthma,Spanish,NY,2,8,0,0
+2368,64,Diabetes,Spanish,TX,1,4,0,0
+2369,60,Kidney disease,English,CA,2,16,1,0
+2370,67,Diabetes,English,CA,1,28,0,0
+2371,49,Cancer,Spanish,IL,5,21,1,0
+2372,47,Diabetes,Hindi,FL,1,41,1,1
+2373,80,Heart disease,English,FL,2,3,0,1
+2374,82,Asthma,Spanish,TX,1,10,0,1
+2375,47,Kidney disease,Spanish,NY,2,7,0,1
+2376,76,Kidney disease,Spanish,IL,2,8,0,0
+2377,60,Kidney disease,Hindi,NY,4,1,1,0
+2378,67,Heart disease,English,FL,1,5,0,1
+2379,68,Diabetes,English,FL,4,7,1,0
+2380,76,Kidney disease,English,IL,3,6,0,0
+2381,63,Kidney disease,English,IL,1,5,1,0
+2382,83,Heart disease,English,TX,2,5,0,0
+2383,66,Diabetes,Spanish,IL,5,4,1,0
+2384,71,Asthma,Spanish,IL,2,4,1,0
+2385,49,Diabetes,English,IL,5,24,0,0
+2386,94,Diabetes,Spanish,CA,1,17,1,0
+2387,69,Kidney disease,English,CA,0,8,0,0
+2388,72,Cancer,English,TX,0,6,0,0
+2389,37,Diabetes,English,NY,3,11,0,0
+2390,49,Asthma,English,CA,1,15,1,0
+2391,80,Heart disease,English,CA,3,1,0,0
+2392,66,Cancer,Spanish,CA,2,3,0,1
+2393,33,Kidney disease,English,CA,2,18,0,0
+2394,77,Heart disease,English,IL,1,9,1,0
+2395,53,Asthma,English,NY,0,4,0,0
+2396,83,Kidney disease,English,NY,3,21,0,0
+2397,60,Cancer,Hindi,TX,1,4,0,0
+2398,65,Kidney disease,Spanish,NY,5,0,1,0
+2399,79,Cancer,English,NY,1,3,1,0
+2400,48,Cancer,English,FL,0,22,1,1
+2401,47,Kidney disease,English,IL,4,4,1,1
+2402,59,Asthma,English,FL,1,7,1,0
+2403,74,Kidney disease,English,TX,3,4,1,0
+2404,42,Asthma,English,NY,4,12,0,0
+2405,36,Asthma,English,IL,3,9,0,0
+2406,74,Heart disease,English,IL,5,2,1,1
+2407,52,Heart disease,English,FL,1,1,0,0
+2408,56,Kidney disease,English,FL,2,9,1,0
+2409,34,Asthma,English,IL,4,1,1,0
+2410,51,Heart disease,English,NY,2,23,1,0
+2411,61,Heart disease,English,FL,3,10,0,0
+2412,75,Asthma,English,TX,1,53,0,1
+2413,50,Diabetes,English,IL,0,22,0,0
+2414,86,Diabetes,Spanish,IL,1,11,0,1
+2415,51,Asthma,Hindi,CA,2,9,0,1
+2416,51,Heart disease,English,CA,3,31,0,1
+2417,85,Asthma,Spanish,CA,2,8,0,0
+2418,65,Cancer,Spanish,TX,1,16,0,0
+2419,53,Kidney disease,English,CA,2,6,0,0
+2420,59,Cancer,English,IL,0,10,0,0
+2421,82,Kidney disease,English,IL,0,15,0,1
+2422,83,Kidney disease,English,CA,0,14,1,1
+2423,49,Heart disease,Hindi,IL,1,14,1,0
+2424,61,Kidney disease,English,CA,3,5,0,0
+2425,63,Asthma,English,NY,3,9,1,0
+2426,47,Diabetes,English,TX,5,9,0,0
+2427,61,Diabetes,English,CA,2,3,1,0
+2428,62,Heart disease,English,FL,1,32,0,0
+2429,79,Diabetes,English,IL,4,1,0,0
+2430,80,Heart disease,English,IL,1,8,1,0
+2431,57,Kidney disease,Spanish,CA,1,17,0,1
+2432,58,Cancer,English,IL,2,1,1,0
+2433,71,Diabetes,English,TX,3,2,0,0
+2434,53,Cancer,Spanish,FL,2,18,1,1
+2435,70,Heart disease,English,CA,3,7,1,0
+2436,60,Kidney disease,English,IL,2,8,1,0
+2437,47,Diabetes,Spanish,NY,0,11,0,1
+2438,47,Asthma,English,NY,1,1,1,0
+2439,83,Cancer,English,NY,2,16,1,0
+2440,59,Diabetes,English,IL,2,3,0,0
+2441,86,Asthma,English,CA,6,12,0,1
+2442,54,Cancer,English,TX,1,14,1,0
+2443,66,Asthma,English,CA,1,24,1,0
+2444,95,Asthma,English,FL,2,1,0,0
+2445,46,Asthma,English,FL,1,2,1,0
+2446,33,Cancer,English,CA,0,16,1,1
+2447,81,Diabetes,English,NY,0,8,1,0
+2448,49,Diabetes,English,CA,1,1,0,0
+2449,61,Cancer,Hindi,NY,2,4,1,0
+2450,53,Heart disease,English,NY,2,29,1,0
+2451,66,Asthma,English,IL,0,8,1,0
+2452,47,Cancer,English,CA,3,24,1,0
+2453,59,Kidney disease,English,IL,5,13,1,0
+2454,68,Diabetes,English,FL,1,17,0,1
+2455,46,Heart disease,Spanish,IL,2,3,0,0
+2456,51,Asthma,English,NY,0,8,1,0
+2457,56,Diabetes,English,NY,0,8,0,0
+2458,40,Heart disease,English,CA,0,14,0,0
+2459,55,Asthma,Spanish,NY,1,8,1,0
+2460,63,Cancer,English,FL,0,12,0,1
+2461,56,Asthma,English,IL,4,22,1,1
+2462,57,Cancer,Spanish,NY,2,5,1,0
+2463,61,Kidney disease,Spanish,CA,3,4,0,1
+2464,52,Kidney disease,English,IL,4,4,1,0
+2465,72,Kidney disease,Hindi,CA,3,4,0,0
+2466,83,Diabetes,Spanish,TX,2,5,1,0
+2467,55,Cancer,English,TX,2,2,0,0
+2468,69,Diabetes,Spanish,IL,2,3,0,0
+2469,58,Heart disease,English,CA,1,2,1,1
+2470,67,Heart disease,English,IL,3,12,0,0
+2471,85,Asthma,English,TX,2,23,1,0
+2472,69,Cancer,Spanish,NY,4,9,0,0
+2473,35,Kidney disease,English,CA,2,24,0,0
+2474,68,Heart disease,English,TX,2,8,1,0
+2475,80,Asthma,English,NY,3,1,0,0
+2476,58,Asthma,English,NY,2,4,1,0
+2477,76,Kidney disease,Spanish,IL,2,5,0,1
+2478,51,Heart disease,Spanish,IL,2,6,0,0
+2479,39,Asthma,English,FL,3,13,1,0
+2480,64,Diabetes,Spanish,TX,0,7,0,1
+2481,35,Cancer,Spanish,TX,0,12,1,0
+2482,58,Cancer,English,IL,2,5,0,0
+2483,81,Kidney disease,English,NY,2,4,1,0
+2484,33,Asthma,English,IL,1,24,0,0
+2485,42,Kidney disease,English,FL,2,30,1,0
+2486,46,Kidney disease,English,FL,0,7,0,0
+2487,61,Cancer,English,IL,1,17,0,0
+2488,56,Asthma,Spanish,NY,2,10,0,0
+2489,82,Diabetes,English,TX,2,14,0,1
+2490,76,Cancer,Spanish,FL,1,0,0,1
+2491,69,Diabetes,Spanish,TX,2,2,0,0
+2492,64,Asthma,English,NY,2,1,0,1
+2493,67,Kidney disease,English,CA,3,2,0,0
+2494,49,Asthma,Spanish,IL,8,6,0,0
+2495,74,Kidney disease,Spanish,IL,0,15,1,0
+2496,45,Heart disease,English,CA,1,1,1,0
+2497,74,Kidney disease,English,NY,3,3,1,0
+2498,79,Cancer,English,CA,2,4,1,0
+2499,65,Asthma,Spanish,TX,2,13,0,0
+2500,59,Asthma,Spanish,TX,5,1,0,1
+2501,68,Asthma,English,FL,0,0,1,1
+2502,19,Heart disease,English,IL,2,7,0,0
+2503,66,Asthma,English,FL,2,14,0,0
+2504,60,Asthma,Spanish,TX,3,3,1,0
+2505,61,Kidney disease,Spanish,CA,3,7,1,0
+2506,72,Cancer,Spanish,IL,1,5,0,0
+2507,60,Cancer,English,TX,2,15,1,0
+2508,44,Cancer,English,FL,1,7,0,0
+2509,59,Diabetes,English,CA,2,31,0,0
+2510,63,Diabetes,English,TX,2,16,0,1
+2511,63,Diabetes,English,FL,3,19,0,0
+2512,64,Asthma,Spanish,IL,3,1,0,0
+2513,77,Cancer,English,TX,2,5,0,0
+2514,45,Kidney disease,English,FL,2,10,1,0
+2515,64,Asthma,Hindi,IL,2,32,0,0
+2516,81,Diabetes,English,TX,5,0,1,0
+2517,35,Diabetes,English,TX,3,4,0,0
+2518,64,Heart disease,Spanish,CA,4,7,0,0
+2519,53,Kidney disease,English,IL,1,3,0,0
+2520,56,Diabetes,English,CA,2,3,0,0
+2521,48,Diabetes,English,TX,3,3,1,0
+2522,59,Diabetes,Spanish,CA,0,20,1,0
+2523,89,Cancer,English,NY,4,2,1,0
+2524,43,Kidney disease,English,TX,2,1,1,0
+2525,44,Asthma,English,NY,1,0,1,0
+2526,42,Cancer,English,NY,2,27,1,0
+2527,87,Diabetes,Spanish,CA,1,2,1,0
+2528,55,Heart disease,English,TX,1,7,1,0
+2529,61,Cancer,English,CA,2,14,0,0
+2530,55,Heart disease,English,CA,3,9,0,0
+2531,47,Asthma,English,FL,1,4,0,0
+2532,58,Kidney disease,English,TX,3,0,0,0
+2533,95,Heart disease,English,CA,0,3,1,0
+2534,82,Heart disease,English,FL,3,28,0,0
+2535,49,Diabetes,English,FL,0,0,1,0
+2536,71,Asthma,Spanish,IL,5,10,1,0
+2537,49,Cancer,Hindi,NY,0,7,1,0
+2538,35,Heart disease,English,TX,1,1,0,0
+2539,77,Heart disease,English,FL,2,7,0,0
+2540,79,Diabetes,English,CA,0,6,1,0
+2541,77,Cancer,English,TX,2,2,1,0
+2542,54,Asthma,English,FL,3,1,1,0
+2543,59,Heart disease,Spanish,CA,1,0,1,0
+2544,73,Diabetes,Spanish,IL,1,28,1,0
+2545,67,Cancer,English,FL,1,4,1,0
+2546,56,Asthma,Hindi,NY,5,23,1,1
+2547,37,Heart disease,English,TX,0,9,0,0
+2548,63,Heart disease,English,IL,2,13,0,0
+2549,78,Diabetes,English,TX,1,19,0,1
+2550,44,Asthma,English,IL,3,1,0,0
+2551,71,Kidney disease,Spanish,FL,2,5,0,0
+2552,66,Asthma,English,NY,2,3,1,0
+2553,73,Cancer,English,TX,1,9,1,0
+2554,75,Asthma,English,IL,0,0,1,1
+2555,51,Heart disease,Spanish,CA,1,7,1,0
+2556,37,Diabetes,English,CA,5,4,1,0
+2557,53,Heart disease,English,FL,1,3,0,0
+2558,75,Asthma,English,IL,1,7,1,1
+2559,53,Asthma,Spanish,IL,2,7,0,0
+2560,51,Kidney disease,English,IL,4,5,1,0
+2561,34,Kidney disease,English,FL,2,7,1,0
+2562,88,Heart disease,Spanish,IL,5,1,0,0
+2563,74,Diabetes,English,FL,2,14,1,0
+2564,73,Heart disease,English,FL,3,15,0,0
+2565,76,Kidney disease,English,CA,1,22,0,1
+2566,70,Kidney disease,English,NY,1,9,1,0
+2567,58,Diabetes,English,TX,4,3,1,0
+2568,59,Diabetes,English,CA,2,29,1,1
+2569,55,Cancer,English,TX,0,7,0,1
+2570,95,Asthma,English,NY,4,6,1,0
+2571,70,Kidney disease,English,TX,2,2,1,0
+2572,55,Asthma,Hindi,TX,4,8,0,1
+2573,68,Heart disease,English,TX,1,29,1,0
+2574,46,Diabetes,English,FL,2,7,1,0
+2575,84,Asthma,English,NY,3,25,0,1
+2576,52,Cancer,Spanish,NY,3,18,0,0
+2577,69,Kidney disease,English,CA,0,34,1,0
+2578,77,Cancer,English,TX,3,17,0,1
+2579,67,Cancer,English,NY,1,4,1,0
+2580,63,Heart disease,English,TX,2,18,0,1
+2581,62,Diabetes,Spanish,CA,2,2,0,0
+2582,61,Kidney disease,Spanish,TX,2,1,1,1
+2583,53,Kidney disease,Spanish,NY,2,8,1,0
+2584,55,Diabetes,English,NY,1,13,0,0
+2585,84,Asthma,English,CA,3,25,1,0
+2586,60,Heart disease,English,NY,1,1,0,0
+2587,50,Cancer,Spanish,CA,0,5,1,0
+2588,54,Kidney disease,Spanish,NY,1,10,0,0
+2589,78,Kidney disease,Spanish,FL,0,3,1,0
+2590,72,Diabetes,English,CA,3,15,0,1
+2591,70,Heart disease,Spanish,TX,1,2,0,0
+2592,58,Kidney disease,English,IL,2,22,1,0
+2593,70,Kidney disease,Spanish,FL,2,16,1,1
+2594,52,Diabetes,English,NY,1,4,1,0
+2595,58,Kidney disease,English,NY,2,7,1,0
+2596,76,Cancer,English,CA,0,2,1,1
+2597,75,Cancer,Hindi,IL,2,25,1,0
+2598,47,Diabetes,English,TX,2,6,0,0
+2599,49,Asthma,English,NY,2,5,1,1
+2600,63,Asthma,English,FL,2,20,0,1
+2601,87,Asthma,English,FL,5,5,1,1
+2602,33,Asthma,Spanish,TX,3,1,0,1
+2603,66,Kidney disease,English,IL,1,10,1,0
+2604,41,Kidney disease,English,CA,0,3,1,0
+2605,52,Asthma,Spanish,IL,2,9,1,1
+2606,56,Kidney disease,English,TX,0,7,1,0
+2607,55,Asthma,English,IL,1,1,0,0
+2608,53,Asthma,English,CA,1,21,0,0
+2609,62,Cancer,English,CA,3,9,1,0
+2610,53,Asthma,English,CA,3,14,1,0
+2611,40,Diabetes,English,FL,2,45,0,1
+2612,73,Cancer,English,TX,2,8,0,1
+2613,73,Cancer,Spanish,FL,2,1,0,1
+2614,74,Kidney disease,Spanish,IL,3,23,1,1
+2615,38,Diabetes,Spanish,CA,4,24,0,0
+2616,66,Asthma,English,FL,1,3,1,0
+2617,72,Diabetes,English,NY,2,5,1,0
+2618,46,Kidney disease,Hindi,FL,2,3,1,0
+2619,62,Kidney disease,Spanish,IL,1,3,0,0
+2620,60,Heart disease,English,NY,3,21,1,0
+2621,89,Kidney disease,English,CA,0,2,0,0
+2622,90,Cancer,English,FL,3,8,0,0
+2623,37,Kidney disease,English,TX,4,3,0,1
+2624,95,Asthma,English,CA,2,7,1,0
+2625,48,Diabetes,English,IL,3,32,1,0
+2626,76,Heart disease,Hindi,TX,3,10,0,0
+2627,76,Cancer,English,CA,1,6,1,0
+2628,47,Heart disease,English,TX,1,3,1,0
+2629,69,Diabetes,English,IL,1,12,1,0
+2630,60,Kidney disease,Spanish,FL,4,12,0,0
+2631,70,Kidney disease,Spanish,IL,0,14,0,1
+2632,65,Cancer,English,FL,1,4,0,1
+2633,79,Heart disease,English,CA,3,3,0,0
+2634,63,Diabetes,English,TX,6,3,1,0
+2635,59,Kidney disease,Spanish,CA,0,9,0,0
+2636,78,Heart disease,English,FL,2,12,0,0
+2637,70,Diabetes,Spanish,TX,2,11,0,1
+2638,72,Heart disease,English,IL,3,7,0,1
+2639,52,Cancer,English,TX,1,34,0,0
+2640,46,Asthma,English,TX,3,4,0,0
+2641,53,Heart disease,English,IL,3,26,0,0
+2642,52,Kidney disease,English,FL,2,6,1,1
+2643,73,Asthma,English,CA,1,7,1,1
+2644,76,Kidney disease,Spanish,FL,1,66,1,0
+2645,59,Heart disease,English,TX,2,10,0,0
+2646,83,Asthma,Hindi,NY,2,22,1,1
+2647,82,Heart disease,English,FL,1,16,1,1
+2648,65,Asthma,English,NY,2,8,1,0
+2649,49,Asthma,Spanish,IL,1,6,1,1
+2650,85,Heart disease,Spanish,NY,3,12,0,1
+2651,61,Kidney disease,English,TX,6,11,1,0
+2652,63,Kidney disease,Spanish,TX,2,20,0,1
+2653,56,Kidney disease,English,FL,0,14,0,0
+2654,48,Heart disease,English,FL,2,7,0,0
+2655,39,Asthma,English,TX,1,14,0,0
+2656,71,Diabetes,English,IL,2,5,1,0
+2657,50,Diabetes,English,IL,3,2,0,0
+2658,95,Kidney disease,English,TX,4,11,1,0
+2659,45,Diabetes,Spanish,NY,2,2,0,0
+2660,43,Kidney disease,Spanish,IL,0,1,0,0
+2661,69,Cancer,Spanish,CA,2,9,0,1
+2662,84,Heart disease,Spanish,TX,3,11,0,1
+2663,62,Diabetes,English,NY,1,2,1,0
+2664,70,Asthma,English,FL,4,11,1,0
+2665,34,Asthma,English,NY,3,12,1,0
+2666,51,Cancer,English,FL,3,5,1,0
+2667,45,Kidney disease,English,CA,0,16,1,0
+2668,33,Heart disease,English,FL,3,1,1,1
+2669,63,Cancer,English,FL,3,11,0,0
+2670,28,Heart disease,English,IL,2,1,0,0
+2671,42,Cancer,English,CA,0,1,1,1
+2672,53,Diabetes,English,CA,3,3,0,0
+2673,49,Cancer,English,CA,0,18,1,0
+2674,67,Cancer,Hindi,FL,0,1,0,0
+2675,66,Cancer,English,IL,2,12,0,0
+2676,75,Cancer,Spanish,NY,2,8,0,1
+2677,73,Asthma,Spanish,IL,2,0,1,1
+2678,79,Cancer,English,IL,1,3,1,0
+2679,61,Heart disease,English,NY,2,17,0,1
+2680,66,Heart disease,English,NY,3,4,0,0
+2681,69,Asthma,English,TX,0,16,0,1
+2682,64,Kidney disease,English,IL,1,2,0,0
+2683,56,Asthma,Spanish,NY,4,12,1,0
+2684,57,Asthma,Hindi,IL,4,3,1,1
+2685,49,Kidney disease,English,IL,2,2,1,0
+2686,68,Kidney disease,English,TX,3,5,1,0
+2687,60,Cancer,English,CA,1,9,1,0
+2688,52,Diabetes,Spanish,IL,2,1,0,0
+2689,52,Asthma,English,FL,2,4,0,0
+2690,43,Asthma,English,IL,1,3,1,0
+2691,76,Heart disease,Spanish,NY,0,3,1,0
+2692,63,Kidney disease,English,TX,1,5,0,0
+2693,49,Kidney disease,English,TX,2,1,0,0
+2694,74,Heart disease,English,NY,4,22,1,0
+2695,53,Cancer,English,TX,2,12,1,0
+2696,40,Diabetes,English,TX,1,1,0,0
+2697,77,Diabetes,English,TX,2,2,0,0
+2698,53,Heart disease,English,NY,1,3,1,0
+2699,55,Heart disease,Spanish,CA,2,4,0,1
+2700,62,Heart disease,English,CA,0,49,0,1
+2701,79,Diabetes,Spanish,CA,4,11,0,1
+2702,62,Cancer,English,NY,2,1,0,0
+2703,44,Asthma,Spanish,CA,1,4,0,0
+2704,70,Heart disease,English,FL,1,5,1,1
+2705,54,Cancer,Spanish,CA,1,16,1,0
+2706,90,Heart disease,English,FL,2,5,1,0
+2707,61,Asthma,English,CA,3,7,0,1
+2708,28,Asthma,English,CA,6,21,0,0
+2709,67,Kidney disease,English,FL,2,3,0,0
+2710,91,Diabetes,Spanish,NY,0,18,0,0
+2711,85,Kidney disease,Hindi,CA,5,6,0,0
+2712,89,Heart disease,Spanish,FL,1,3,0,1
+2713,46,Diabetes,English,IL,2,6,1,1
+2714,75,Asthma,Spanish,NY,2,9,0,0
+2715,51,Diabetes,Spanish,NY,3,9,1,0
+2716,65,Diabetes,English,TX,2,7,1,0
+2717,42,Kidney disease,English,IL,5,2,1,0
+2718,52,Heart disease,English,CA,2,24,0,0
+2719,51,Cancer,English,NY,0,4,0,1
+2720,75,Heart disease,English,FL,1,10,1,0
+2721,74,Diabetes,Spanish,CA,3,8,0,0
+2722,66,Diabetes,English,IL,0,4,1,0
+2723,41,Diabetes,English,NY,3,22,1,0
+2724,57,Cancer,English,TX,2,1,1,0
+2725,50,Cancer,Spanish,CA,1,6,1,0
+2726,75,Diabetes,Hindi,NY,1,22,1,0
+2727,79,Heart disease,Spanish,FL,3,0,0,0
+2728,77,Heart disease,English,CA,1,21,0,0
+2729,50,Cancer,English,IL,2,5,1,0
+2730,20,Kidney disease,English,NY,2,6,1,0
+2731,35,Asthma,English,FL,2,7,0,0
+2732,83,Kidney disease,English,TX,1,1,0,0
+2733,55,Diabetes,English,TX,1,4,1,0
+2734,50,Heart disease,Spanish,FL,3,2,0,0
+2735,86,Asthma,English,CA,1,23,0,0
+2736,80,Heart disease,Spanish,TX,3,11,1,0
+2737,62,Kidney disease,English,TX,2,4,0,0
+2738,57,Cancer,English,CA,2,4,1,1
+2739,60,Heart disease,English,CA,3,1,1,0
+2740,65,Kidney disease,English,TX,4,2,0,0
+2741,86,Cancer,English,TX,2,18,1,0
+2742,68,Kidney disease,English,TX,1,0,0,0
+2743,72,Cancer,English,NY,1,4,0,1
+2744,79,Diabetes,English,FL,2,21,0,0
+2745,44,Asthma,English,CA,4,17,0,0
+2746,73,Diabetes,Spanish,IL,1,6,1,1
+2747,57,Asthma,Spanish,NY,2,27,0,0
+2748,24,Cancer,English,FL,1,25,0,1
+2749,30,Asthma,English,CA,1,20,1,0
+2750,46,Kidney disease,English,IL,2,6,1,0
+2751,69,Cancer,English,NY,2,0,1,0
+2752,63,Kidney disease,English,FL,0,18,1,0
+2753,64,Diabetes,English,CA,2,2,1,0
+2754,91,Diabetes,English,CA,2,2,0,0
+2755,42,Kidney disease,Hindi,TX,1,10,0,0
+2756,61,Cancer,English,TX,3,9,1,1
+2757,66,Cancer,Spanish,TX,3,23,0,0
+2758,50,Diabetes,English,FL,3,4,1,0
+2759,62,Heart disease,English,CA,2,32,0,0
+2760,38,Asthma,Spanish,TX,1,2,1,0
+2761,83,Kidney disease,English,IL,2,5,0,0
+2762,51,Kidney disease,English,IL,3,2,0,0
+2763,92,Cancer,Hindi,CA,1,21,0,0
+2764,61,Cancer,English,NY,1,7,0,0
+2765,77,Diabetes,English,IL,2,5,1,0
+2766,61,Diabetes,English,FL,1,24,1,0
+2767,61,Cancer,English,TX,0,2,1,0
+2768,53,Cancer,English,FL,2,2,1,0
+2769,63,Diabetes,English,TX,0,4,0,0
+2770,66,Cancer,Spanish,TX,2,11,1,0
+2771,50,Asthma,English,IL,1,0,0,0
+2772,60,Kidney disease,English,NY,4,2,0,0
+2773,52,Kidney disease,English,FL,1,17,0,0
+2774,95,Heart disease,English,CA,0,9,1,1
+2775,60,Heart disease,Spanish,IL,2,2,1,0
+2776,85,Kidney disease,English,CA,4,13,0,0
+2777,59,Asthma,English,NY,0,1,1,0
+2778,65,Heart disease,Spanish,TX,2,12,0,1
+2779,42,Asthma,Spanish,TX,2,4,1,0
+2780,55,Diabetes,Spanish,CA,3,25,0,0
+2781,65,Cancer,English,TX,1,3,0,0
+2782,85,Heart disease,English,NY,2,5,0,0
+2783,65,Kidney disease,English,FL,3,5,1,0
+2784,82,Diabetes,English,CA,1,1,1,0
+2785,71,Kidney disease,Spanish,TX,2,2,1,0
+2786,86,Heart disease,English,CA,1,5,0,0
+2787,61,Diabetes,English,FL,0,2,0,0
+2788,95,Asthma,Spanish,IL,2,4,1,1
+2789,54,Asthma,Hindi,IL,2,25,0,0
+2790,50,Diabetes,English,IL,1,7,1,1
+2791,43,Diabetes,Spanish,CA,3,5,0,0
+2792,95,Diabetes,English,FL,2,5,0,0
+2793,74,Cancer,English,CA,0,0,1,0
+2794,56,Diabetes,English,FL,2,11,1,0
+2795,80,Asthma,Hindi,FL,6,2,0,0
+2796,72,Diabetes,Spanish,NY,2,40,0,1
+2797,91,Asthma,English,TX,2,0,1,0
+2798,38,Kidney disease,English,CA,2,15,0,0
+2799,58,Asthma,English,FL,4,26,0,1
+2800,55,Kidney disease,English,FL,1,1,1,0
+2801,32,Kidney disease,Spanish,NY,2,28,1,0
+2802,77,Diabetes,English,CA,0,2,0,0
+2803,57,Heart disease,Spanish,NY,1,4,1,0
+2804,73,Asthma,English,FL,2,20,0,0
+2805,95,Heart disease,English,NY,2,3,1,0
+2806,56,Asthma,English,IL,0,21,1,0
+2807,55,Asthma,Hindi,TX,1,2,0,0
+2808,63,Kidney disease,English,NY,1,11,0,0
+2809,76,Heart disease,English,CA,1,7,1,0
+2810,53,Heart disease,English,IL,2,23,0,1
+2811,52,Diabetes,Spanish,FL,3,8,0,0
+2812,77,Heart disease,Spanish,NY,2,18,1,0
+2813,67,Heart disease,Spanish,NY,5,2,1,0
+2814,31,Cancer,English,NY,3,2,1,0
+2815,43,Cancer,Spanish,TX,1,8,1,0
+2816,84,Kidney disease,English,NY,2,62,1,1
+2817,68,Asthma,Spanish,FL,0,4,1,0
+2818,50,Asthma,English,NY,4,11,1,0
+2819,59,Diabetes,English,NY,5,1,1,0
+2820,62,Cancer,Hindi,FL,0,0,0,0
+2821,73,Asthma,Hindi,CA,3,28,0,1
+2822,41,Heart disease,English,TX,6,1,0,0
+2823,49,Cancer,English,IL,3,24,1,0
+2824,66,Asthma,Spanish,FL,2,15,0,1
+2825,60,Asthma,Hindi,NY,2,5,0,1
+2826,70,Kidney disease,Spanish,TX,4,26,0,1
+2827,43,Cancer,English,NY,1,19,1,0
+2828,67,Heart disease,English,FL,1,0,1,0
+2829,78,Heart disease,Spanish,TX,2,5,0,1
+2830,69,Asthma,Spanish,CA,3,4,1,0
+2831,64,Cancer,Spanish,TX,1,2,0,0
+2832,60,Cancer,English,FL,5,1,0,0
+2833,49,Diabetes,English,TX,2,14,1,0
+2834,60,Cancer,English,TX,2,19,0,1
+2835,80,Heart disease,Spanish,TX,3,2,0,0
+2836,60,Cancer,English,TX,0,5,0,1
+2837,48,Kidney disease,English,NY,3,27,1,0
+2838,54,Asthma,Spanish,FL,1,9,1,0
+2839,65,Cancer,Spanish,FL,2,2,1,0
+2840,56,Kidney disease,English,CA,4,11,0,0
+2841,69,Kidney disease,Spanish,FL,2,1,1,0
+2842,69,Cancer,English,IL,1,10,1,0
+2843,75,Asthma,English,NY,1,3,0,1
+2844,83,Heart disease,English,FL,3,1,0,0
+2845,76,Kidney disease,English,TX,1,7,1,0
+2846,47,Heart disease,Spanish,TX,2,9,0,0
+2847,48,Heart disease,Spanish,CA,1,1,0,0
+2848,60,Diabetes,English,CA,1,7,1,0
+2849,55,Kidney disease,Spanish,NY,3,5,0,0
+2850,44,Heart disease,English,IL,0,4,1,0
+2851,55,Kidney disease,Spanish,IL,4,17,0,1
+2852,54,Diabetes,Spanish,NY,2,7,0,0
+2853,51,Cancer,English,IL,3,4,0,0
+2854,57,Cancer,English,FL,4,1,0,0
+2855,79,Cancer,English,TX,2,0,0,0
+2856,64,Diabetes,English,TX,2,13,1,0
+2857,95,Diabetes,Spanish,TX,4,4,1,1
+2858,64,Heart disease,English,NY,2,17,1,1
+2859,57,Cancer,English,CA,1,0,1,1
+2860,62,Asthma,English,IL,1,28,1,1
+2861,65,Cancer,Spanish,NY,2,6,1,0
+2862,68,Heart disease,English,TX,3,5,1,0
+2863,93,Heart disease,Spanish,NY,3,10,1,0
+2864,49,Asthma,English,CA,2,6,1,0
+2865,74,Cancer,English,FL,0,84,0,1
+2866,65,Kidney disease,English,CA,3,7,1,0
+2867,38,Cancer,English,CA,2,14,0,0
+2868,73,Cancer,English,CA,2,4,0,1
+2869,81,Diabetes,Spanish,NY,3,13,1,0
+2870,49,Diabetes,Spanish,NY,3,12,0,0
+2871,61,Kidney disease,English,IL,1,14,1,0
+2872,36,Heart disease,English,IL,4,7,1,0
+2873,43,Cancer,English,IL,0,4,0,0
+2874,77,Cancer,English,IL,0,1,0,1
+2875,55,Diabetes,Spanish,CA,0,26,0,0
+2876,45,Cancer,Spanish,NY,2,4,0,1
+2877,65,Heart disease,Spanish,NY,2,2,0,0
+2878,54,Diabetes,English,CA,0,1,1,0
+2879,54,Cancer,English,CA,3,4,0,1
+2880,73,Cancer,English,IL,2,1,0,0
+2881,44,Diabetes,Hindi,IL,2,2,0,0
+2882,48,Cancer,English,TX,3,10,1,0
+2883,64,Asthma,Spanish,CA,3,3,1,0
+2884,76,Heart disease,English,TX,3,41,0,0
+2885,80,Kidney disease,English,CA,6,10,0,0
+2886,52,Asthma,Spanish,NY,3,11,1,0
+2887,76,Asthma,English,TX,2,4,1,0
+2888,50,Diabetes,English,CA,3,2,1,0
+2889,89,Asthma,English,IL,4,9,0,0
+2890,44,Heart disease,Hindi,IL,2,20,0,1
+2891,81,Asthma,English,IL,0,14,1,1
+2892,52,Kidney disease,Spanish,IL,2,5,0,0
+2893,92,Heart disease,English,CA,0,6,1,0
+2894,70,Heart disease,English,NY,3,1,0,0
+2895,46,Diabetes,English,NY,0,13,0,1
+2896,54,Asthma,English,NY,0,7,1,0
+2897,73,Asthma,Hindi,TX,2,19,1,0
+2898,77,Cancer,Spanish,TX,2,3,1,0
+2899,60,Diabetes,Hindi,IL,3,10,0,1
+2900,62,Heart disease,Hindi,CA,2,30,0,1
+2901,73,Cancer,English,NY,6,0,1,0
+2902,63,Kidney disease,English,NY,5,6,0,0
+2903,42,Diabetes,Spanish,NY,0,1,0,0
+2904,49,Heart disease,English,FL,2,16,1,0
+2905,65,Asthma,Spanish,NY,6,2,0,1
+2906,80,Heart disease,English,IL,5,12,0,0
+2907,86,Kidney disease,English,NY,0,12,1,0
+2908,73,Kidney disease,English,CA,3,16,1,0
+2909,66,Heart disease,English,TX,2,7,0,0
+2910,73,Asthma,English,TX,1,0,0,0
+2911,51,Asthma,English,TX,3,0,0,1
+2912,59,Asthma,English,TX,1,21,0,0
+2913,49,Diabetes,English,TX,5,23,0,0
+2914,43,Diabetes,English,NY,0,19,1,0
+2915,67,Heart disease,English,CA,0,9,0,0
+2916,64,Diabetes,English,NY,3,17,0,0
+2917,72,Heart disease,Spanish,NY,0,2,1,0
+2918,70,Asthma,English,IL,4,3,1,0
+2919,65,Cancer,English,CA,3,4,0,0
+2920,70,Heart disease,English,TX,3,13,1,0
+2921,61,Diabetes,English,IL,2,7,1,0
+2922,68,Heart disease,English,FL,3,15,1,0
+2923,51,Cancer,English,FL,0,5,0,0
+2924,67,Asthma,English,CA,4,15,1,0
+2925,72,Heart disease,English,NY,3,12,1,0
+2926,51,Heart disease,English,TX,0,22,1,0
+2927,62,Cancer,English,IL,0,5,1,0
+2928,52,Diabetes,English,TX,4,11,1,1
+2929,54,Heart disease,English,CA,1,23,1,1
+2930,45,Diabetes,English,FL,0,19,1,0
+2931,80,Cancer,Spanish,FL,1,1,0,0
+2932,77,Cancer,English,FL,4,18,1,0
+2933,70,Cancer,English,IL,4,22,1,1
+2934,91,Asthma,English,TX,2,4,1,0
+2935,59,Heart disease,English,TX,3,8,1,0
+2936,95,Kidney disease,English,NY,3,5,0,1
+2937,58,Kidney disease,Spanish,CA,3,13,1,0
+2938,65,Diabetes,Spanish,IL,3,26,0,0
+2939,56,Kidney disease,English,TX,2,5,0,0
+2940,67,Diabetes,English,TX,3,8,0,0
+2941,74,Heart disease,Spanish,CA,2,2,1,0
+2942,60,Cancer,English,TX,1,6,0,1
+2943,88,Diabetes,English,FL,2,4,1,0
+2944,65,Heart disease,Spanish,NY,1,6,0,1
+2945,66,Diabetes,English,IL,1,13,0,0
+2946,48,Cancer,English,NY,1,16,0,0
+2947,68,Kidney disease,English,TX,5,1,1,0
+2948,59,Kidney disease,English,IL,1,20,0,0
+2949,52,Heart disease,English,CA,0,1,1,0
+2950,50,Cancer,English,TX,1,10,1,0
+2951,95,Cancer,English,TX,3,17,0,1
+2952,58,Cancer,English,FL,1,8,1,0
+2953,40,Asthma,English,TX,2,19,1,0
+2954,51,Kidney disease,Spanish,IL,3,3,0,0
+2955,61,Cancer,English,TX,0,19,0,0
+2956,70,Diabetes,Spanish,TX,1,6,1,0
+2957,70,Kidney disease,English,NY,2,9,0,0
+2958,72,Kidney disease,English,FL,3,18,1,0
+2959,52,Heart disease,English,FL,2,4,1,0
+2960,67,Cancer,English,IL,4,13,1,0
+2961,48,Kidney disease,English,FL,2,3,0,0
+2962,52,Cancer,Spanish,CA,0,8,0,0
+2963,48,Cancer,Spanish,NY,2,5,1,0
+2964,44,Kidney disease,Spanish,NY,5,4,0,0
+2965,77,Kidney disease,English,TX,3,26,1,0
+2966,72,Cancer,English,IL,8,5,0,0
+2967,76,Diabetes,English,TX,0,3,0,0
+2968,62,Cancer,English,CA,0,1,1,1
+2969,73,Asthma,Spanish,CA,3,21,1,0
+2970,35,Heart disease,Spanish,NY,2,11,1,0
+2971,74,Cancer,English,TX,1,11,1,0
+2972,64,Asthma,Spanish,FL,2,0,1,0
+2973,71,Diabetes,Spanish,NY,2,1,0,1
+2974,67,Cancer,English,IL,1,19,1,0
+2975,47,Asthma,Spanish,FL,1,3,0,1
+2976,39,Heart disease,English,IL,0,2,1,0
+2977,51,Cancer,English,TX,0,1,1,0
+2978,70,Asthma,English,IL,1,7,1,1
+2979,72,Diabetes,English,TX,2,3,0,0
+2980,41,Asthma,English,CA,0,10,1,0
+2981,47,Heart disease,Spanish,NY,0,16,1,0
+2982,51,Heart disease,English,NY,3,24,1,0
+2983,56,Asthma,English,IL,0,6,0,0
+2984,41,Diabetes,English,IL,1,3,0,0
+2985,40,Diabetes,English,CA,1,8,0,0
+2986,49,Cancer,Spanish,NY,3,7,1,0
+2987,63,Kidney disease,English,NY,1,27,0,0
+2988,44,Diabetes,Hindi,NY,2,16,0,0
+2989,60,Asthma,English,CA,3,2,1,0
+2990,77,Diabetes,English,CA,1,19,0,1
+2991,42,Cancer,English,NY,1,3,0,0
+2992,58,Cancer,English,IL,3,12,1,0
+2993,77,Cancer,Hindi,CA,3,10,0,0
+2994,55,Diabetes,English,CA,0,10,0,0
+2995,53,Asthma,English,FL,1,2,0,1
+2996,79,Heart disease,English,TX,2,5,0,0
+2997,57,Asthma,Spanish,IL,4,8,1,0
+2998,78,Asthma,English,IL,1,13,1,0
+2999,68,Cancer,Spanish,FL,1,21,1,0
+3000,56,Heart disease,Spanish,IL,2,0,0,1

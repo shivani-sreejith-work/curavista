@@ -1,0 +1,4 @@
+# Only for repeating the full model comparison yourself
+prophet==1.6.0
+joblib==1.6.0
+chronos-forecasting==3.0.0

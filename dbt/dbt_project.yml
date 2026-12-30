@@ -1,0 +1,8 @@
+name: careplan
+version: "1.0"
+profile: careplan
+models:
+  careplan:
+    +materialized: table
+flags:
+  send_anonymous_usage_stats: false

@@ -1,0 +1,27 @@
+# The clean files made by Python, plus the tests dbt runs on the final tables
+sources:
+  - name: clean
+    config:
+      external_location: "read_csv('data/clean/{name}.csv')"
+    tables:
+      - name: hospital
+      - name: variants
+      - name: patients
+      - name: advocates
+      - name: notes
+
+models:
+  - name: weekly_demand
+    columns:
+      - name: place
+        data_tests: [not_null]
+      - name: region
+        data_tests: [not_null]
+      - name: occupancy
+        data_tests: [not_null]
+  - name: patient_summary
+    columns:
+      - name: patient_id
+        data_tests: [not_null, unique]
+      - name: note
+        data_tests: [not_null]

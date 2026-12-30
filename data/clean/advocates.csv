@@ -1,0 +1,61 @@
+advocate_id,specialty,language,state,max_patients,rating
+1,Diabetes,Spanish,IL,25,4.7
+2,Asthma,Hindi,CA,43,4.8
+3,Asthma,English,FL,23,3.3
+4,Cancer,English,NY,45,4.1
+5,Cancer,English,FL,45,3.2
+6,Kidney disease,English,FL,23,4.3
+7,Diabetes,English,CA,50,3.6
+8,Asthma,English,TX,36,4.3
+9,Heart disease,English,TX,51,4.5
+10,Diabetes,Spanish,TX,21,4.5
+11,Cancer,English,NY,27,3.2
+12,Kidney disease,Spanish,NY,39,4.8
+13,Asthma,Spanish,NY,27,3.5
+14,Asthma,English,TX,33,3.1
+15,Asthma,Spanish,IL,46,4.1
+16,Asthma,Spanish,CA,25,3.7
+17,Cancer,English,TX,47,4.7
+18,Diabetes,English,CA,24,4.6
+19,Kidney disease,Spanish,TX,27,3.6
+20,Cancer,English,IL,43,4.9
+21,Cancer,English,TX,51,3.6
+22,Heart disease,English,IL,26,4.0
+23,Diabetes,Spanish,FL,31,3.5
+24,Kidney disease,Spanish,NY,57,4.9
+25,Asthma,Spanish,FL,59,3.3
+26,Asthma,Spanish,TX,43,3.1
+27,Cancer,English,NY,37,3.9
+28,Kidney disease,English,IL,33,5.0
+29,Cancer,English,TX,44,4.8
+30,Cancer,English,NY,43,4.5
+31,Cancer,Spanish,TX,31,4.8
+32,Heart disease,English,NY,20,4.8
+33,Diabetes,English,NY,26,4.0
+34,Cancer,Spanish,FL,58,3.6
+35,Kidney disease,Spanish,NY,36,4.5
+36,Diabetes,English,TX,39,4.3
+37,Kidney disease,English,CA,38,3.7
+38,Kidney disease,English,CA,51,3.2
+39,Heart disease,English,FL,22,4.5
+40,Asthma,English,IL,23,3.5
+41,Diabetes,English,CA,31,4.9
+42,Asthma,English,FL,39,3.5
+43,Asthma,Spanish,NY,46,3.2
+44,Heart disease,English,TX,39,4.7
+45,Diabetes,English,NY,37,3.3
+46,Kidney disease,English,TX,57,3.4
+47,Cancer,English,IL,26,4.2
+48,Kidney disease,Spanish,FL,42,4.7
+49,Asthma,English,FL,41,3.4
+50,Asthma,Spanish,CA,38,3.6
+51,Asthma,Spanish,FL,52,4.6
+52,Diabetes,English,IL,30,4.9
+53,Heart disease,Spanish,CA,58,4.0
+54,Cancer,English,NY,33,3.3
+55,Cancer,English,FL,41,3.0
+56,Diabetes,English,NY,40,3.5
+57,Cancer,Spanish,NY,53,3.3
+58,Diabetes,English,FL,37,4.4
+59,Asthma,English,TX,31,3.2
+60,Asthma,English,NY,20,4.0

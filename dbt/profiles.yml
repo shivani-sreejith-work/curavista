@@ -1,0 +1,17 @@
+# Step 1 uses "dev": DuckDB, a database in one file.
+# Step 2 uses "postgres": the PostgreSQL database running in Docker.
+careplan:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: data/careplan.duckdb
+    postgres:
+      type: postgres
+      host: "{{ env_var('PGHOST', 'localhost') }}"
+      port: "{{ env_var('PGPORT', '5433') | int }}"
+      user: "{{ env_var('PGUSER', 'careplan') }}"
+      password: "{{ env_var('PGPASSWORD', 'careplan') }}"
+      dbname: careplan
+      schema: public
+      threads: 1
