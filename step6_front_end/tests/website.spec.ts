@@ -27,22 +27,24 @@ for (const screen of screens)
     expect(errors).toEqual([]);
   });
 
-test("scrolling the opening lights the windows, and one tap skips it", async ({ page }) => {
+test("a big button on the first screen takes you inside", async ({ page }) => {
   await open(page, "");
-  const lastWindow = page.locator(".lit").last();
-  await expect(lastWindow).toHaveCSS("opacity", "0");
-  await page.evaluate(() => scrollTo(0, (document.querySelector<HTMLElement>(".opening")!.offsetHeight - innerHeight) * 0.5));
-  await expect(lastWindow).toHaveCSS("opacity", "1");
-  await page.evaluate(() => scrollTo(0, 0));
-  await click(page, "go straight in");
-  await expect(page.getByLabel("Your access key")).toBeInViewport();
+  const button = page.getByRole("button", { name: "Step inside" }), box = (await button.boundingBox())!, { width, height } = page.viewportSize()!;
+  expect(box.height).toBeGreaterThan(60);
+  expect(Math.abs(box.x + box.width / 2 - width / 2)).toBeLessThan(10); // in the middle
+  expect(box.y + box.height).toBeLessThan(height * 0.6); // no scrolling needed
+  await button.click();
+  await expect(page.getByText("Start here")).toBeInViewport();
+  await page.getByText("Start here").click();
+  await expect(page.locator(".building")).toBeVisible();
 });
 
-test("people who asked for less motion get one still picture", async ({ page }) => {
+test("people who asked for less motion get a still picture", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
   await open(page, "");
-  await expect(page.locator(".lit").last()).toHaveCSS("opacity", "1");
-  expect(await page.evaluate(() => document.querySelector<HTMLElement>(".opening")!.offsetHeight <= innerHeight)).toBe(true);
+  await expect(page.locator(".ambulance")).toHaveCSS("animation-name", "none");
+  await click(page, "Step inside");
+  await expect(page.getByText("Start here")).toBeInViewport();
 });
 
 // ---------- The demo ----------

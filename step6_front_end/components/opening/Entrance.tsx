@@ -11,21 +11,26 @@ const doors: [Role, string, string, IconName][] = [["manager", "Manager", "Fill 
 export function Entrance() {
   return (
     <section className="entrance" id="entrance">
-      <div className="lock">
+      <div className="lock" id="lock">
         <Mira happy />
         <Lock />
       </div>
       <div className="hall">
-        <h2>No key? View the demo</h2>
+        <div>
+          <h2>New here? Pick a door</h2>
+          <p>It’s a free demo with made-up patients. The Manager is a good start.</p>
+        </div>
         <div className="doors">
           {doors.map(([role, name, job, icon]) => (
             <Go key={role} to={role} className={`door ${role}`}>
+              {role === "manager" && <em>Start here</em>}
               <span className="sign"><Icon name={icon} size={34} /></span>
               <span className="frame"><span className="leaf"><i /></span></span>
               <b>{name}</b><span>{job}</span>
             </Go>
           ))}
         </div>
+        <a className="have-key" href="#lock" onClick={(e) => { e.preventDefault(); document.getElementById("lock")!.scrollIntoView({ behavior: "smooth" }); }}>I have a key</a>
       </div>
     </section>
   );
